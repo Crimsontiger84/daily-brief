@@ -17,7 +17,10 @@
 ### 이 PC의 리서치 실행 방식 (2026-12-02 PC 이전 시 결정)
 - 예전 PC는 `agy -p` 무인 실행(`scripts\run_daily_pipeline.ps1`)으로 매일 갱신했다.
 - 이 PC는 회사 관리 Windows라 agy 헤드리스 샌드박스를 못 쓴다(루트 CLAUDE.md "agy 헤드리스(보류)" 참조).
-  따라서 일일 리서치는 AI Company 브리지(`D:\AI_Company\bridge\agent_tasks`)로 대기 모드 Antigravity에 위임한다(2단계에서 구축 예정).
+  따라서 일일 리서치는 AI Company 브리지(`D:\AI_Company\bridge\agent_tasks`)로 대기 모드 Antigravity에 위임한다.
+- 실행기: `scripts\run_daily_bridge.py` (`--check-only`, `--force`, `--wait-minutes`). 로그는 `logs\bridge_*.log`.
+- 스케줄: 작업 스케줄러 `DailyBrief-Bridge` — 매일 07:30 + 로그온 시 따라잡기(오늘 갱신분이 있으면 건너뜀). 등록은 `scripts\register_daily_task.ps1`.
+- 전제: 07:30에 PC가 켜져 있고 Antigravity가 `wait_task.py` 대기 중이어야 한다. 아니면 상황실에 "대기 모드 재개" 요청이 뜨고 90분 후 중단된다.
 - Windows가 업데이트되어 agy 샌드박스가 풀리면 `run_daily_pipeline.ps1`(agy 방식)로 되돌린다.
 
 ## Claude 금지 사항
@@ -31,7 +34,7 @@
 - 큰 파일 내용 대신 검증 스크립트의 결과(통과/오류 목록)만 본다.
 
 ## 작업 흐름
-1. 리서치 → Antigravity가 `data\news.json` 갱신 (이 PC: 브리지 위임 / agy 가능 PC: `scripts\run_daily_pipeline.ps1`)
+1. 리서치 → Antigravity가 `data\news.json` 갱신 (이 PC: `scripts\run_daily_bridge.py` / agy 가능 PC: `scripts\run_daily_pipeline.ps1`)
 2. `scripts\validate_and_deploy.py` → `schema.json` 기준 검증 + 모든 `source_url` 실제 접속 검사 (검색 리다이렉트는 최종 URL로 자동 변환, 404 등은 FAIL, 403 등 봇 차단은 경고)
 3. 실패 시 오류 목록을 Antigravity에 넘겨 수정시키고 다시 검증 (최대 2회). 그래도 실패하면 배포하지 않는다.
 4. 통과 시 `git add .` → `git commit -m "chore: daily market briefing update"` → `git push origin main`
