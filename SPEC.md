@@ -2,7 +2,7 @@
 
 첫 빌드(1장 A)는 Antigravity 앱에서, 일일 갱신(1장 B)은 Antigravity CLI(`agy -p`)가 무인으로 수행한다.
 
-프로젝트 루트: `C:\Users\a\Documents\Tech`
+프로젝트 루트: 이 저장소 루트 폴더 (현재 PC: `D:\AI_Company\projects\daily-brief`)
 이 문서와 `schema.json`이 유일한 기준이다. 둘이 충돌하면 `schema.json`이 우선한다.
 
 ## 0. 역할과 소유 범위

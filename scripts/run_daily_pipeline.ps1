@@ -1,7 +1,8 @@
 # Daily briefing pipeline: Antigravity CLI (agy) refreshes data\news.json, then validate + deploy.
-# Run manually:   powershell -ExecutionPolicy Bypass -File "C:\Users\a\Documents\Tech\scripts\run_daily_pipeline.ps1"
+# Run manually:   powershell -ExecutionPolicy Bypass -File "<repo root>\scripts\run_daily_pipeline.ps1"
 # Task Scheduler: Program = powershell.exe
-#                 Arguments = -NoProfile -ExecutionPolicy Bypass -File "C:\Users\a\Documents\Tech\scripts\run_daily_pipeline.ps1"
+#                 Arguments = -NoProfile -ExecutionPolicy Bypass -File "<repo root>\scripts\run_daily_pipeline.ps1"
+# (This PC: <repo root> = D:\AI_Company\projects\daily-brief)
 # This file is ASCII-only on purpose (Windows PowerShell 5.1 misreads UTF-8 without BOM).
 #
 # Research step:  agy -p <prompt> --mode <mode> --print-timeout <N>m
@@ -26,7 +27,8 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$ProjectRoot = 'C:\Users\a\Documents\Tech'
+# Project root = parent of this scripts folder, so the repo runs from any PC / folder.
+$ProjectRoot = Split-Path -Parent $PSScriptRoot
 Set-Location $ProjectRoot
 
 # Pick up PATH changes (fresh Git / agy installs) without needing a new login session.
