@@ -1,11 +1,12 @@
 /**
- * PM 인텔리전스 브리핑 — app.js
- * Calm SaaS Intelligence & Soft Layered Bento
- * SPEC.md 3장 및 5.3(언어 토글), 5.5(고정 요소 금지·캐시 무시), 5.6(4대 카테고리), 5.7(스크랩 보관함 전용 화면) 규격 준수
- * 바닐라 JS, 상대 경로 fetch('./data/news.json?t=...'), 모든 텍스트 textContent 바인딩, 정적 Tailwind 클래스만 사용
+ * 데일리 브리프 — 서울 에디토리얼 (Seoul Literary Editorial) 운영 app.js (REV-016)
+ * SPEC.md 3장, 5.3(언어 토글), 5.4·5.7(스크랩 보관함), 5.5(고정 요소 금지·캐시 무시), 5.6(4대 카테고리) 준수
+ * 바닐라 JS, 상대 경로 fetch('./data/news.json?t=...'), 모든 텍스트 textContent 바인딩, 기존 localStorage 키 유지.
  */
 (function () {
   'use strict';
+
+  const DATA_PATH = './data/news.json';
 
   const STORAGE_KEYS = {
     THEME: 'daily_brief_theme',
@@ -17,10 +18,12 @@
 
   const UI_TEXT = {
     ko: {
-      docTitle: 'PM 데일리 인텔리전스 브리핑',
-      headerBadge: '일일 프로덕트 전략 대시보드',
-      headerTitle: 'PM 인텔리전스 브리핑',
-      headerSubtitle: '골프·스포츠 테크, AI 에이전트, 한·미 거시경제, 과학·연구 핵심 동향과 제품 시사점',
+      docTitle: '데일리 브리프 — 모닝 에디션',
+      headerBadge: 'MORNING EDITION · 모닝 브리핑',
+      headerTitle: '데일리 브리프',
+      headerSubtitle: '골프·스포츠 테크, AI 에이전트, 한·미 거시경제, 과학·연구 핵심 동향과 프로덕트 시사점',
+      bylineDesk: '프로덕트 전략 편집부',
+      bylineNote: '매일 아침 5분, 핵심 원문 큐레이션',
       todayLabel: '오늘',
       lastUpdatedPrefix: '마지막 갱신: ',
       headerScrapBtnLabel: '내 스크랩',
@@ -31,29 +34,16 @@
       themeToggleAria: '다크 모드 전환',
       lightMode: '라이트 모드',
       darkMode: '다크 모드',
-      overviewAria: '오늘의 핵심 흐름 및 브리핑 지표',
-      execSummaryHeading: '오늘의 핵심 흐름',
-      execSummaryBadge: '4대 분야 종합 요약',
-      catLegendLabel: '카테고리 구분:',
-      legendGolf: '● Golf & Sports Tech (골프·스포츠)',
-      legendAi: '◆ AI Agents & LLM (AI 에이전트)',
-      legendMacro: '■ US-Korea Macro (한·미 거시경제)',
-      legendSci: '▲ Science & Research (과학·연구)',
+      overviewAria: '편집부 노트 및 오늘의 호수 요약',
+      execSummaryHeading: '편집부 노트',
+      execSummaryBadge: '4대 분야 종합',
       metricTitleGolf: '● 골프·스포츠 · Golf',
       metricTitleAi: '◆ AI 에이전트 · AI',
       metricTitleMacro: '■ 한·미 거시경제 · Macro',
       metricTitleSci: '▲ 과학·연구 · Science',
-      catLabels: {
-        'Golf & Sports Tech': '골프·스포츠',
-        'AI Agents & LLM': 'AI 에이전트',
-        'US-Korea Macro Economy': '한·미 거시경제',
-        'Science & Research': '과학·연구'
-      },
-      metricsHeading: '브리핑 지표 요약',
-      statTotalLabel: '총 기사 수',
+      metricsHeading: '오늘의 호수 목차',
+      statTotalLabel: '수록 기사',
       statAvgLabel: '평균 중요도',
-      ratioBarLabel: '분야별 기사 비중',
-      ratioBarHint: '카드를 눌러 분야별 필터링',
       filterBarAria: '기사 필터 및 검색',
       categoryTabsAria: '카테고리 필터',
       tabAll: '전체',
@@ -72,19 +62,20 @@
       emptyFilterHeading: '선택한 조건에 일치하는 기사가 없습니다',
       emptyFilterDesc: '다른 카테고리를 선택하거나 검색어를 초기화해 보세요.',
       emptyFilterBtn: '필터 초기화',
-      topStorySectionAria: '최고 중요도 핵심 기사',
-      topStoryBadge: '최우선 주목 브리핑',
-      topStoryHeading: '오늘 가장 중요도가 높은 핵심 기사',
+      topStorySectionAria: '오늘의 커버 스토리',
+      topStoryHeading: 'COVER STORY · 오늘의 대표 기사',
+      topStoryBadge: '편집부 최우선 주목',
       gridSectionAria: '전체 브리핑 기사 목록',
-      gridHeadingDefault: '분야별 브리핑 피드',
+      gridHeadingDefault: '이번 호 주요 기사',
       footerDisclaimerTitle: '출처 고지: 요약은 AI 생성, 원문 확인 필요',
       footerDisclaimerBody:
-        '본 대시보드의 요약과 PM 시사점은 빠른 파악을 돕기 위해 AI로 작성되었습니다. 의사결정 시 반드시 각 기사의 원문 링크를 통해 정확한 사실과 수치를 확인하시기 바랍니다.',
+        '본 브리핑의 요약과 PM 시사점은 빠른 파악을 돕기 위해 AI로 작성되었습니다. 의사결정 시 반드시 각 기사의 원문 링크를 통해 정확한 사실과 수치를 확인하시기 바랍니다.',
       footerUpdatedPrefix: '생성 시각: ',
       backToTop: '↑ 맨 위로 이동',
-      pmHeadingHero: 'PM 시사점 · 프로덕트 전략 인사이트',
+      pmHeadingHero: '편집부 PM 시사점',
       pmHeadingCard: 'PM 시사점',
       readOriginal: '원문 보기 ↗',
+      coverGraphicCaption: '섹션 그래픽 · Editorial Desk',
       scrapBtnLabel: '스크랩',
       scrappedBtnLabel: '스크랩됨',
       unscrapBtnLabel: '스크랩 해제',
@@ -97,10 +88,10 @@
       scrapExportAria: '스크랩 JSON 파일 내보내기',
       scrapImportLabel: '가져오기',
       scrapImportAria: '스크랩 JSON 파일 가져오기',
-      scrapViewBadge: '개인 스크랩 아카이브',
+      scrapViewBadge: 'PERSONAL ARCHIVE · 개인 스크랩',
       scrapViewHeading: '스크랩 보관함',
       scrapViewSubtitle:
-        '스크랩한 기사를 저장한 날짜별로 최신순으로 모아 보며, JSON 백업 파일로 내보내거나 중복 없이 가져올 수 있습니다.',
+        '저장한 기사를 스크랩 날짜별로 최신순으로 모아 보며, JSON 백업 파일로 내보내거나 중복 없이 가져올 수 있습니다.',
       scrapFilterBarAria: '스크랩 보관함 필터 및 검색',
       scrapCategoryTabsAria: '보관함 카테고리 필터',
       scrapSearchPlaceholder: '보관함 내 제목, 요약, 태그 검색... (/ 키)',
@@ -109,7 +100,7 @@
       scrapInlineResetBtn: '보관함 필터 초기화 ↺',
       emptyScrapHeading: '아직 스크랩한 기사가 없습니다',
       emptyScrapDesc:
-        '오늘의 브리핑에서 기사 카드 우측 상단의 스크랩 버튼을 눌러 보관함에 저장하거나, 백업 JSON 파일을 가져와 보세요.',
+        '오늘의 브리핑에서 각 기사의 스크랩 버튼을 눌러 보관함에 저장하거나, 백업 JSON 파일을 가져와 보세요.',
       emptyScrapBtn: '오늘의 브리핑으로 돌아가기',
       emptyScrapFilterHeading: '보관함에서 조건에 일치하는 기사가 없습니다',
       emptyScrapFilterDesc: '다른 카테고리를 선택하거나 보관함 검색어를 초기화해 보세요.',
@@ -117,10 +108,12 @@
       savedDatePrefix: '스크랩 날짜 · '
     },
     en: {
-      docTitle: 'Daily PM News Briefing',
-      headerBadge: 'Daily Product Dashboard',
-      headerTitle: 'Daily PM News Briefing',
-      headerSubtitle: 'Key news and product tips in golf tech, AI agents, the US-Korea economy, and Science & Research',
+      docTitle: 'The Daily Brief — Morning Edition',
+      headerBadge: 'MORNING EDITION · EDITORIAL BRIEF',
+      headerTitle: 'The Daily Brief',
+      headerSubtitle: 'Key stories and product notes in golf tech, AI agents, the US-Korea economy, and science',
+      bylineDesk: 'Product Strategy Desk',
+      bylineNote: 'Curated original reporting in 5 minutes',
       todayLabel: 'Today',
       lastUpdatedPrefix: 'Updated: ',
       headerScrapBtnLabel: 'My Scraps',
@@ -131,29 +124,16 @@
       themeToggleAria: 'Switch color theme',
       lightMode: 'Light mode',
       darkMode: 'Dark mode',
-      overviewAria: 'Daily summary and key stats',
-      execSummaryHeading: 'Today at a Glance',
-      execSummaryBadge: '4 Key Areas',
-      catLegendLabel: 'Categories:',
-      legendGolf: '● Golf & Sports Tech',
-      legendAi: '◆ AI Agents & LLM',
-      legendMacro: '■ US-Korea Macro',
-      legendSci: '▲ Science & Research',
+      overviewAria: "Editor's note and issue index",
+      execSummaryHeading: "Editor's Note",
+      execSummaryBadge: '4 Sections Overview',
       metricTitleGolf: '● Golf & Sports',
       metricTitleAi: '◆ AI Agents',
       metricTitleMacro: '■ US-KR Macro',
       metricTitleSci: '▲ Science',
-      catLabels: {
-        'Golf & Sports Tech': 'Golf & Sports',
-        'AI Agents & LLM': 'AI Agents',
-        'US-Korea Macro Economy': 'US-KR Macro',
-        'Science & Research': 'Science'
-      },
-      metricsHeading: 'Briefing Stats',
-      statTotalLabel: 'Total Articles',
+      metricsHeading: 'In This Issue',
+      statTotalLabel: 'Stories',
       statAvgLabel: 'Avg. Score',
-      ratioBarLabel: 'Share by Category',
-      ratioBarHint: 'Click a card to filter',
       filterBarAria: 'Filter and search articles',
       categoryTabsAria: 'Category filter',
       tabAll: 'All',
@@ -172,19 +152,20 @@
       emptyFilterHeading: 'No articles match your filter',
       emptyFilterDesc: 'Try choosing another category or clearing your search.',
       emptyFilterBtn: 'Reset filters',
-      topStorySectionAria: 'Top story',
-      topStoryBadge: 'Top Pick',
-      topStoryHeading: 'Most Important Story Today',
+      topStorySectionAria: 'Cover story',
+      topStoryHeading: 'COVER STORY · Lead Report',
+      topStoryBadge: "Editor's Top Pick",
       gridSectionAria: 'Briefing article list',
-      gridHeadingDefault: 'Briefing Feed',
+      gridHeadingDefault: 'Featured & Briefings',
       footerDisclaimerTitle: 'Note: Summaries are written by AI. Please check the original articles.',
       footerDisclaimerBody:
         'The summaries and PM insights on this page are generated by AI to help you read quickly. Before making business decisions, please open the original source links to check all facts and numbers.',
       footerUpdatedPrefix: 'Created at: ',
       backToTop: '↑ Back to top',
-      pmHeadingHero: 'PM Insights · Product Strategy',
-      pmHeadingCard: 'PM Insights',
+      pmHeadingHero: 'Editorial PM Note',
+      pmHeadingCard: 'PM Note',
       readOriginal: 'Read original ↗',
+      coverGraphicCaption: 'Section Artwork · Editorial Desk',
       scrapBtnLabel: 'Scrap',
       scrappedBtnLabel: 'Saved',
       unscrapBtnLabel: 'Unscrap',
@@ -197,19 +178,19 @@
       scrapExportAria: 'Export scraps as JSON file',
       scrapImportLabel: 'Import',
       scrapImportAria: 'Import scraps from JSON file',
-      scrapViewBadge: 'Personal Scrap Archive',
+      scrapViewBadge: 'PERSONAL ARCHIVE',
       scrapViewHeading: 'Scrap Library',
       scrapViewSubtitle:
-        'Browse your saved articles grouped by the date they were saved (newest first), or export and import JSON backups without duplicates.',
+        'Browse your saved articles grouped by saved date (newest first), or export and import JSON backups without duplicates.',
       scrapFilterBarAria: 'Filter and search saved articles',
       scrapCategoryTabsAria: 'Scrap library category filter',
-      scrapSearchPlaceholder: 'Search saved articles by title, summary, tags... (Press /)',
+      scrapSearchPlaceholder: 'Search saved articles... (Press /)',
       scrapSearchAria: 'Search saved articles by title, summary, and tags',
       scrapSearchClearAria: 'Clear library search',
       scrapInlineResetBtn: 'Reset library filters ↺',
       emptyScrapHeading: 'No saved articles yet',
       emptyScrapDesc:
-        "Click the Scrap button on any article card in Today's Briefing to save it here, or import a backup JSON file.",
+        "Click the Scrap button on any article in Today's Briefing to save it here, or import a backup JSON file.",
       emptyScrapBtn: "Back to Today's Briefing",
       emptyScrapFilterHeading: 'No saved articles match your filter',
       emptyScrapFilterDesc: 'Try choosing another category or clearing your search in the library.',
@@ -218,115 +199,46 @@
     }
   };
 
-  const HEADER_SCRAP_BTN_CLASSES = {
-    inactive:
-      'inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-surface-light dark:bg-surface-dark border border-slate-200/80 dark:border-slate-800 shadow-soft text-xs sm:text-sm font-semibold text-ink-primary dark:text-ink-darkPrimary hover:bg-surface-subtle dark:hover:bg-surface-darkSubtle transition-all duration-150 tabular-nums',
-    active:
-      'inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-accent text-white dark:bg-accent-dark dark:text-canvas-dark border border-accent dark:border-accent-dark shadow-soft text-xs sm:text-sm font-bold hover:opacity-95 transition-all duration-150 tabular-nums',
-    badgeInactive:
-      'inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-xs font-bold bg-accent-soft text-accent dark:bg-surface-darkSubtle dark:text-accent-dark tabular-nums',
-    badgeActive:
-      'inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-xs font-bold bg-white/20 text-white dark:bg-canvas-dark/20 dark:text-canvas-dark tabular-nums'
-  };
-
-  const TAB_CLASSES = {
-    inactive:
-      'cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold border border-slate-300 dark:border-slate-700 bg-slate-100 bg-surface-subtle dark:bg-slate-800 dark:bg-surface-darkSubtle text-slate-700 text-ink-body dark:text-slate-300 dark:text-ink-darkBody hover:bg-slate-200 dark:hover:bg-surface-darkMuted transition-all duration-150 tabular-nums',
-    activeAll:
-      'cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold border bg-slate-900 bg-ink-primary text-white border-slate-900 border-ink-primary dark:bg-slate-50 dark:bg-ink-darkPrimary dark:text-slate-950 dark:text-canvas-dark dark:border-slate-50 dark:border-ink-darkPrimary shadow-sm transition-all duration-150 tabular-nums'
-  };
-
-  const SCRAP_TAB_CLASSES = {
-    inactive:
-      'scrap-cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold border border-slate-300 dark:border-slate-700 bg-slate-100 bg-surface-subtle dark:bg-slate-800 dark:bg-surface-darkSubtle text-slate-700 text-ink-body dark:text-slate-300 dark:text-ink-darkBody hover:bg-slate-200 dark:hover:bg-surface-darkMuted transition-all duration-150 tabular-nums',
-    activeAll:
-      'scrap-cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold border bg-slate-900 bg-ink-primary text-white border-slate-900 border-ink-primary dark:bg-slate-50 dark:bg-ink-darkPrimary dark:text-slate-950 dark:text-canvas-dark dark:border-slate-50 dark:border-ink-darkPrimary shadow-sm transition-all duration-150 tabular-nums'
-  };
-
   const CATEGORY_META = {
     'Golf & Sports Tech': {
-      idPrefix: 'golf',
+      key: 'golf',
       symbol: '●',
       label: 'Golf & Sports Tech',
       koLabel: '골프·스포츠',
       enLabel: 'Golf & Sports',
-      tabKoText: '● 골프·스포츠 (Golf)',
-      tabEnText: '● Golf & Sports Tech',
-      heroBadgeClass:
-        'inline-flex items-center gap-1.5 px-3 py-1 text-xs font-bold border rounded-full bg-cat-golfBg text-cat-golfText border-cat-golfBorder dark:bg-cat-golfDarkBg/60 dark:text-cat-golfDarkText dark:border-cat-golfDarkBorder/50',
-      cardBadgeClass:
-        'inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold border truncate rounded-full bg-cat-golfBg text-cat-golfText border-cat-golfBorder dark:bg-cat-golfDarkBg/60 dark:text-cat-golfDarkText dark:border-cat-golfDarkBorder/50',
-      activeTabClass:
-        'cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all duration-150 tabular-nums bg-emerald-800 bg-cat-golfText text-white border-emerald-800 border-cat-golfText dark:bg-emerald-500 dark:bg-cat-golfAccent dark:text-slate-950 dark:text-canvas-dark dark:border-emerald-500 dark:border-cat-golfAccent shadow-sm',
-      activeScrapTabClass:
-        'scrap-cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all duration-150 tabular-nums bg-emerald-800 bg-cat-golfText text-white border-emerald-800 border-cat-golfText dark:bg-emerald-500 dark:bg-cat-golfAccent dark:text-slate-950 dark:text-canvas-dark dark:border-emerald-500 dark:border-cat-golfAccent shadow-sm',
-      pmBoxClass:
-        'rounded-xl p-4 border bg-cat-golfBg/45 dark:bg-cat-golfDarkBg/25 border-cat-golfBorder/80 dark:border-cat-golfDarkBorder/40',
-      pmDotClass: 'w-2 h-2 rounded-full bg-cat-golfAccent',
-      pmLabelClass: 'text-xs font-bold text-cat-golfText dark:text-cat-golfDarkText'
+      tabKoText: '● 골프·스포츠',
+      tabEnText: '● Golf & Sports',
+      artSrc: './assets/art/art-golf.svg'
     },
     'AI Agents & LLM': {
-      idPrefix: 'ai',
+      key: 'ai',
       symbol: '◆',
       label: 'AI Agents & LLM',
       koLabel: 'AI 에이전트',
       enLabel: 'AI Agents',
-      tabKoText: '◆ AI 에이전트 (AI)',
-      tabEnText: '◆ AI Agents & LLM',
-      heroBadgeClass:
-        'inline-flex items-center gap-1.5 px-3 py-1 text-xs font-bold border rounded-lg bg-cat-aiBg text-cat-aiText border-cat-aiBorder dark:bg-cat-aiDarkBg/60 dark:text-cat-aiDarkText dark:border-cat-aiDarkBorder/50',
-      cardBadgeClass:
-        'inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold border truncate rounded-lg bg-cat-aiBg text-cat-aiText border-cat-aiBorder dark:bg-cat-aiDarkBg/60 dark:text-cat-aiDarkText dark:border-cat-aiDarkBorder/50',
-      activeTabClass:
-        'cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all duration-150 tabular-nums bg-indigo-800 bg-cat-aiText text-white border-indigo-800 border-cat-aiText dark:bg-indigo-400 dark:text-slate-950 dark:text-canvas-dark dark:border-indigo-400 shadow-sm',
-      activeScrapTabClass:
-        'scrap-cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all duration-150 tabular-nums bg-indigo-800 bg-cat-aiText text-white border-indigo-800 border-cat-aiText dark:bg-indigo-400 dark:text-slate-950 dark:text-canvas-dark dark:border-indigo-400 shadow-sm',
-      pmBoxClass:
-        'rounded-xl p-4 border bg-cat-aiBg/45 dark:bg-cat-aiDarkBg/25 border-cat-aiBorder/80 dark:border-cat-aiDarkBorder/40',
-      pmDotClass: 'w-2 h-2 rounded-full bg-cat-aiAccent',
-      pmLabelClass: 'text-xs font-bold text-cat-aiText dark:text-cat-aiDarkText'
+      tabKoText: '◆ AI 에이전트',
+      tabEnText: '◆ AI Agents',
+      artSrc: './assets/art/art-ai.svg'
     },
     'US-Korea Macro Economy': {
-      idPrefix: 'macro',
+      key: 'macro',
       symbol: '■',
       label: 'US-Korea Macro Economy',
       koLabel: '한·미 거시경제',
       enLabel: 'US-KR Macro',
-      tabKoText: '■ 한·미 거시경제 (Macro)',
-      tabEnText: '■ US-Korea Macro Economy',
-      heroBadgeClass:
-        'inline-flex items-center gap-1.5 px-3 py-1 text-xs font-bold border rounded-md bg-cat-macroBg text-cat-macroText border-cat-macroBorder dark:bg-cat-macroDarkBg/60 dark:text-cat-macroDarkText dark:border-cat-macroDarkBorder/50',
-      cardBadgeClass:
-        'inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold border truncate rounded-md bg-cat-macroBg text-cat-macroText border-cat-macroBorder dark:bg-cat-macroDarkBg/60 dark:text-cat-macroDarkText dark:border-cat-macroDarkBorder/50',
-      activeTabClass:
-        'cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all duration-150 tabular-nums bg-amber-800 bg-cat-macroText text-white border-amber-800 border-cat-macroText dark:bg-amber-500 dark:bg-cat-macroAccent dark:text-slate-950 dark:text-canvas-dark dark:border-amber-500 dark:border-cat-macroAccent shadow-sm',
-      activeScrapTabClass:
-        'scrap-cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all duration-150 tabular-nums bg-amber-800 bg-cat-macroText text-white border-amber-800 border-cat-macroText dark:bg-amber-500 dark:bg-cat-macroAccent dark:text-slate-950 dark:text-canvas-dark dark:border-amber-500 dark:border-cat-macroAccent shadow-sm',
-      pmBoxClass:
-        'rounded-xl p-4 border bg-cat-macroBg/55 dark:bg-cat-macroDarkBg/25 border-cat-macroBorder/80 dark:border-cat-macroDarkBorder/40',
-      pmDotClass: 'w-2 h-2 rounded-full bg-cat-macroAccent',
-      pmLabelClass: 'text-xs font-bold text-cat-macroText dark:text-cat-macroDarkText'
+      tabKoText: '■ 한·미 거시경제',
+      tabEnText: '■ US-KR Macro',
+      artSrc: './assets/art/art-macro.svg'
     },
     'Science & Research': {
-      idPrefix: 'sci',
+      key: 'sci',
       symbol: '▲',
       label: 'Science & Research',
       koLabel: '과학·연구',
       enLabel: 'Science',
-      tabKoText: '▲ 과학·연구 (Science)',
-      tabEnText: '▲ Science & Research',
-      heroBadgeClass:
-        'inline-flex items-center gap-1.5 px-3 py-1 text-xs font-bold border rounded-xl bg-cat-sciBg text-cat-sciText border-cat-sciBorder dark:bg-cat-sciDarkBg/60 dark:text-cat-sciDarkText dark:border-cat-sciDarkBorder/50',
-      cardBadgeClass:
-        'inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold border truncate rounded-xl bg-cat-sciBg text-cat-sciText border-cat-sciBorder dark:bg-cat-sciDarkBg/60 dark:text-cat-sciDarkText dark:border-cat-sciDarkBorder/50',
-      activeTabClass:
-        'cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all duration-150 tabular-nums bg-rose-800 bg-cat-sciText text-white border-rose-800 border-cat-sciText dark:bg-rose-400 dark:text-slate-950 dark:text-canvas-dark dark:border-rose-400 shadow-sm',
-      activeScrapTabClass:
-        'scrap-cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all duration-150 tabular-nums bg-rose-800 bg-cat-sciText text-white border-rose-800 border-cat-sciText dark:bg-rose-400 dark:text-slate-950 dark:text-canvas-dark dark:border-rose-400 shadow-sm',
-      pmBoxClass:
-        'rounded-xl p-4 border bg-cat-sciBg/50 dark:bg-cat-sciDarkBg/25 border-cat-sciBorder/80 dark:border-cat-sciDarkBorder/40',
-      pmDotClass: 'w-2 h-2 rounded-full bg-cat-sciAccent',
-      pmLabelClass: 'text-xs font-bold text-cat-sciText dark:text-cat-sciDarkText'
+      tabKoText: '▲ 과학·연구',
+      tabEnText: '▲ Science',
+      artSrc: './assets/art/art-sci.svg'
     }
   };
 
@@ -336,73 +248,6 @@
     macro: 'US-Korea Macro Economy',
     sci: 'Science & Research'
   };
-
-  const DEFAULT_CAT_META = {
-    idPrefix: 'other',
-    symbol: '•',
-    label: '',
-    koLabel: '',
-    enLabel: '',
-    tabKoText: '',
-    tabEnText: '',
-    heroBadgeClass:
-      'inline-flex items-center gap-1.5 px-3 py-1 text-xs font-bold border rounded-full bg-surface-subtle text-ink-primary border-slate-200 dark:bg-surface-darkSubtle dark:text-ink-darkPrimary dark:border-slate-700',
-    cardBadgeClass:
-      'inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold border truncate rounded-full bg-surface-subtle text-ink-primary border-slate-200 dark:bg-surface-darkSubtle dark:text-ink-darkPrimary dark:border-slate-700',
-    activeTabClass:
-      'cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold border bg-slate-900 bg-ink-primary text-white border-slate-900 border-ink-primary dark:bg-slate-50 dark:bg-ink-darkPrimary dark:text-slate-950 dark:text-canvas-dark dark:border-slate-50 dark:border-ink-darkPrimary shadow-sm transition-all duration-150 tabular-nums',
-    activeScrapTabClass:
-      'scrap-cat-tab px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold border bg-slate-900 bg-ink-primary text-white border-slate-900 border-ink-primary dark:bg-slate-50 dark:bg-ink-darkPrimary dark:text-slate-950 dark:text-canvas-dark dark:border-slate-50 dark:border-ink-darkPrimary shadow-sm transition-all duration-150 tabular-nums',
-    pmBoxClass:
-      'rounded-xl p-4 border bg-surface-subtle dark:bg-surface-darkSubtle border-slate-200 dark:border-slate-700',
-    pmDotClass: 'w-2 h-2 rounded-full bg-accent dark:bg-accent-dark',
-    pmLabelClass: 'text-xs font-bold text-accent dark:text-accent-dark'
-  };
-
-  function inferCategoryFromId(idStr) {
-    if (typeof idStr !== 'string') return '';
-    const match =
-      idStr.match(/^\d{4}-\d{2}-\d{2}-(golf|ai|macro|sci)-\d+/i) ||
-      idStr.match(/(?:^|[-_])(golf|ai|macro|sci)(?:[-_]|$)/i);
-    if (!match) return '';
-    const prefix = match[1].toLowerCase();
-    return CATEGORY_BY_PREFIX[prefix] || '';
-  }
-
-  function resolveArticleCategory(article) {
-    if (!article || typeof article !== 'object') return '';
-    const rawCat = typeof article.category === 'string' ? article.category.trim() : '';
-    if (rawCat) return rawCat;
-    return inferCategoryFromId(article.id);
-  }
-
-  function getCategoryMeta(categoryName) {
-    const safeName = typeof categoryName === 'string' ? categoryName.trim() : '';
-    if (safeName && Object.prototype.hasOwnProperty.call(CATEGORY_META, safeName)) {
-      return CATEGORY_META[safeName];
-    }
-    const fallbackLabel = safeName || (state.lang === 'en' ? 'Other' : '기타');
-    return {
-      ...DEFAULT_CAT_META,
-      label: fallbackLabel,
-      koLabel: fallbackLabel,
-      enLabel: fallbackLabel,
-      tabKoText: `${DEFAULT_CAT_META.symbol} ${fallbackLabel}`,
-      tabEnText: `${DEFAULT_CAT_META.symbol} ${fallbackLabel}`
-    };
-  }
-
-  function formatCategoryBadgeText(catMeta) {
-    if (!catMeta) return '';
-    if (
-      state.lang === 'ko' &&
-      catMeta.koLabel &&
-      catMeta.koLabel !== catMeta.label
-    ) {
-      return `${catMeta.symbol} ${catMeta.label} · ${catMeta.koLabel}`;
-    }
-    return `${catMeta.symbol} ${catMeta.label}`;
-  }
 
   const state = {
     view: 'briefing',
@@ -427,18 +272,14 @@
     return state.lang === 'en' ? UI_TEXT.en : UI_TEXT.ko;
   }
 
-  function pickArticleField(enValue, koValue) {
-    if (state.lang === 'en') {
-      const cleanEn = typeof enValue === 'string' ? enValue.trim() : '';
-      if (cleanEn.length > 0) {
-        return cleanEn;
-      }
-    }
-    const cleanKo = typeof koValue === 'string' ? koValue.trim() : '';
-    if (cleanKo.length > 0) {
-      return cleanKo;
-    }
-    return typeof enValue === 'string' ? enValue.trim() : '';
+  function setTextById(id, text) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = text;
+  }
+
+  function setAttrById(id, attr, value) {
+    const el = document.getElementById(id);
+    if (el) el.setAttribute(attr, value);
   }
 
   function getStorage(key, fallback) {
@@ -454,26 +295,69 @@
     try {
       window.localStorage.setItem(key, value);
     } catch (_) {
-      // localStorage 접근 불가 시에도 화면 정상 동작 보장 (SPEC.md 3.5 & 5.7)
+      // localStorage 접근 불가 시에도 정상 동작 보장 (SPEC.md 3.5 & 5.7)
     }
+  }
+
+  function inferCategoryFromId(idStr) {
+    if (typeof idStr !== 'string') return '';
+    const match =
+      idStr.match(/^\d{4}-\d{2}-\d{2}-(golf|ai|macro|sci)-\d+/i) ||
+      idStr.match(/(?:^|[-_])(golf|ai|macro|sci)(?:[-_]|$)/i);
+    if (!match) return '';
+    return CATEGORY_BY_PREFIX[match[1].toLowerCase()] || '';
+  }
+
+  function resolveArticleCategory(article) {
+    if (!article || typeof article !== 'object') return '';
+    const rawCat = typeof article.category === 'string' ? article.category.trim() : '';
+    if (rawCat) return rawCat;
+    return inferCategoryFromId(article.id);
+  }
+
+  function getCategoryMeta(categoryName) {
+    const safeName = typeof categoryName === 'string' ? categoryName.trim() : '';
+    if (safeName && Object.prototype.hasOwnProperty.call(CATEGORY_META, safeName)) {
+      return CATEGORY_META[safeName];
+    }
+    const fallback = safeName || (state.lang === 'en' ? 'Other' : '기타');
+    return {
+      key: 'other',
+      symbol: '•',
+      label: fallback,
+      koLabel: fallback,
+      enLabel: fallback,
+      tabKoText: `• ${fallback}`,
+      tabEnText: `• ${fallback}`,
+      artSrc: './assets/art/art-macro.svg'
+    };
+  }
+
+  function formatCategoryBadgeText(meta) {
+    if (state.lang === 'ko' && meta.koLabel && meta.koLabel !== meta.label) {
+      return `${meta.symbol} ${meta.koLabel} · ${meta.label}`;
+    }
+    return `${meta.symbol} ${meta.label}`;
+  }
+
+  function pickArticleField(enValue, koValue) {
+    if (state.lang === 'en') {
+      const cleanEn = typeof enValue === 'string' ? enValue.trim() : '';
+      if (cleanEn.length > 0) return cleanEn;
+    }
+    const cleanKo = typeof koValue === 'string' ? koValue.trim() : '';
+    if (cleanKo.length > 0) return cleanKo;
+    return typeof enValue === 'string' ? enValue.trim() : '';
   }
 
   function formatTodayDate(dateObj) {
     if (state.lang === 'en') {
-      const daysEn = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-      const monthsEn = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-      const mName = monthsEn[dateObj.getMonth()];
-      const d = dateObj.getDate();
-      const y = dateObj.getFullYear();
-      const dayName = daysEn[dateObj.getDay()];
-      return `${mName} ${d}, ${y} (${dayName})`;
+      const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+      const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      return `${months[dateObj.getMonth()]} ${dateObj.getDate()}, ${dateObj.getFullYear()} (${days[dateObj.getDay()]})`;
     }
-    const daysKo = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
-    const y = dateObj.getFullYear();
-    const m = dateObj.getMonth() + 1;
-    const d = dateObj.getDate();
-    const dayName = daysKo[dateObj.getDay()];
-    return `${y}년 ${m}월 ${d}일 (${dayName})`;
+    const days = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
+    return `${dateObj.getFullYear()}년 ${dateObj.getMonth() + 1}월 ${dateObj.getDate()}일 (${days[dateObj.getDay()]})`;
   }
 
   function formatTimestamp(isoString) {
@@ -490,76 +374,45 @@
 
   function getSavedDateKey(entry) {
     if (!entry || typeof entry !== 'object') return 'Unknown';
-    const rawTs = String(
-      entry.scrapped_at || entry.saved_at || entry.scrappedAt || entry.savedAt || ''
-    ).trim();
-    if (/^\d{4}-\d{2}-\d{2}$/.test(rawTs)) {
-      return rawTs;
-    }
+    const rawTs = String(entry.scrapped_at || entry.saved_at || entry.scrappedAt || entry.savedAt || '').trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(rawTs)) return rawTs;
     if (rawTs) {
       const parsed = new Date(rawTs);
       if (!Number.isNaN(parsed.getTime())) {
-        const y = parsed.getFullYear();
-        const m = String(parsed.getMonth() + 1).padStart(2, '0');
-        const d = String(parsed.getDate()).padStart(2, '0');
-        return `${y}-${m}-${d}`;
+        return `${parsed.getFullYear()}-${String(parsed.getMonth() + 1).padStart(2, '0')}-${String(parsed.getDate()).padStart(2, '0')}`;
       }
-      const prefixMatch = rawTs.match(/^(\d{4}-\d{2}-\d{2})/);
-      if (prefixMatch) {
-        return prefixMatch[1];
-      }
+      const match = rawTs.match(/^(\d{4}-\d{2}-\d{2})/);
+      if (match) return match[1];
     }
-    if (
-      typeof entry.published_date === 'string' &&
-      /^\d{4}-\d{2}-\d{2}/.test(entry.published_date)
-    ) {
+    if (typeof entry.published_date === 'string' && /^\d{4}-\d{2}-\d{2}/.test(entry.published_date)) {
       return entry.published_date.slice(0, 10);
     }
     const now = new Date();
-    const y = now.getFullYear();
-    const m = String(now.getMonth() + 1).padStart(2, '0');
-    const d = String(now.getDate()).padStart(2, '0');
-    return `${y}-${m}-${d}`;
+    return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
   }
 
   function formatSavedDateGroupHeading(dateKey) {
     const match = String(dateKey || '').match(/^(\d{4})-(\d{2})-(\d{2})$/);
     if (!match) return String(dateKey || '');
-    const y = Number(match[1]);
-    const m = Number(match[2]);
-    const d = Number(match[3]);
-    const dateObj = new Date(y, m - 1, d);
+    const dateObj = new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
     if (Number.isNaN(dateObj.getTime())) return String(dateKey);
-
     if (state.lang === 'en') {
-      const daysEn = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-      const monthsEn = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-      const dayName = daysEn[dateObj.getDay()];
-      const monthName = monthsEn[dateObj.getMonth()];
-      return `${monthName} ${d}, ${y} (${dayName}) · ${dateKey}`;
+      const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+      const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      return `${months[dateObj.getMonth()]} ${Number(match[3])}, ${Number(match[1])} (${days[dateObj.getDay()]}) · ${dateKey}`;
     }
-    const daysKo = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
-    const dayName = daysKo[dateObj.getDay()];
-    return `${y}년 ${m}월 ${d}일 (${dayName}) · ${dateKey}`;
+    const days = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
+    return `${Number(match[1])}년 ${Number(match[2])}월 ${Number(match[3])}일 (${days[dateObj.getDay()]}) · ${dateKey}`;
   }
 
   function normalizeScrapEntry(raw, indexFallback) {
     if (!raw || typeof raw !== 'object') return null;
-    const baseArticle =
-      raw.article && typeof raw.article === 'object' ? raw.article : raw;
-    const id = String(
-      baseArticle.id || raw.id || baseArticle.source_url || baseArticle.original_title || ''
-    ).trim();
+    const base = raw.article && typeof raw.article === 'object' ? raw.article : raw;
+    const id = String(base.id || raw.id || base.source_url || base.original_title || '').trim();
     if (!id) return null;
 
     const scrappedAt = String(
-      raw.scrapped_at ||
-        raw.saved_at ||
-        raw.scrappedAt ||
-        raw.savedAt ||
-        baseArticle.scrapped_at ||
-        baseArticle.saved_at ||
-        new Date().toISOString()
+      raw.scrapped_at || raw.saved_at || raw.scrappedAt || raw.savedAt || base.scrapped_at || base.saved_at || new Date().toISOString()
     );
     const parsedMs = new Date(scrappedAt).getTime();
     const scrappedOrder =
@@ -569,24 +422,21 @@
         ? parsedMs
         : Date.now() - (indexFallback || 0);
 
-    const resolvedCategory =
-      resolveArticleCategory(baseArticle) || resolveArticleCategory(raw);
-
     const cleanArticle = {
       id,
-      category: resolvedCategory,
-      importance_score: Number(baseArticle.importance_score) || 0,
-      published_date: baseArticle.published_date || '',
-      source_name: baseArticle.source_name || '',
-      source_url: baseArticle.source_url || '#',
-      original_title: baseArticle.original_title || '',
-      korean_title: baseArticle.korean_title || '',
-      summary: baseArticle.summary || '',
-      pm_insights: baseArticle.pm_insights || '',
-      english_title: baseArticle.english_title || '',
-      summary_en: baseArticle.summary_en || '',
-      pm_insights_en: baseArticle.pm_insights_en || '',
-      tags: Array.isArray(baseArticle.tags) ? baseArticle.tags.slice() : []
+      category: resolveArticleCategory(base) || resolveArticleCategory(raw),
+      importance_score: Number(base.importance_score) || 0,
+      published_date: base.published_date || '',
+      source_name: base.source_name || '',
+      source_url: base.source_url || '#',
+      original_title: base.original_title || '',
+      korean_title: base.korean_title || '',
+      summary: base.summary || '',
+      pm_insights: base.pm_insights || '',
+      english_title: base.english_title || '',
+      summary_en: base.summary_en || '',
+      pm_insights_en: base.pm_insights_en || '',
+      tags: Array.isArray(base.tags) ? base.tags.slice() : []
     };
 
     return {
@@ -601,20 +451,15 @@
 
   function sortScrapsNewestFirst(list) {
     return list.sort((a, b) => {
-      const dateA = getSavedDateKey(a);
-      const dateB = getSavedDateKey(b);
-      if (dateA !== dateB) {
-        return dateB.localeCompare(dateA);
-      }
+      const dateDiff = getSavedDateKey(b).localeCompare(getSavedDateKey(a));
+      if (dateDiff !== 0) return dateDiff;
       const orderDiff = (Number(b.scrapped_order) || 0) - (Number(a.scrapped_order) || 0);
       if (orderDiff !== 0) return orderDiff;
-      const msA = new Date(a.scrapped_at || 0).getTime() || 0;
-      const msB = new Date(b.scrapped_at || 0).getTime() || 0;
-      return msB - msA;
+      return (new Date(b.scrapped_at || 0).getTime() || 0) - (new Date(a.scrapped_at || 0).getTime() || 0);
     });
   }
 
-  function extractScrapArrayFromParsed(parsed) {
+  function extractScrapArray(parsed) {
     if (Array.isArray(parsed)) return parsed;
     if (!parsed || typeof parsed !== 'object') return [];
     if (Array.isArray(parsed.scraps)) return parsed.scraps;
@@ -624,25 +469,24 @@
   }
 
   function initScraps() {
-    const rawJson = getStorage(STORAGE_KEYS.SCRAPS, null);
-    if (!rawJson) {
+    const raw = getStorage(STORAGE_KEYS.SCRAPS, null);
+    if (!raw) {
       state.scraps = [];
       return;
     }
     try {
-      const parsed = JSON.parse(rawJson);
-      const list = extractScrapArrayFromParsed(parsed);
-      const seenIds = new Set();
-      const normalized = [];
+      const list = extractScrapArray(JSON.parse(raw));
+      const seen = new Set();
+      const out = [];
       list.forEach((item, idx) => {
         const entry = normalizeScrapEntry(item, idx);
-        if (entry && !seenIds.has(entry.id)) {
-          seenIds.add(entry.id);
-          normalized.push(entry);
+        if (entry && !seen.has(entry.id)) {
+          seen.add(entry.id);
+          out.push(entry);
         }
       });
-      sortScrapsNewestFirst(normalized);
-      state.scraps = normalized;
+      sortScrapsNewestFirst(out);
+      state.scraps = out;
     } catch (_) {
       state.scraps = [];
     }
@@ -652,47 +496,42 @@
     setStorage(STORAGE_KEYS.SCRAPS, JSON.stringify(state.scraps));
   }
 
-  function enrichScrapsWithFetchedArticles(fetchedArticles) {
-    if (!Array.isArray(fetchedArticles) || state.scraps.length === 0) return;
+  function enrichScrapsWithFetchedArticles(fetched) {
+    if (!Array.isArray(fetched) || state.scraps.length === 0) return;
     const byId = new Map();
-    fetchedArticles.forEach((art) => {
-      if (art && art.id) {
-        byId.set(String(art.id), art);
-      }
+    fetched.forEach((a) => {
+      if (a && a.id) byId.set(String(a.id), a);
     });
-
-    let updated = false;
+    let changed = false;
     state.scraps = state.scraps.map((entry) => {
       const fresh = byId.get(String(entry.id));
       if (!fresh) return entry;
-      const merged = normalizeScrapEntry(
-        {
-          ...fresh,
-          ...entry,
-          english_title: entry.english_title || fresh.english_title || '',
-          summary_en: entry.summary_en || fresh.summary_en || '',
-          pm_insights_en: entry.pm_insights_en || fresh.pm_insights_en || '',
-          scrapped_at: entry.scrapped_at,
-          scrapped_order: entry.scrapped_order
-        },
-        0
+      changed = true;
+      return (
+        normalizeScrapEntry(
+          {
+            ...fresh,
+            ...entry,
+            english_title: entry.english_title || fresh.english_title || '',
+            summary_en: entry.summary_en || fresh.summary_en || '',
+            pm_insights_en: entry.pm_insights_en || fresh.pm_insights_en || '',
+            scrapped_at: entry.scrapped_at,
+            scrapped_order: entry.scrapped_order
+          },
+          0
+        ) || entry
       );
-      updated = true;
-      return merged || entry;
     });
-
-    if (updated) {
-      saveScraps();
-    }
+    if (changed) saveScraps();
   }
 
-  function getScrapEntry(articleId) {
-    if (!articleId) return null;
-    return state.scraps.find((item) => item.id === String(articleId)) || null;
+  function getScrapEntry(id) {
+    if (!id) return null;
+    return state.scraps.find((item) => item.id === String(id)) || null;
   }
 
-  function isScrapped(articleId) {
-    return Boolean(getScrapEntry(articleId));
+  function isScrapped(id) {
+    return Boolean(getScrapEntry(id));
   }
 
   function updateScrapCountUI() {
@@ -700,57 +539,34 @@
     setTextById('scrap-library-count', String(count));
     setTextById(
       'scrap-view-total-badge',
-      state.lang === 'en'
-        ? `${count} ${count === 1 ? 'article' : 'articles'} saved`
-        : `총 ${count}건 보관 중`
+      state.lang === 'en' ? `${count} ${count === 1 ? 'article' : 'articles'} saved` : `총 ${count}건 보관 중`
     );
-
-    const headerBtn = document.getElementById('scrap-library-btn');
-    const countBadge = document.getElementById('scrap-library-count');
-    const isScrapView = state.view === 'scraps';
-    if (headerBtn) {
-      headerBtn.setAttribute('aria-pressed', isScrapView ? 'true' : 'false');
-      headerBtn.className = isScrapView
-        ? HEADER_SCRAP_BTN_CLASSES.active
-        : HEADER_SCRAP_BTN_CLASSES.inactive;
-    }
-    if (countBadge) {
-      countBadge.className = isScrapView
-        ? HEADER_SCRAP_BTN_CLASSES.badgeActive
-        : HEADER_SCRAP_BTN_CLASSES.badgeInactive;
+    const btn = document.getElementById('scrap-library-btn');
+    if (btn) {
+      const active = state.view === 'scraps';
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.classList.toggle('is-active', active);
     }
   }
 
   function toggleScrap(article) {
     if (!article) return;
-    const articleId = String(
-      article.id || article.source_url || article.original_title || ''
-    ).trim();
-    if (!articleId) return;
+    const id = String(article.id || article.source_url || article.original_title || '').trim();
+    if (!id) return;
 
-    if (isScrapped(articleId)) {
-      state.scraps = state.scraps.filter((item) => item.id !== articleId);
+    if (isScrapped(id)) {
+      state.scraps = state.scraps.filter((item) => item.id !== id);
     } else {
-      const nowIso = new Date().toISOString();
-      const topOrder = state.scraps.reduce(
-        (max, item) => Math.max(max, Number(item.scrapped_order) || 0),
-        Date.now()
-      );
-      const newEntry = normalizeScrapEntry(
-        {
-          ...article,
-          id: articleId,
-          scrapped_at: nowIso,
-          scrapped_order: topOrder + 1
-        },
+      const topOrder = state.scraps.reduce((max, item) => Math.max(max, Number(item.scrapped_order) || 0), Date.now());
+      const entry = normalizeScrapEntry(
+        { ...article, id, scrapped_at: new Date().toISOString(), scrapped_order: topOrder + 1 },
         0
       );
-      if (newEntry) {
-        state.scraps.unshift(newEntry);
+      if (entry) {
+        state.scraps.unshift(entry);
         sortScrapsNewestFirst(state.scraps);
       }
     }
-
     saveScraps();
     updateScrapCountUI();
     updateCategoryTabsUI();
@@ -760,14 +576,13 @@
   }
 
   function renderBackupNotice() {
-    const noticeEl = document.getElementById('scrap-backup-notice');
-    if (!noticeEl) return;
+    const el = document.getElementById('scrap-backup-notice');
+    if (!el) return;
     if (!state.backupNotice) {
-      noticeEl.classList.add('hidden');
-      noticeEl.textContent = '';
+      el.classList.add('hidden');
+      el.textContent = '';
       return;
     }
-
     const info = state.backupNotice;
     let msg = '';
     if (info.type === 'exported') {
@@ -780,118 +595,74 @@
         state.lang === 'en'
           ? `Imported ${info.added} new ${info.added === 1 ? 'article' : 'articles'} (${info.skipped} duplicate${info.skipped === 1 ? '' : 's'} skipped · ${info.total} total).`
           : `스크랩 ${info.added}건을 새로 가져왔습니다 (중복 ${info.skipped}건 제외 · 총 ${info.total}건).`;
-    } else if (info.type === 'error') {
+    } else {
       msg =
         state.lang === 'en'
           ? 'Could not import file. Please choose a valid scrap JSON file.'
           : '파일을 가져오지 못했습니다. 유효한 스크랩 JSON 파일인지 확인해 주세요.';
     }
-
-    noticeEl.textContent = msg;
-    noticeEl.classList.remove('hidden');
+    el.textContent = msg;
+    el.classList.remove('hidden');
   }
 
   function exportScrapsJson() {
     const jsonStr = JSON.stringify(state.scraps, null, 2);
     const now = new Date();
-    const y = now.getFullYear();
-    const m = String(now.getMonth() + 1).padStart(2, '0');
-    const d = String(now.getDate()).padStart(2, '0');
-    const filename = `daily_brief_scraps_${y}-${m}-${d}.json`;
-
+    const filename = `daily_brief_scraps_${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}.json`;
     try {
       const blob = new Blob([jsonStr], { type: 'application/json;charset=utf-8' });
       const url = URL.createObjectURL(blob);
-      const link = document.createElement('a');
-      link.href = url;
-      link.download = filename;
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      setTimeout(() => {
-        URL.revokeObjectURL(url);
-      }, 200);
-    } catch (_) {
-      // 다운로드 API가 제한된 환경에서도 예외 없이 동작
-    }
-
-    state.backupNotice = {
-      type: 'exported',
-      total: state.scraps.length
-    };
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 200);
+    } catch (_) {}
+    state.backupNotice = { type: 'exported', total: state.scraps.length };
     renderBackupNotice();
   }
 
-  function mergeImportedScraps(rawInput) {
-    let parsed = rawInput;
-    if (typeof rawInput === 'string') {
-      parsed = JSON.parse(rawInput);
-    }
-    const candidateList = extractScrapArrayFromParsed(parsed);
-    if (!Array.isArray(candidateList)) {
-      throw new Error('Invalid JSON structure');
-    }
+  function mergeImportedScraps(text) {
+    const parsed = typeof text === 'string' ? JSON.parse(text) : text;
+    const list = extractScrapArray(parsed);
+    if (!Array.isArray(list)) throw new Error('Invalid JSON');
 
-    const existingById = new Map();
-    const existingByUrl = new Map();
-    state.scraps.forEach((entry) => {
-      existingById.set(entry.id, entry);
-      if (entry.source_url && entry.source_url !== '#') {
-        existingByUrl.set(entry.source_url, entry);
-      }
+    const byId = new Map();
+    const byUrl = new Map();
+    state.scraps.forEach((e) => {
+      byId.set(e.id, e);
+      if (e.source_url && e.source_url !== '#') byUrl.set(e.source_url, e);
     });
 
-    let addedCount = 0;
-    let skippedCount = 0;
-
-    candidateList.forEach((rawItem, idx) => {
-      const normalized = normalizeScrapEntry(rawItem, idx);
-      if (!normalized) return;
-
-      const hasSameId = existingById.has(normalized.id);
-      const hasSameUrl =
-        normalized.source_url &&
-        normalized.source_url !== '#' &&
-        existingByUrl.has(normalized.source_url);
-
-      if (hasSameId || hasSameUrl) {
-        skippedCount += 1;
-        const target = hasSameId
-          ? existingById.get(normalized.id)
-          : existingByUrl.get(normalized.source_url);
+    let added = 0;
+    let skipped = 0;
+    list.forEach((raw, idx) => {
+      const norm = normalizeScrapEntry(raw, idx);
+      if (!norm) return;
+      const dupId = byId.has(norm.id);
+      const dupUrl = norm.source_url && norm.source_url !== '#' && byUrl.has(norm.source_url);
+      if (dupId || dupUrl) {
+        skipped += 1;
+        const target = dupId ? byId.get(norm.id) : byUrl.get(norm.source_url);
         if (target) {
-          if (!target.english_title && normalized.english_title) {
-            target.english_title = normalized.english_title;
-          }
-          if (!target.summary_en && normalized.summary_en) {
-            target.summary_en = normalized.summary_en;
-          }
-          if (!target.pm_insights_en && normalized.pm_insights_en) {
-            target.pm_insights_en = normalized.pm_insights_en;
-          }
+          if (!target.english_title && norm.english_title) target.english_title = norm.english_title;
+          if (!target.summary_en && norm.summary_en) target.summary_en = norm.summary_en;
+          if (!target.pm_insights_en && norm.pm_insights_en) target.pm_insights_en = norm.pm_insights_en;
         }
         return;
       }
-
-      state.scraps.push(normalized);
-      existingById.set(normalized.id, normalized);
-      if (normalized.source_url && normalized.source_url !== '#') {
-        existingByUrl.set(normalized.source_url, normalized);
-      }
-      addedCount += 1;
+      state.scraps.push(norm);
+      byId.set(norm.id, norm);
+      if (norm.source_url && norm.source_url !== '#') byUrl.set(norm.source_url, norm);
+      added += 1;
     });
 
     sortScrapsNewestFirst(state.scraps);
     saveScraps();
     enrichScrapsWithFetchedArticles(state.articles);
-
-    state.backupNotice = {
-      type: 'imported',
-      added: addedCount,
-      skipped: skippedCount,
-      total: state.scraps.length
-    };
-
+    state.backupNotice = { type: 'imported', added, skipped, total: state.scraps.length };
     updateScrapCountUI();
     updateCategoryTabsUI();
     updateScrapCategoryTabsUI();
@@ -900,12 +671,11 @@
     renderBackupNotice();
   }
 
-  function handleImportFileChange(event) {
-    const input = event && event.target;
+  function handleImportFileChange(e) {
+    const input = e && e.target;
     const file = input && input.files && input.files[0];
     if (!file) return;
-
-    const onLoadedText = (text) => {
+    const done = (text) => {
       try {
         mergeImportedScraps(text);
       } catch (_) {
@@ -915,56 +685,43 @@
         input.value = '';
       }
     };
-
     if (typeof file.text === 'function') {
-      file
-        .text()
-        .then(onLoadedText)
-        .catch(() => {
-          state.backupNotice = { type: 'error' };
-          renderBackupNotice();
-          input.value = '';
-        });
-      return;
+      file.text().then(done).catch(() => {
+        state.backupNotice = { type: 'error' };
+        renderBackupNotice();
+        input.value = '';
+      });
+    } else {
+      const reader = new FileReader();
+      reader.onload = (ev) => done(String((ev.target && ev.target.result) || ''));
+      reader.onerror = () => {
+        state.backupNotice = { type: 'error' };
+        renderBackupNotice();
+        input.value = '';
+      };
+      reader.readAsText(file, 'utf-8');
     }
-
-    const reader = new FileReader();
-    reader.onload = (e) => {
-      onLoadedText(String((e && e.target && e.target.result) || ''));
-    };
-    reader.onerror = () => {
-      state.backupNotice = { type: 'error' };
-      renderBackupNotice();
-      input.value = '';
-    };
-    reader.readAsText(file, 'utf-8');
   }
 
   function isScrapHash() {
-    const hash = (window.location.hash || '').trim().toLowerCase();
-    return hash === '#scraps';
+    return (window.location.hash || '').trim().toLowerCase() === '#scraps';
   }
 
   function setView(nextView) {
-    const targetView = nextView === 'scraps' ? 'scraps' : 'briefing';
-    state.view = targetView;
-
-    const overviewSection = document.getElementById('overview-section');
+    state.view = nextView === 'scraps' ? 'scraps' : 'briefing';
     const filterBar = document.getElementById('filter-bar');
     const mainContent = document.getElementById('main-content');
-    const scrapLibraryView = document.getElementById('scrap-library-view');
+    const scrapView = document.getElementById('scrap-library-view');
 
-    if (targetView === 'scraps') {
-      if (overviewSection) overviewSection.classList.add('hidden');
+    if (state.view === 'scraps') {
       if (filterBar) filterBar.classList.add('hidden');
       if (mainContent) mainContent.classList.add('hidden');
-      if (scrapLibraryView) scrapLibraryView.classList.remove('hidden');
+      if (scrapView) scrapView.classList.remove('hidden');
       updateScrapCountUI();
       updateScrapCategoryTabsUI();
       renderScrapLibrary();
     } else {
-      if (scrapLibraryView) scrapLibraryView.classList.add('hidden');
-      if (overviewSection) overviewSection.classList.remove('hidden');
+      if (scrapView) scrapView.classList.add('hidden');
       if (filterBar) filterBar.classList.remove('hidden');
       if (mainContent) mainContent.classList.remove('hidden');
       updateScrapCountUI();
@@ -978,22 +735,56 @@
   }
 
   function openScrapLibrary() {
-    if (!isScrapHash()) {
-      window.location.hash = '#scraps';
-    }
+    if (!isScrapHash()) window.location.hash = '#scraps';
     setView('scraps');
   }
 
   function closeScrapLibrary() {
-    if (isScrapHash()) {
-      window.location.hash = '';
-    }
+    if (isScrapHash()) window.location.hash = '';
     setView('briefing');
   }
 
+  function initTheme() {
+    const saved = getStorage(STORAGE_KEYS.THEME, null);
+    if (saved === 'dark') {
+      state.darkMode = true;
+    } else if (saved === 'light') {
+      state.darkMode = false;
+    } else {
+      state.darkMode = Boolean(window.matchMedia) && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+    applyTheme();
+
+    if (window.matchMedia) {
+      try {
+        const mq = window.matchMedia('(prefers-color-scheme: dark)');
+        mq.addEventListener('change', (e) => {
+          if (getStorage(STORAGE_KEYS.THEME, null) === null) {
+            state.darkMode = e.matches;
+            applyTheme();
+          }
+        });
+      } catch (_) {}
+    }
+  }
+
+  function applyTheme() {
+    const strings = t();
+    document.documentElement.classList.toggle('dark', state.darkMode);
+    setTextById('theme-icon', state.darkMode ? '☀' : '☾');
+    setTextById('theme-label', state.darkMode ? strings.lightMode : strings.darkMode);
+    setAttrById('theme-toggle', 'aria-pressed', state.darkMode ? 'true' : 'false');
+    setAttrById('theme-toggle', 'aria-label', strings.themeToggleAria);
+  }
+
+  function toggleTheme() {
+    state.darkMode = !state.darkMode;
+    setStorage(STORAGE_KEYS.THEME, state.darkMode ? 'dark' : 'light');
+    applyTheme();
+  }
+
   function initLang() {
-    const saved = getStorage(STORAGE_KEYS.LANG, 'ko');
-    state.lang = saved === 'en' ? 'en' : 'ko';
+    state.lang = getStorage(STORAGE_KEYS.LANG, 'ko') === 'en' ? 'en' : 'ko';
     applyLanguageUI();
   }
 
@@ -1009,338 +800,169 @@
     renderBackupNotice();
   }
 
-  function setTextById(id, text) {
-    const el = document.getElementById(id);
-    if (el) {
-      el.textContent = text;
-    }
-  }
-
-  function setAttrById(id, attr, value) {
-    const el = document.getElementById(id);
-    if (el) {
-      el.setAttribute(attr, value);
-    }
-  }
-
   function applyLanguageUI() {
-    const strings = t();
+    const s = t();
     document.documentElement.lang = state.lang === 'en' ? 'en' : 'ko';
-    document.title = strings.docTitle;
+    document.title = s.docTitle;
 
-    setTextById('header-badge-text', strings.headerBadge);
-    setTextById('header-title', strings.headerTitle);
-    setTextById('header-subtitle', strings.headerSubtitle);
-    setTextById('today-label', strings.todayLabel);
+    setTextById('header-badge-text', s.headerBadge);
+    setTextById('header-title', s.headerTitle);
+    setTextById('header-subtitle', s.headerSubtitle);
+    setTextById('header-byline-desk', s.bylineDesk);
+    setTextById('header-byline-note', s.bylineNote);
+    setTextById('today-label', s.todayLabel);
     setTextById('today-date', formatTodayDate(new Date()));
 
-    const formattedUpdated = formatTimestamp(state.updatedAt);
-    setTextById('last-updated', `${strings.lastUpdatedPrefix}${formattedUpdated}`);
-    setTextById('footer-updated-at', `${strings.footerUpdatedPrefix}${formattedUpdated}`);
+    const fmtUpd = formatTimestamp(state.updatedAt);
+    setTextById('last-updated', `${s.lastUpdatedPrefix}${fmtUpd}`);
+    setTextById('footer-updated-at', `${s.footerUpdatedPrefix}${fmtUpd}`);
 
-    setTextById('scrap-library-btn-label', strings.headerScrapBtnLabel);
-    setAttrById('scrap-library-btn', 'aria-label', strings.headerScrapBtnAria);
+    setTextById('scrap-library-btn-label', s.headerScrapBtnLabel);
+    setAttrById('scrap-library-btn', 'aria-label', s.headerScrapBtnAria);
     updateScrapCountUI();
 
-    const langToggle = document.getElementById('lang-toggle');
-    const langOptKo = document.getElementById('lang-opt-ko');
-    const langOptEn = document.getElementById('lang-opt-en');
-    if (langToggle) {
-      langToggle.setAttribute('aria-label', strings.langToggleAria);
-      langToggle.setAttribute('aria-pressed', state.lang === 'en' ? 'true' : 'false');
+    setAttrById('lang-toggle', 'aria-label', s.langToggleAria);
+    setAttrById('lang-toggle', 'aria-pressed', state.lang === 'en' ? 'true' : 'false');
+    const optKo = document.getElementById('lang-opt-ko');
+    const optEn = document.getElementById('lang-opt-en');
+    if (optKo) {
+      optKo.textContent = s.langKoLabel;
+      optKo.className = state.lang === 'ko' ? 'lang-active' : 'lang-inactive';
     }
-    if (langOptKo) {
-      langOptKo.textContent = strings.langKoLabel;
-      langOptKo.className =
-        state.lang === 'ko'
-          ? 'font-bold text-accent dark:text-accent-dark'
-          : 'font-medium text-ink-muted dark:text-ink-darkMuted';
-    }
-    if (langOptEn) {
-      langOptEn.textContent = strings.langEnLabel;
-      langOptEn.className =
-        state.lang === 'en'
-          ? 'font-bold text-accent dark:text-accent-dark'
-          : 'font-medium text-ink-muted dark:text-ink-darkMuted';
+    if (optEn) {
+      optEn.textContent = s.langEnLabel;
+      optEn.className = state.lang === 'en' ? 'lang-active' : 'lang-inactive';
     }
 
-    setAttrById('overview-section', 'aria-label', strings.overviewAria);
-    setTextById('exec-summary-heading', strings.execSummaryHeading);
-    setTextById('exec-summary-badge', strings.execSummaryBadge);
-    setTextById('cat-legend-label', strings.catLegendLabel);
-    setTextById('legend-golf', strings.legendGolf);
-    setTextById('legend-ai', strings.legendAi);
-    setTextById('legend-macro', strings.legendMacro);
-    setTextById('legend-sci', strings.legendSci);
-    setTextById('metric-title-golf', strings.metricTitleGolf);
-    setTextById('metric-title-ai', strings.metricTitleAi);
-    setTextById('metric-title-macro', strings.metricTitleMacro);
-    setTextById('metric-title-sci', strings.metricTitleSci);
-    setTextById('metrics-heading', strings.metricsHeading);
-    setTextById('stat-total-label', strings.statTotalLabel);
-    setTextById('stat-avg-label', strings.statAvgLabel);
-    setTextById('ratio-bar-label', strings.ratioBarLabel);
-    setTextById('ratio-bar-hint', strings.ratioBarHint);
+    setAttrById('overview-section', 'aria-label', s.overviewAria);
+    setTextById('exec-summary-heading', s.execSummaryHeading);
+    setTextById('exec-summary-badge', s.execSummaryBadge);
+    setTextById('metrics-heading', s.metricsHeading);
+    setTextById('stat-total-label', s.statTotalLabel);
+    setTextById('stat-avg-label', s.statAvgLabel);
+    setTextById('metric-title-golf', s.metricTitleGolf);
+    setTextById('metric-title-ai', s.metricTitleAi);
+    setTextById('metric-title-macro', s.metricTitleMacro);
+    setTextById('metric-title-sci', s.metricTitleSci);
 
-    setAttrById('filter-bar', 'aria-label', strings.filterBarAria);
-    setAttrById('category-tabs', 'aria-label', strings.categoryTabsAria);
-    setTextById('sort-label', strings.sortLabel);
-    setAttrById('sort-select', 'aria-label', strings.sortSelectAria);
-    setTextById('sort-opt-importance', strings.sortImportance);
-    setTextById('sort-opt-latest', strings.sortLatest);
+    setAttrById('filter-bar', 'aria-label', s.filterBarAria);
+    setAttrById('category-tabs', 'aria-label', s.categoryTabsAria);
+    setTextById('sort-label', s.sortLabel);
+    setAttrById('sort-select', 'aria-label', s.sortSelectAria);
+    setTextById('sort-opt-importance', s.sortImportance);
+    setTextById('sort-opt-latest', s.sortLatest);
 
     const searchInput = document.getElementById('search-input');
     if (searchInput) {
-      searchInput.placeholder = strings.searchPlaceholder;
-      searchInput.setAttribute('aria-label', strings.searchAria);
+      searchInput.placeholder = s.searchPlaceholder;
+      searchInput.setAttribute('aria-label', s.searchAria);
     }
-    setAttrById('search-clear', 'aria-label', strings.searchClearAria);
-    setTextById('inline-reset-btn', strings.inlineResetBtn);
+    setAttrById('search-clear', 'aria-label', s.searchClearAria);
+    setTextById('inline-reset-btn', s.inlineResetBtn);
 
-    // 스크랩 보관함 다국어 반영 (SPEC.md 5.3 & 5.7)
-    setAttrById('scrap-library-view', 'aria-label', strings.scrapViewAria);
-    setTextById('back-to-briefing-label', strings.backToBriefingLabel);
-    setTextById('scrap-export-label', strings.scrapExportLabel);
-    setAttrById('scrap-export-btn', 'aria-label', strings.scrapExportAria);
-    setTextById('scrap-import-label', strings.scrapImportLabel);
-    setAttrById('scrap-import-btn', 'aria-label', strings.scrapImportAria);
-    setAttrById('scrap-import-input', 'aria-label', strings.scrapImportAria);
-    setTextById('scrap-view-badge', strings.scrapViewBadge);
-    setTextById('scrap-view-heading', strings.scrapViewHeading);
-    setTextById('scrap-view-subtitle', strings.scrapViewSubtitle);
-    setAttrById('scrap-filter-bar', 'aria-label', strings.scrapFilterBarAria);
-    setAttrById('scrap-category-tabs', 'aria-label', strings.scrapCategoryTabsAria);
+    setAttrById('scrap-library-view', 'aria-label', s.scrapViewAria);
+    setTextById('back-to-briefing-label', s.backToBriefingLabel);
+    setTextById('scrap-export-label', s.scrapExportLabel);
+    setAttrById('scrap-export-btn', 'aria-label', s.scrapExportAria);
+    setTextById('scrap-import-label', s.scrapImportLabel);
+    setAttrById('scrap-import-btn', 'aria-label', s.scrapImportAria);
+    setTextById('scrap-view-badge', s.scrapViewBadge);
+    setTextById('scrap-view-heading', s.scrapViewHeading);
+    setTextById('scrap-view-subtitle', s.scrapViewSubtitle);
+    setAttrById('scrap-filter-bar', 'aria-label', s.scrapFilterBarAria);
+    setAttrById('scrap-category-tabs', 'aria-label', s.scrapCategoryTabsAria);
 
-    const scrapSearchInput = document.getElementById('scrap-search-input');
-    if (scrapSearchInput) {
-      scrapSearchInput.placeholder = strings.scrapSearchPlaceholder;
-      scrapSearchInput.setAttribute('aria-label', strings.scrapSearchAria);
+    const scrapSearch = document.getElementById('scrap-search-input');
+    if (scrapSearch) {
+      scrapSearch.placeholder = s.scrapSearchPlaceholder;
+      scrapSearch.setAttribute('aria-label', s.scrapSearchAria);
     }
-    setAttrById('scrap-search-clear', 'aria-label', strings.scrapSearchClearAria);
-    setTextById('scrap-inline-reset-btn', strings.scrapInlineResetBtn);
+    setAttrById('scrap-search-clear', 'aria-label', s.scrapSearchClearAria);
+    setTextById('scrap-inline-reset-btn', s.scrapInlineResetBtn);
 
-    setAttrById('loading-skeleton', 'aria-label', strings.loadingAria);
-    setTextById('error-heading', strings.errorHeading);
-    if (state.lastError) {
-      setTextById(
-        'error-message',
-        state.lang === 'en'
-          ? `Could not load ./data/news.json (${state.lastError}).`
-          : `데이터(./data/news.json)를 불러오지 못했습니다 (${state.lastError}).`
-      );
-    } else {
-      setTextById('error-message', strings.errorDefaultMsg);
-    }
-    setTextById('retry-btn', strings.retryBtn);
+    setAttrById('loading-skeleton', 'aria-label', s.loadingAria);
+    setTextById('error-heading', s.errorHeading);
+    setTextById(
+      'error-message',
+      state.lastError
+        ? state.lang === 'en'
+          ? `Could not load ${DATA_PATH} (${state.lastError}).`
+          : `데이터(${DATA_PATH})를 불러오지 못했습니다 (${state.lastError}).`
+        : s.errorDefaultMsg
+    );
+    setTextById('retry-btn', s.retryBtn);
 
-    setAttrById('top-story-section', 'aria-label', strings.topStorySectionAria);
-    setTextById('top-story-badge', strings.topStoryBadge);
-    setTextById('top-story-heading', strings.topStoryHeading);
-    setAttrById('articles-grid-section', 'aria-label', strings.gridSectionAria);
-    setTextById('grid-section-heading', strings.gridHeadingDefault);
+    setAttrById('top-story-section', 'aria-label', s.topStorySectionAria);
+    setTextById('top-story-heading', s.topStoryHeading);
+    setTextById('top-story-badge', s.topStoryBadge);
+    setAttrById('articles-grid-section', 'aria-label', s.gridSectionAria);
+    setTextById('grid-section-heading', s.gridHeadingDefault);
 
-    setTextById('footer-disclaimer-title', strings.footerDisclaimerTitle);
-    setTextById('footer-disclaimer-body', strings.footerDisclaimerBody);
-    setTextById('back-to-top', strings.backToTop);
+    setTextById('footer-disclaimer-title', s.footerDisclaimerTitle);
+    setTextById('footer-disclaimer-body', s.footerDisclaimerBody);
+    setTextById('back-to-top', s.backToTop);
 
     const execText = document.getElementById('exec-summary-text');
     if (execText && state.hasLoadedData) {
-      execText.textContent = pickArticleField(
-        state.executiveSummaryEn,
-        state.executiveSummary
-      );
+      execText.textContent = pickArticleField(state.executiveSummaryEn, state.executiveSummary);
     }
-
-    applyTheme();
-  }
-
-  function initTheme() {
-    const saved = getStorage(STORAGE_KEYS.THEME, null);
-    if (saved === 'dark') {
-      state.darkMode = true;
-    } else if (saved === 'light') {
-      state.darkMode = false;
-    } else {
-      state.darkMode =
-        Boolean(window.matchMedia) &&
-        window.matchMedia('(prefers-color-scheme: dark)').matches;
-    }
-    applyTheme();
-
-    if (window.matchMedia) {
-      try {
-        const mq = window.matchMedia('(prefers-color-scheme: dark)');
-        mq.addEventListener('change', (e) => {
-          if (getStorage(STORAGE_KEYS.THEME, null) === null) {
-            state.darkMode = e.matches;
-            applyTheme();
-          }
-        });
-      } catch (_) {
-        // 구형 브라우저 호환
-      }
-    }
-  }
-
-  function applyTheme() {
-    const root = document.documentElement;
-    const icon = document.getElementById('theme-icon');
-    const label = document.getElementById('theme-label');
-    const toggleBtn = document.getElementById('theme-toggle');
-    const strings = t();
-
-    if (toggleBtn) {
-      toggleBtn.setAttribute('aria-label', strings.themeToggleAria);
-    }
-
-    if (state.darkMode) {
-      root.classList.add('dark');
-      if (icon) icon.textContent = '☀';
-      if (label) label.textContent = strings.lightMode;
-      if (toggleBtn) toggleBtn.setAttribute('aria-pressed', 'true');
-    } else {
-      root.classList.remove('dark');
-      if (icon) icon.textContent = '☾';
-      if (label) label.textContent = strings.darkMode;
-      if (toggleBtn) toggleBtn.setAttribute('aria-pressed', 'false');
-    }
-  }
-
-  function toggleTheme() {
-    state.darkMode = !state.darkMode;
-    setStorage(STORAGE_KEYS.THEME, state.darkMode ? 'dark' : 'light');
     applyTheme();
   }
 
   function initFilters() {
-    const validCategories = [
-      'all',
-      'Golf & Sports Tech',
-      'AI Agents & LLM',
-      'US-Korea Macro Economy',
-      'Science & Research'
-    ];
+    const valid = ['all', 'Golf & Sports Tech', 'AI Agents & LLM', 'US-Korea Macro Economy', 'Science & Research'];
     const savedCat = getStorage(STORAGE_KEYS.CATEGORY, 'all');
-    state.category = validCategories.includes(savedCat) ? savedCat : 'all';
-
-    const savedSort = getStorage(STORAGE_KEYS.SORT, 'importance');
-    state.sort = savedSort === 'latest' ? 'latest' : 'importance';
-
-    const sortSelect = document.getElementById('sort-select');
-    if (sortSelect) {
-      sortSelect.value = state.sort;
-    }
+    state.category = valid.includes(savedCat) ? savedCat : 'all';
+    state.sort = getStorage(STORAGE_KEYS.SORT, 'importance') === 'latest' ? 'latest' : 'importance';
+    const sortEl = document.getElementById('sort-select');
+    if (sortEl) sortEl.value = state.sort;
     updateCategoryTabsUI();
     updateScrapCategoryTabsUI();
   }
 
-  function updateCategoryTabsUI() {
-    const tabs = document.querySelectorAll('.cat-tab');
-    const strings = t();
-    const counts = {
-      all: state.articles.length,
-      'Golf & Sports Tech': state.articles.filter(
-        (a) => resolveArticleCategory(a) === 'Golf & Sports Tech'
-      ).length,
-      'AI Agents & LLM': state.articles.filter(
-        (a) => resolveArticleCategory(a) === 'AI Agents & LLM'
-      ).length,
-      'US-Korea Macro Economy': state.articles.filter(
-        (a) => resolveArticleCategory(a) === 'US-Korea Macro Economy'
-      ).length,
-      'Science & Research': state.articles.filter(
-        (a) => resolveArticleCategory(a) === 'Science & Research'
-      ).length
+  function countByCategory(list) {
+    return {
+      all: list.length,
+      'Golf & Sports Tech': list.filter((a) => resolveArticleCategory(a) === 'Golf & Sports Tech').length,
+      'AI Agents & LLM': list.filter((a) => resolveArticleCategory(a) === 'AI Agents & LLM').length,
+      'US-Korea Macro Economy': list.filter((a) => resolveArticleCategory(a) === 'US-Korea Macro Economy').length,
+      'Science & Research': list.filter((a) => resolveArticleCategory(a) === 'Science & Research').length
     };
+  }
 
-    tabs.forEach((tab) => {
+  function updateCategoryTabsUI() {
+    const s = t();
+    const counts = countByCategory(state.articles);
+    document.querySelectorAll('.cat-tab').forEach((tab) => {
       const cat = tab.getAttribute('data-category') || 'all';
-      const active = cat === state.category;
-      tab.setAttribute('aria-selected', active ? 'true' : 'false');
-
-      const hasKnownMeta = Object.prototype.hasOwnProperty.call(CATEGORY_META, cat);
-      const meta = hasKnownMeta ? CATEGORY_META[cat] : null;
-      const countSuffix =
-        state.hasLoadedData || state.articles.length > 0 ? ` ${counts[cat] ?? 0}` : '';
-
+      tab.setAttribute('aria-selected', cat === state.category ? 'true' : 'false');
+      const suffix = state.hasLoadedData || state.articles.length > 0 ? ` ${counts[cat] ?? 0}` : '';
       if (cat === 'all') {
-        tab.textContent = `${strings.tabAll}${countSuffix}`;
-      } else if (meta) {
-        const baseText = state.lang === 'en' ? meta.tabEnText : meta.tabKoText;
-        tab.textContent = `${baseText}${countSuffix}`;
-      }
-
-      if (active) {
-        if (cat === 'all') {
-          tab.className = TAB_CLASSES.activeAll;
-        } else if (meta) {
-          tab.className = meta.activeTabClass;
-        } else {
-          tab.className = DEFAULT_CAT_META.activeTabClass;
-        }
+        tab.textContent = `${s.tabAll}${suffix}`;
       } else {
-        tab.className = TAB_CLASSES.inactive;
+        const meta = getCategoryMeta(cat);
+        tab.textContent = `${state.lang === 'en' ? meta.tabEnText : meta.tabKoText}${suffix}`;
       }
     });
 
-    const metricBtns = document.querySelectorAll('.metric-cat-btn');
-    metricBtns.forEach((btn) => {
+    document.querySelectorAll('.metric-cat-btn').forEach((btn) => {
       const cat = btn.getAttribute('data-metric-category');
-      const isSelected = state.category === cat;
-      btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
-      if (isSelected) {
-        btn.classList.add('ring-2', 'ring-accent', 'dark:ring-accent-dark');
-      } else {
-        btn.classList.remove('ring-2', 'ring-accent', 'dark:ring-accent-dark');
-      }
+      btn.setAttribute('aria-pressed', state.category === cat ? 'true' : 'false');
     });
   }
 
   function updateScrapCategoryTabsUI() {
-    const tabs = document.querySelectorAll('.scrap-cat-tab');
-    const strings = t();
-    const counts = {
-      all: state.scraps.length,
-      'Golf & Sports Tech': state.scraps.filter(
-        (a) => resolveArticleCategory(a) === 'Golf & Sports Tech'
-      ).length,
-      'AI Agents & LLM': state.scraps.filter(
-        (a) => resolveArticleCategory(a) === 'AI Agents & LLM'
-      ).length,
-      'US-Korea Macro Economy': state.scraps.filter(
-        (a) => resolveArticleCategory(a) === 'US-Korea Macro Economy'
-      ).length,
-      'Science & Research': state.scraps.filter(
-        (a) => resolveArticleCategory(a) === 'Science & Research'
-      ).length
-    };
-
-    tabs.forEach((tab) => {
+    const s = t();
+    const counts = countByCategory(state.scraps);
+    document.querySelectorAll('.scrap-cat-tab').forEach((tab) => {
       const cat = tab.getAttribute('data-scrap-category') || 'all';
-      const active = cat === state.scrapCategory;
-      tab.setAttribute('aria-selected', active ? 'true' : 'false');
-
-      const hasKnownMeta = Object.prototype.hasOwnProperty.call(CATEGORY_META, cat);
-      const meta = hasKnownMeta ? CATEGORY_META[cat] : null;
-      const countVal = counts[cat] ?? 0;
-
+      tab.setAttribute('aria-selected', cat === state.scrapCategory ? 'true' : 'false');
+      const val = counts[cat] ?? 0;
       if (cat === 'all') {
-        tab.textContent = `${strings.tabAll} ${countVal}`;
-      } else if (meta) {
-        const baseText = state.lang === 'en' ? meta.tabEnText : meta.tabKoText;
-        tab.textContent = `${baseText} ${countVal}`;
-      }
-
-      if (active) {
-        if (cat === 'all') {
-          tab.className = SCRAP_TAB_CLASSES.activeAll;
-        } else if (meta) {
-          tab.className = meta.activeScrapTabClass;
-        } else {
-          tab.className = DEFAULT_CAT_META.activeScrapTabClass;
-        }
+        tab.textContent = `${s.tabAll} ${val}`;
       } else {
-        tab.className = SCRAP_TAB_CLASSES.inactive;
+        const meta = getCategoryMeta(cat);
+        tab.textContent = `${state.lang === 'en' ? meta.tabEnText : meta.tabKoText} ${val}`;
       }
     });
   }
@@ -1348,560 +970,291 @@
   function renderMetrics(articles) {
     const list = Array.isArray(articles) ? articles : [];
     const total = list.length;
-    const golf = list.filter((a) => resolveArticleCategory(a) === 'Golf & Sports Tech').length;
-    const ai = list.filter((a) => resolveArticleCategory(a) === 'AI Agents & LLM').length;
-    const macro = list.filter((a) => resolveArticleCategory(a) === 'US-Korea Macro Economy').length;
-    const sci = list.filter((a) => resolveArticleCategory(a) === 'Science & Research').length;
-    const highPriority = list.filter((a) => (Number(a.importance_score) || 0) >= 9).length;
+    const c = countByCategory(list);
+    const high = list.filter((a) => (Number(a.importance_score) || 0) >= 9).length;
     const avg =
-      total > 0
-        ? (
-            list.reduce((sum, a) => sum + (Number(a.importance_score) || 0), 0) / total
-          ).toFixed(1)
-        : '0.0';
+      total > 0 ? (list.reduce((sum, a) => sum + (Number(a.importance_score) || 0), 0) / total).toFixed(1) : '0.0';
 
-    const elTotal = document.getElementById('stat-total');
-    const elGolf = document.getElementById('stat-golf');
-    const elAi = document.getElementById('stat-ai');
-    const elMacro = document.getElementById('stat-macro');
-    const elSci = document.getElementById('stat-sci');
-    const elAvg = document.getElementById('stat-avg');
-    const elHigh = document.getElementById('stat-high-priority');
-
-    if (!state.hasLoadedData && total === 0) {
-      if (elTotal) elTotal.textContent = '-';
-      if (elGolf) elGolf.textContent = '-';
-      if (elAi) elAi.textContent = '-';
-      if (elMacro) elMacro.textContent = '-';
-      if (elSci) elSci.textContent = '-';
-      if (elAvg) elAvg.textContent = '-';
-      if (elHigh) {
-        elHigh.textContent = state.lang === 'en' ? 'Top (9+) -' : '핵심(9점+) -건';
-      }
-      return;
-    }
+    if (!state.hasLoadedData && total === 0) return;
 
     if (state.lang === 'en') {
-      if (elTotal) elTotal.textContent = `${total}`;
-      if (elGolf) elGolf.textContent = `${golf}`;
-      if (elAi) elAi.textContent = `${ai}`;
-      if (elMacro) elMacro.textContent = `${macro}`;
-      if (elSci) elSci.textContent = `${sci}`;
-      if (elAvg) elAvg.textContent = `${avg} / 10`;
-      if (elHigh) elHigh.textContent = `Top (9+) ${highPriority}`;
+      setTextById('stat-total', `${total}`);
+      setTextById('stat-golf', `${c['Golf & Sports Tech']}`);
+      setTextById('stat-ai', `${c['AI Agents & LLM']}`);
+      setTextById('stat-macro', `${c['US-Korea Macro Economy']}`);
+      setTextById('stat-sci', `${c['Science & Research']}`);
+      setTextById('stat-avg', `${avg} / 10`);
+      setTextById('stat-high-priority', `Top (9+) ${high}`);
     } else {
-      if (elTotal) elTotal.textContent = `${total}건`;
-      if (elGolf) elGolf.textContent = `${golf}건`;
-      if (elAi) elAi.textContent = `${ai}건`;
-      if (elMacro) elMacro.textContent = `${macro}건`;
-      if (elSci) elSci.textContent = `${sci}건`;
-      if (elAvg) elAvg.textContent = `${avg} / 10`;
-      if (elHigh) elHigh.textContent = `핵심(9점+) ${highPriority}건`;
+      setTextById('stat-total', `${total}건`);
+      setTextById('stat-golf', `${c['Golf & Sports Tech']}건`);
+      setTextById('stat-ai', `${c['AI Agents & LLM']}건`);
+      setTextById('stat-macro', `${c['US-Korea Macro Economy']}건`);
+      setTextById('stat-sci', `${c['Science & Research']}건`);
+      setTextById('stat-avg', `${avg} / 10`);
+      setTextById('stat-high-priority', `핵심(9점+) ${high}건`);
     }
 
-    const barGolf = document.getElementById('bar-golf');
-    const barAi = document.getElementById('bar-ai');
-    const barMacro = document.getElementById('bar-macro');
-    const barSci = document.getElementById('bar-sci');
-
-    if (total > 0) {
-      if (barGolf) barGolf.style.width = `${(golf / total) * 100}%`;
-      if (barAi) barAi.style.width = `${(ai / total) * 100}%`;
-      if (barMacro) barMacro.style.width = `${(macro / total) * 100}%`;
-      if (barSci) barSci.style.width = `${(sci / total) * 100}%`;
-    } else {
-      if (barGolf) barGolf.style.width = '25%';
-      if (barAi) barAi.style.width = '25%';
-      if (barMacro) barMacro.style.width = '25%';
-      if (barSci) barSci.style.width = '25%';
-    }
+    const setWidth = (id, count) => {
+      const el = document.getElementById(id);
+      if (el) el.style.width = total > 0 ? `${(count / total) * 100}%` : '25%';
+    };
+    setWidth('bar-golf', c['Golf & Sports Tech']);
+    setWidth('bar-ai', c['AI Agents & LLM']);
+    setWidth('bar-macro', c['US-Korea Macro Economy']);
+    setWidth('bar-sci', c['Science & Research']);
   }
 
-  function createScoreBadge(score, isHero) {
-    const wrap = document.createElement('div');
-    wrap.className = 'inline-flex items-center gap-2';
-
-    if (isHero) {
-      const meter = document.createElement('div');
-      meter.className = 'hidden sm:flex items-center gap-1';
-      meter.setAttribute('aria-hidden', 'true');
-
-      for (let i = 1; i <= 10; i += 1) {
-        const dot = document.createElement('span');
-        if (i <= score) {
-          dot.className =
-            score >= 9
-              ? 'w-1.5 h-3 rounded-full bg-accent dark:bg-accent-dark'
-              : 'w-1.5 h-3 rounded-full bg-ink-primary dark:bg-ink-darkPrimary';
-        } else {
-          dot.className = 'w-1.5 h-3 rounded-full bg-slate-200 dark:bg-slate-700';
-        }
-        meter.appendChild(dot);
-      }
-      wrap.appendChild(meter);
-    }
-
-    const badge = document.createElement('span');
-    const scoreText =
-      state.lang === 'en' ? `Score ${score} / 10` : `중요도 ${score} / 10`;
-
-    if (score >= 9) {
-      badge.className =
-        'px-2.5 py-1 rounded-full text-xs font-bold bg-accent-soft text-accent dark:bg-accent/20 dark:text-accent-dark border border-accent/20 dark:border-accent-dark/30 tabular-nums';
-    } else {
-      badge.className =
-        'px-2.5 py-1 rounded-full text-xs font-semibold bg-surface-subtle dark:bg-surface-darkSubtle text-ink-body dark:text-ink-darkBody border border-slate-200/80 dark:border-slate-700/70 tabular-nums';
-    }
-    badge.textContent = scoreText;
-
-    wrap.appendChild(badge);
-    return wrap;
-  }
-
-  function createBookmarkIcon(scrapped) {
-    const svgNS = 'http://www.w3.org/2000/svg';
-    const svg = document.createElementNS(svgNS, 'svg');
+  function createBookmarkIcon(saved) {
+    const ns = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(ns, 'svg');
     svg.setAttribute('viewBox', '0 0 24 24');
-    svg.setAttribute('width', '14');
-    svg.setAttribute('height', '14');
-    svg.setAttribute('fill', scrapped ? 'currentColor' : 'none');
+    svg.setAttribute('width', '13');
+    svg.setAttribute('height', '13');
+    svg.setAttribute('fill', saved ? 'currentColor' : 'none');
     svg.setAttribute('stroke', 'currentColor');
     svg.setAttribute('stroke-width', '2');
     svg.setAttribute('stroke-linecap', 'round');
     svg.setAttribute('stroke-linejoin', 'round');
     svg.setAttribute('aria-hidden', 'true');
-    svg.setAttribute('class', 'shrink-0');
-
-    const path = document.createElementNS(svgNS, 'path');
+    const path = document.createElementNS(ns, 'path');
     path.setAttribute('d', 'M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z');
     svg.appendChild(path);
     return svg;
   }
 
-  function createScrapButton(article, inScrapLibrary) {
-    const strings = t();
-    const articleId = String(
-      article.id || article.source_url || article.original_title || ''
-    ).trim();
-    const scrapped = isScrapped(articleId);
+  function createScoreBadge(score, showDots) {
+    const wrap = document.createElement('span');
+    wrap.className = `score-tag tabular-nums${score >= 9 ? ' is-high' : ''}`;
+
+    if (showDots) {
+      const dots = document.createElement('span');
+      dots.className = 'score-dots';
+      dots.setAttribute('aria-hidden', 'true');
+      for (let i = 1; i <= 10; i += 1) {
+        const d = document.createElement('span');
+        d.className = `score-dot${i <= score ? ' is-filled' : ''}`;
+        dots.appendChild(d);
+      }
+      wrap.appendChild(dots);
+    }
+
+    const text = document.createElement('span');
+    text.textContent = state.lang === 'en' ? `Score ${score}/10` : `중요도 ${score}/10`;
+    wrap.appendChild(text);
+    return wrap;
+  }
+
+  function createScrapButton(article, inLibrary) {
+    const s = t();
+    const id = String(article.id || article.source_url || article.original_title || '').trim();
+    const saved = isScrapped(id);
 
     const btn = document.createElement('button');
     btn.type = 'button';
-    btn.setAttribute('data-scrap-id', articleId);
-    btn.setAttribute('aria-pressed', scrapped ? 'true' : 'false');
-    btn.setAttribute(
-      'aria-label',
-      scrapped ? strings.scrapBtnAriaRemove : strings.scrapBtnAriaSave
-    );
+    btn.setAttribute('data-scrap-id', id);
+    btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    btn.setAttribute('aria-label', saved ? s.scrapBtnAriaRemove : s.scrapBtnAriaSave);
+    btn.className = inLibrary ? 'scrap-btn is-unscrap' : saved ? 'scrap-btn is-saved' : 'scrap-btn';
 
-    if (inScrapLibrary) {
-      btn.className =
-        'scrap-btn unscrap-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-surface-subtle dark:bg-surface-darkSubtle text-ink-primary dark:text-ink-darkPrimary border border-slate-300 dark:border-slate-700 hover:bg-red-50 hover:text-red-600 hover:border-red-300 dark:hover:bg-red-950/50 dark:hover:text-red-400 dark:hover:border-red-800 transition-all duration-150';
-    } else if (scrapped) {
-      btn.className =
-        'scrap-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-accent text-white dark:bg-accent-dark dark:text-canvas-dark border border-accent dark:border-accent-dark shadow-sm hover:opacity-90 transition-all duration-150';
-    } else {
-      btn.className =
-        'scrap-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-surface-subtle dark:bg-surface-darkSubtle text-ink-body dark:text-ink-darkBody border border-slate-200/80 dark:border-slate-700/70 hover:border-accent hover:text-accent dark:hover:border-accent-dark dark:hover:text-accent-dark transition-all duration-150';
-    }
+    btn.appendChild(createBookmarkIcon(saved));
+    const lbl = document.createElement('span');
+    lbl.textContent = inLibrary ? s.unscrapBtnLabel : saved ? s.scrappedBtnLabel : s.scrapBtnLabel;
+    btn.appendChild(lbl);
 
-    btn.appendChild(createBookmarkIcon(scrapped));
-
-    const labelSpan = document.createElement('span');
-    if (inScrapLibrary) {
-      labelSpan.textContent = strings.unscrapBtnLabel;
-    } else {
-      labelSpan.textContent = scrapped ? strings.scrappedBtnLabel : strings.scrapBtnLabel;
-    }
-    btn.appendChild(labelSpan);
-
-    btn.addEventListener('click', () => {
-      toggleScrap(article);
-    });
-
+    btn.addEventListener('click', () => toggleScrap(article));
     return btn;
   }
 
-  function createFooterBlock(article, inScrapLibrary) {
-    const strings = t();
-    const footerWrap = document.createElement('div');
-    footerWrap.className =
-      'pt-4 mt-4 border-t border-slate-100 dark:border-slate-800/80 space-y-3';
+  function createFooterBlock(article, inLibrary) {
+    const s = t();
+    const wrap = document.createElement('div');
+    wrap.className = 'story-footer';
 
     if (Array.isArray(article.tags) && article.tags.length > 0) {
-      const tagsContainer = document.createElement('div');
-      tagsContainer.className = 'flex flex-wrap gap-1.5';
-
+      const tagRow = document.createElement('div');
+      tagRow.className = 'tag-row';
       article.tags.forEach((tag) => {
         const chip = document.createElement('button');
         chip.type = 'button';
-        chip.className =
-          'px-2.5 py-1 rounded-lg text-xs font-medium bg-surface-subtle/80 dark:bg-surface-darkSubtle text-ink-body dark:text-ink-darkBody hover:bg-accent-soft hover:text-accent dark:hover:bg-accent/20 dark:hover:text-accent-dark transition-colors';
+        chip.className = 'tag-chip';
         chip.textContent = `#${tag}`;
         chip.addEventListener('click', () => {
-          if (inScrapLibrary || state.view === 'scraps') {
-            setScrapSearchQuery(String(tag));
-          } else {
-            setSearchQuery(String(tag));
-          }
+          if (inLibrary || state.view === 'scraps') setScrapSearchQuery(String(tag));
+          else setSearchQuery(String(tag));
         });
-        tagsContainer.appendChild(chip);
+        tagRow.appendChild(chip);
       });
-
-      footerWrap.appendChild(tagsContainer);
+      wrap.appendChild(tagRow);
     }
 
-    const scrapEntry = getScrapEntry(
-      article.id || article.source_url || article.original_title
-    );
+    const scrapEntry = getScrapEntry(article.id || article.source_url || article.original_title);
     if (scrapEntry && scrapEntry.scrapped_at) {
-      const scrapTimeRow = document.createElement('p');
-      scrapTimeRow.className =
-        'text-[11px] font-medium text-accent dark:text-accent-dark tabular-nums';
-      scrapTimeRow.textContent = `${strings.scrappedTimePrefix}${formatTimestamp(scrapEntry.scrapped_at)}`;
-      footerWrap.appendChild(scrapTimeRow);
+      const ts = document.createElement('p');
+      ts.className = 'scrap-timestamp tabular-nums';
+      ts.textContent = `${s.scrappedTimePrefix}${formatTimestamp(scrapEntry.scrapped_at)}`;
+      wrap.appendChild(ts);
     }
 
-    const bottomRow = document.createElement('div');
-    bottomRow.className = 'flex items-center justify-between gap-2 text-xs';
+    const row = document.createElement('div');
+    row.className = 'story-byline-row';
 
-    const metaText = document.createElement('span');
-    metaText.className = 'text-ink-muted dark:text-ink-darkMuted font-medium truncate tabular-nums';
-    metaText.textContent = `${article.source_name || ''} · ${article.published_date || ''}`;
+    const src = document.createElement('span');
+    src.className = 'story-source tabular-nums';
+    src.textContent = `${article.source_name || ''} · ${article.published_date || ''}`;
 
-    const sourceLink = document.createElement('a');
-    sourceLink.href = article.source_url || '#';
-    sourceLink.target = '_blank';
-    sourceLink.rel = 'noopener noreferrer';
-    sourceLink.className =
-      'shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-surface-subtle/70 dark:bg-surface-darkSubtle font-semibold text-xs text-ink-primary dark:text-ink-darkPrimary hover:bg-accent hover:text-white dark:hover:bg-accent-dark dark:hover:text-canvas-dark transition-colors';
-    sourceLink.textContent = strings.readOriginal;
+    const link = document.createElement('a');
+    link.href = article.source_url || '#';
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.className = 'story-link';
+    link.textContent = s.readOriginal;
 
-    bottomRow.appendChild(metaText);
-    bottomRow.appendChild(sourceLink);
-    footerWrap.appendChild(bottomRow);
-
-    return footerWrap;
+    row.appendChild(src);
+    row.appendChild(link);
+    wrap.appendChild(row);
+    return wrap;
   }
 
-  // SPEC.md 3.4 & 5.3 & 5.6 & 5.7: 기사 카드 생성 (모든 텍스트는 textContent로 바인딩)
-  function createArticleCard(article, isTopStory, inScrapLibrary) {
-    const strings = t();
-    const categoryName = resolveArticleCategory(article);
-    const catMeta = getCategoryMeta(categoryName);
+  function createPmBox(meta, headingText, insightsText) {
+    const box = document.createElement('div');
+    box.className = `pm-pullout pm-pullout--${meta.key}`;
+    const lbl = document.createElement('p');
+    lbl.className = 'pm-pullout-label';
+    lbl.textContent = headingText;
+    const body = document.createElement('p');
+    body.className = 'pm-pullout-text';
+    body.textContent = insightsText;
+    box.appendChild(lbl);
+    box.appendChild(body);
+    return box;
+  }
 
+  function createArticleCard(article, isCover, inLibrary, isFeatured) {
+    const s = t();
+    const catName = resolveArticleCategory(article);
+    const meta = getCategoryMeta(catName);
     const score = Number(article.importance_score) || 0;
-    const displayTitle = pickArticleField(
-      article.english_title,
-      article.korean_title || article.original_title
-    );
-    const displaySummary = pickArticleField(article.summary_en, article.summary);
-    const displayPmInsights = pickArticleField(
-      article.pm_insights_en,
-      article.pm_insights
-    );
+    const title = pickArticleField(article.english_title, article.korean_title || article.original_title);
+    const summary = pickArticleField(article.summary_en, article.summary);
+    const insights = pickArticleField(article.pm_insights_en, article.pm_insights);
 
-    if (isTopStory) {
-      const heroCard = document.createElement('article');
-      heroCard.className =
-        'hero-surface rounded-2xl border border-accent/25 dark:border-accent-dark/30 shadow-soft-lg dark:shadow-soft-dark p-6 sm:p-8 transition-all duration-200';
+    if (isCover) {
+      const art = document.createElement('article');
+      art.className = 'cover-spread';
 
+      const left = document.createElement('div');
       const topBar = document.createElement('div');
-      topBar.className =
-        'flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-slate-200/70 dark:border-slate-800';
+      topBar.className = 'cover-meta-bar';
 
-      const leftMeta = document.createElement('div');
-      leftMeta.className = 'flex flex-wrap items-center gap-2';
+      const badge = document.createElement('span');
+      badge.className = `cat-badge cat-badge--${meta.key}`;
+      badge.textContent = formatCategoryBadgeText(meta);
 
-      const catBadge = document.createElement('span');
-      catBadge.className = catMeta.heroBadgeClass;
-      catBadge.textContent = formatCategoryBadgeText(catMeta);
+      const rightCtrl = document.createElement('div');
+      rightCtrl.className = 'cover-meta-right';
+      rightCtrl.appendChild(createScoreBadge(score, true));
+      rightCtrl.appendChild(createScrapButton(article, false));
 
-      leftMeta.appendChild(catBadge);
+      topBar.appendChild(badge);
+      topBar.appendChild(rightCtrl);
+      left.appendChild(topBar);
 
-      const rightControls = document.createElement('div');
-      rightControls.className = 'flex flex-wrap items-center gap-2';
-      rightControls.appendChild(createScoreBadge(score, true));
-      rightControls.appendChild(createScrapButton(article, false));
+      const h3 = document.createElement('h3');
+      h3.className = 'cover-headline';
+      h3.textContent = title;
+      left.appendChild(h3);
 
-      topBar.appendChild(leftMeta);
-      topBar.appendChild(rightControls);
-      heroCard.appendChild(topBar);
+      const orig = document.createElement('p');
+      orig.className = 'cover-orig-title';
+      orig.textContent = article.original_title || '';
+      left.appendChild(orig);
 
-      const grid = document.createElement('div');
-      grid.id = 'top-story-grid';
-      grid.className = 'grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start';
+      const sum = document.createElement('p');
+      sum.className = 'cover-summary';
+      sum.textContent = summary;
+      left.appendChild(sum);
 
-      const leftCol = document.createElement('div');
-      leftCol.className = 'lg:col-span-7 space-y-3.5';
+      left.appendChild(createFooterBlock(article, false));
 
-      const mainTitle = document.createElement('h3');
-      mainTitle.className =
-        'text-xl sm:text-2xl lg:text-[26px] font-extrabold text-ink-primary dark:text-ink-darkPrimary leading-[1.38] tracking-tight';
-      mainTitle.textContent = displayTitle;
+      const right = document.createElement('div');
+      right.className = 'cover-visual-col';
 
-      const origTitle = document.createElement('p');
-      origTitle.className =
-        'text-xs sm:text-sm text-ink-muted dark:text-ink-darkMuted leading-relaxed font-normal';
-      origTitle.textContent = article.original_title || '';
+      const figure = document.createElement('div');
+      figure.className = 'cover-art-frame';
+      const img = document.createElement('img');
+      img.src = meta.artSrc;
+      img.alt = meta.label;
+      img.decoding = 'async';
+      figure.appendChild(img);
 
-      const summaryP = document.createElement('p');
-      summaryP.className =
-        'text-sm sm:text-[15.5px] text-ink-body dark:text-ink-darkBody leading-[1.8] pt-1 font-normal';
-      summaryP.textContent = displaySummary;
+      const artWrap = document.createElement('div');
+      artWrap.appendChild(figure);
 
-      leftCol.appendChild(mainTitle);
-      leftCol.appendChild(origTitle);
-      leftCol.appendChild(summaryP);
+      const cap = document.createElement('div');
+      cap.className = 'cover-art-caption';
+      const capLeft = document.createElement('span');
+      capLeft.textContent = s.coverGraphicCaption;
+      const capRight = document.createElement('span');
+      capRight.textContent = meta.label;
+      cap.appendChild(capLeft);
+      cap.appendChild(capRight);
+      artWrap.appendChild(cap);
 
-      const rightCol = document.createElement('div');
-      rightCol.className =
-        'lg:col-span-5 bg-surface-light/90 dark:bg-surface-darkSubtle/80 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-5 flex flex-col justify-between h-full';
+      right.appendChild(artWrap);
+      right.appendChild(createPmBox(meta, s.pmHeadingHero, insights));
 
-      const pmWrap = document.createElement('div');
-      pmWrap.className = catMeta.pmBoxClass;
-
-      const pmHeader = document.createElement('div');
-      pmHeader.className = 'flex items-center gap-2 mb-2';
-
-      const pmDot = document.createElement('span');
-      pmDot.className = catMeta.pmDotClass;
-      pmDot.setAttribute('aria-hidden', 'true');
-
-      const pmHeading = document.createElement('p');
-      pmHeading.className = catMeta.pmLabelClass;
-      pmHeading.textContent = strings.pmHeadingHero;
-
-      pmHeader.appendChild(pmDot);
-      pmHeader.appendChild(pmHeading);
-
-      const pmText = document.createElement('p');
-      pmText.className =
-        'text-xs sm:text-sm text-ink-primary dark:text-ink-darkPrimary leading-[1.74] font-medium';
-      pmText.textContent = displayPmInsights;
-
-      pmWrap.appendChild(pmHeader);
-      pmWrap.appendChild(pmText);
-
-      rightCol.appendChild(pmWrap);
-      rightCol.appendChild(createFooterBlock(article, false));
-
-      grid.appendChild(leftCol);
-      grid.appendChild(rightCol);
-      heroCard.appendChild(grid);
-
-      return heroCard;
+      art.appendChild(left);
+      art.appendChild(right);
+      return art;
     }
 
-    // 일반 그리드 카드 및 스크랩 보관함 카드
     const card = document.createElement('article');
-    card.className =
-      'bg-surface-light dark:bg-surface-dark rounded-2xl border border-slate-200/80 dark:border-slate-800/90 shadow-soft dark:shadow-soft-dark p-5 sm:p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-0.5 hover:shadow-soft-lg hover:border-slate-300 dark:hover:border-slate-700';
+    card.className = `story-card${isFeatured ? ' is-featured' : ''}`;
 
-    const bodyWrap = document.createElement('div');
+    const body = document.createElement('div');
+    const top = document.createElement('div');
+    top.className = 'story-top';
 
-    const topBar = document.createElement('div');
-    topBar.className = 'flex flex-wrap items-center justify-between gap-2 mb-3.5';
+    const badge = document.createElement('span');
+    badge.className = `cat-badge cat-badge--${meta.key}`;
+    badge.textContent = formatCategoryBadgeText(meta);
 
-    const catLabel = document.createElement('span');
-    catLabel.className = catMeta.cardBadgeClass;
-    catLabel.textContent = formatCategoryBadgeText(catMeta);
+    const ctrl = document.createElement('div');
+    ctrl.className = 'story-top-right';
+    ctrl.appendChild(createScoreBadge(score, false));
+    ctrl.appendChild(createScrapButton(article, Boolean(inLibrary)));
 
-    const rightControls = document.createElement('div');
-    rightControls.className = 'inline-flex items-center gap-1.5';
-    rightControls.appendChild(createScoreBadge(score, false));
-    rightControls.appendChild(createScrapButton(article, Boolean(inScrapLibrary)));
+    top.appendChild(badge);
+    top.appendChild(ctrl);
+    body.appendChild(top);
 
-    topBar.appendChild(catLabel);
-    topBar.appendChild(rightControls);
-    bodyWrap.appendChild(topBar);
+    const h3 = document.createElement('h3');
+    h3.className = 'story-title';
+    h3.textContent = title;
+    body.appendChild(h3);
 
-    const mainTitle = document.createElement('h3');
-    mainTitle.className =
-      'text-[17px] sm:text-[18.5px] font-bold text-ink-primary dark:text-ink-darkPrimary leading-[1.42] tracking-tight mb-1.5';
-    mainTitle.textContent = displayTitle;
-    bodyWrap.appendChild(mainTitle);
+    const orig = document.createElement('p');
+    orig.className = 'story-orig';
+    orig.textContent = article.original_title || '';
+    body.appendChild(orig);
 
-    const origTitle = document.createElement('p');
-    origTitle.className =
-      'text-xs text-ink-muted dark:text-ink-darkMuted mb-3.5 leading-relaxed font-normal';
-    origTitle.textContent = article.original_title || '';
-    bodyWrap.appendChild(origTitle);
+    const sum = document.createElement('p');
+    sum.className = 'story-summary';
+    sum.textContent = summary;
+    body.appendChild(sum);
 
-    const summaryP = document.createElement('p');
-    summaryP.className =
-      'text-sm text-ink-body dark:text-ink-darkBody leading-[1.76] mb-4 font-normal';
-    summaryP.textContent = displaySummary;
-    bodyWrap.appendChild(summaryP);
+    body.appendChild(createPmBox(meta, s.pmHeadingCard, insights));
 
-    const pmBox = document.createElement('div');
-    pmBox.className = catMeta.pmBoxClass;
-
-    const pmHeader = document.createElement('div');
-    pmHeader.className = 'flex items-center gap-1.5 mb-1.5';
-
-    const pmDot = document.createElement('span');
-    pmDot.className = catMeta.pmDotClass;
-    pmDot.setAttribute('aria-hidden', 'true');
-
-    const pmHeading = document.createElement('p');
-    pmHeading.className = catMeta.pmLabelClass;
-    pmHeading.textContent = strings.pmHeadingCard;
-
-    pmHeader.appendChild(pmDot);
-    pmHeader.appendChild(pmHeading);
-
-    const pmText = document.createElement('p');
-    pmText.className =
-      'text-xs sm:text-[13.5px] text-ink-primary dark:text-ink-darkPrimary leading-[1.7] font-medium';
-    pmText.textContent = displayPmInsights;
-
-    pmBox.appendChild(pmHeader);
-    pmBox.appendChild(pmText);
-    bodyWrap.appendChild(pmBox);
-
-    card.appendChild(bodyWrap);
-    card.appendChild(createFooterBlock(article, Boolean(inScrapLibrary)));
-
+    card.appendChild(body);
+    card.appendChild(createFooterBlock(article, Boolean(inLibrary)));
     return card;
   }
 
-  function updateActiveFilterBar(filteredCount) {
-    const statusBox = document.getElementById('active-filter-status');
-    const statusText = document.getElementById('active-filter-text');
-    if (!statusBox || !statusText) return;
-
-    const hasCategory = state.category !== 'all';
-    const hasSearch = state.search.trim().length > 0;
-
-    if (!hasCategory && !hasSearch) {
-      statusBox.classList.add('hidden');
-      return;
-    }
-
-    const parts = [];
-    if (state.lang === 'en') {
-      if (hasCategory) {
-        parts.push(`Category: ${state.category}`);
-      }
-      if (hasSearch) {
-        parts.push(`Search: "${state.search.trim()}"`);
-      }
-      const noun = filteredCount === 1 ? 'article' : 'articles';
-      statusText.textContent = `Active filters (${parts.join(' · ')}) — Showing ${filteredCount} ${noun}`;
-    } else {
-      if (hasCategory) {
-        const catMeta = getCategoryMeta(state.category);
-        const koSuffix =
-          catMeta.koLabel && catMeta.koLabel !== state.category
-            ? ` (${catMeta.koLabel})`
-            : '';
-        parts.push(`카테고리: ${state.category}${koSuffix}`);
-      }
-      if (hasSearch) {
-        parts.push(`검색어: "${state.search.trim()}"`);
-      }
-      statusText.textContent = `적용된 필터 (${parts.join(' · ')}) — 총 ${filteredCount}건 표시 중`;
-    }
-
-    statusBox.classList.remove('hidden');
-  }
-
-  function updateScrapActiveFilterBar(filteredCount) {
-    const statusBox = document.getElementById('scrap-active-filter-status');
-    const statusText = document.getElementById('scrap-active-filter-text');
-    if (!statusBox || !statusText) return;
-
-    const hasCategory = state.scrapCategory !== 'all';
-    const hasSearch = state.scrapSearch.trim().length > 0;
-
-    if (!hasCategory && !hasSearch) {
-      statusBox.classList.add('hidden');
-      return;
-    }
-
-    const parts = [];
-    if (state.lang === 'en') {
-      if (hasCategory) {
-        parts.push(`Category: ${state.scrapCategory}`);
-      }
-      if (hasSearch) {
-        parts.push(`Search: "${state.scrapSearch.trim()}"`);
-      }
-      const noun = filteredCount === 1 ? 'saved article' : 'saved articles';
-      statusText.textContent = `Library filters (${parts.join(' · ')}) — Showing ${filteredCount} ${noun}`;
-    } else {
-      if (hasCategory) {
-        const catMeta = getCategoryMeta(state.scrapCategory);
-        const koSuffix =
-          catMeta.koLabel && catMeta.koLabel !== state.scrapCategory
-            ? ` (${catMeta.koLabel})`
-            : '';
-        parts.push(`카테고리: ${state.scrapCategory}${koSuffix}`);
-      }
-      if (hasSearch) {
-        parts.push(`검색어: "${state.scrapSearch.trim()}"`);
-      }
-      statusText.textContent = `보관함 필터 (${parts.join(' · ')}) — 총 ${filteredCount}건 표시 중`;
-    }
-
-    statusBox.classList.remove('hidden');
-  }
-
-  function setSearchQuery(query) {
-    state.search = query;
-    const searchInput = document.getElementById('search-input');
-    const searchClear = document.getElementById('search-clear');
-    if (searchInput) searchInput.value = query;
-    if (searchClear) searchClear.classList.toggle('hidden', !query);
-    renderArticles();
-  }
-
-  function setScrapSearchQuery(query) {
-    state.scrapSearch = query;
-    const scrapSearchInput = document.getElementById('scrap-search-input');
-    const scrapSearchClear = document.getElementById('scrap-search-clear');
-    if (scrapSearchInput) scrapSearchInput.value = query;
-    if (scrapSearchClear) scrapSearchClear.classList.toggle('hidden', !query);
-    renderScrapLibrary();
-  }
-
-  function resetAllFilters() {
-    state.category = 'all';
-    state.sort = 'importance';
-    state.search = '';
-    setStorage(STORAGE_KEYS.CATEGORY, 'all');
-    setStorage(STORAGE_KEYS.SORT, 'importance');
-
-    const sortEl = document.getElementById('sort-select');
-    const searchInput = document.getElementById('search-input');
-    const searchClear = document.getElementById('search-clear');
-
-    if (sortEl) sortEl.value = 'importance';
-    if (searchInput) searchInput.value = '';
-    if (searchClear) searchClear.classList.add('hidden');
-
-    updateCategoryTabsUI();
-    renderArticles();
-  }
-
-  function resetScrapFilters() {
-    state.scrapCategory = 'all';
-    state.scrapSearch = '';
-
-    const scrapSearchInput = document.getElementById('scrap-search-input');
-    const scrapSearchClear = document.getElementById('scrap-search-clear');
-    if (scrapSearchInput) scrapSearchInput.value = '';
-    if (scrapSearchClear) scrapSearchClear.classList.add('hidden');
-
-    updateScrapCategoryTabsUI();
-    renderScrapLibrary();
-  }
-
-  function matchesSearch(article, queryLower) {
-    if (!queryLower) return true;
-    const categoryName = resolveArticleCategory(article);
-    const catMeta = getCategoryMeta(categoryName);
+  function matchesSearch(article, q) {
+    if (!q) return true;
+    const cat = resolveArticleCategory(article);
+    const meta = getCategoryMeta(cat);
     const fields = [
       article.id,
       article.korean_title,
@@ -1912,244 +1265,269 @@
       article.pm_insights,
       article.pm_insights_en,
       article.source_name,
-      categoryName,
-      catMeta.label,
-      catMeta.koLabel,
-      catMeta.enLabel,
-      catMeta.idPrefix
+      cat,
+      meta.label,
+      meta.koLabel,
+      meta.enLabel
     ];
-    const inText = fields.some(
-      (f) => typeof f === 'string' && f.toLowerCase().includes(queryLower)
-    );
-    if (inText) return true;
-    return (
-      Array.isArray(article.tags) &&
-      article.tags.some((tag) => String(tag).toLowerCase().includes(queryLower))
-    );
+    if (fields.some((f) => typeof f === 'string' && f.toLowerCase().includes(q))) return true;
+    return Array.isArray(article.tags) && article.tags.some((tg) => String(tg).toLowerCase().includes(q));
   }
 
-  function renderScrapLibrary() {
-    const groupsContainer = document.getElementById('scrap-groups-container');
-    const emptyState = document.getElementById('scrap-empty-state');
-    const strings = t();
-
-    updateScrapCountUI();
-
-    const q = state.scrapSearch.trim().toLowerCase();
-    const sortedScraps = sortScrapsNewestFirst(state.scraps.slice());
-
-    const filteredScraps = sortedScraps.filter((entry) => {
-      const catName = resolveArticleCategory(entry);
-      if (state.scrapCategory !== 'all' && catName !== state.scrapCategory) {
-        return false;
-      }
-      return matchesSearch(entry, q);
-    });
-
-    updateScrapActiveFilterBar(filteredScraps.length);
-
-    if (filteredScraps.length === 0) {
-      if (groupsContainer) {
-        groupsContainer.replaceChildren();
-        groupsContainer.classList.add('hidden');
-      }
-      if (state.scraps.length === 0) {
-        setTextById('scrap-empty-heading', strings.emptyScrapHeading);
-        setTextById('scrap-empty-desc', strings.emptyScrapDesc);
-        setTextById('scrap-empty-action-btn', strings.emptyScrapBtn);
-      } else {
-        setTextById('scrap-empty-heading', strings.emptyScrapFilterHeading);
-        setTextById('scrap-empty-desc', strings.emptyScrapFilterDesc);
-        setTextById('scrap-empty-action-btn', strings.emptyScrapFilterBtn);
-      }
-      if (emptyState) emptyState.classList.remove('hidden');
+  function updateActiveFilterBar(count) {
+    const box = document.getElementById('active-filter-status');
+    const txt = document.getElementById('active-filter-text');
+    if (!box || !txt) return;
+    const hasCat = state.category !== 'all';
+    const hasQ = state.search.trim().length > 0;
+    if (!hasCat && !hasQ) {
+      box.classList.add('hidden');
       return;
     }
+    const parts = [];
+    if (state.lang === 'en') {
+      if (hasCat) parts.push(`Section: ${state.category}`);
+      if (hasQ) parts.push(`Search: "${state.search.trim()}"`);
+      txt.textContent = `Filtered (${parts.join(' · ')}) — ${count} ${count === 1 ? 'story' : 'stories'}`;
+    } else {
+      if (hasCat) parts.push(`섹션: ${getCategoryMeta(state.category).koLabel}`);
+      if (hasQ) parts.push(`검색: "${state.search.trim()}"`);
+      txt.textContent = `적용된 필터 (${parts.join(' · ')}) — 총 ${count}건`;
+    }
+    box.classList.remove('hidden');
+  }
 
-    if (emptyState) emptyState.classList.add('hidden');
-    if (!groupsContainer) return;
+  function updateScrapActiveFilterBar(count) {
+    const box = document.getElementById('scrap-active-filter-status');
+    const txt = document.getElementById('scrap-active-filter-text');
+    if (!box || !txt) return;
+    const hasCat = state.scrapCategory !== 'all';
+    const hasQ = state.scrapSearch.trim().length > 0;
+    if (!hasCat && !hasQ) {
+      box.classList.add('hidden');
+      return;
+    }
+    const parts = [];
+    if (state.lang === 'en') {
+      if (hasCat) parts.push(`Section: ${state.scrapCategory}`);
+      if (hasQ) parts.push(`Search: "${state.scrapSearch.trim()}"`);
+      txt.textContent = `Library (${parts.join(' · ')}) — ${count} saved`;
+    } else {
+      if (hasCat) parts.push(`섹션: ${getCategoryMeta(state.scrapCategory).koLabel}`);
+      if (hasQ) parts.push(`검색: "${state.scrapSearch.trim()}"`);
+      txt.textContent = `보관함 필터 (${parts.join(' · ')}) — 총 ${count}건`;
+    }
+    box.classList.remove('hidden');
+  }
 
-    // 스크랩한 날짜별 그룹화 (최근 날짜가 위로, 각 그룹 내부도 최근 스크랩순)
-    const groupsMap = new Map();
-    filteredScraps.forEach((entry) => {
-      const dateKey = getSavedDateKey(entry);
-      if (!groupsMap.has(dateKey)) {
-        groupsMap.set(dateKey, []);
-      }
-      groupsMap.get(dateKey).push(entry);
-    });
+  function setSearchQuery(q) {
+    state.search = q;
+    const input = document.getElementById('search-input');
+    const clear = document.getElementById('search-clear');
+    if (input) input.value = q;
+    if (clear) clear.classList.toggle('hidden', !q);
+    renderArticles();
+  }
 
-    const sortedDateKeys = Array.from(groupsMap.keys()).sort((a, b) =>
-      b.localeCompare(a)
-    );
+  function setScrapSearchQuery(q) {
+    state.scrapSearch = q;
+    const input = document.getElementById('scrap-search-input');
+    const clear = document.getElementById('scrap-search-clear');
+    if (input) input.value = q;
+    if (clear) clear.classList.toggle('hidden', !q);
+    renderScrapLibrary();
+  }
 
-    groupsContainer.replaceChildren();
+  function resetAllFilters() {
+    state.category = 'all';
+    state.sort = 'importance';
+    state.search = '';
+    setStorage(STORAGE_KEYS.CATEGORY, 'all');
+    setStorage(STORAGE_KEYS.SORT, 'importance');
+    const sortEl = document.getElementById('sort-select');
+    if (sortEl) sortEl.value = 'importance';
+    setSearchQuery('');
+    updateCategoryTabsUI();
+  }
 
-    sortedDateKeys.forEach((dateKey) => {
-      const entries = groupsMap.get(dateKey) || [];
-      const groupSection = document.createElement('section');
-      groupSection.className = 'scrap-date-group space-y-4';
-      groupSection.setAttribute('data-saved-date', dateKey);
-
-      const headerRow = document.createElement('div');
-      headerRow.className =
-        'flex flex-wrap items-center justify-between gap-2 px-4 py-3 rounded-2xl bg-surface-light dark:bg-surface-dark border border-slate-200/80 dark:border-slate-800/90 shadow-soft';
-
-      const titleWrap = document.createElement('div');
-      titleWrap.className = 'flex items-center gap-2.5';
-
-      const dot = document.createElement('span');
-      dot.className = 'w-2.5 h-2.5 rounded-full bg-accent dark:bg-accent-dark shrink-0';
-      dot.setAttribute('aria-hidden', 'true');
-
-      const heading = document.createElement('h3');
-      heading.className =
-        'scrap-date-heading text-sm sm:text-base font-extrabold text-ink-primary dark:text-ink-darkPrimary tabular-nums tracking-tight';
-      heading.textContent = `${strings.savedDatePrefix}${formatSavedDateGroupHeading(dateKey)}`;
-
-      titleWrap.appendChild(dot);
-      titleWrap.appendChild(heading);
-
-      const countBadge = document.createElement('span');
-      countBadge.className =
-        'px-2.5 py-1 rounded-full text-xs font-bold bg-accent-soft text-accent dark:bg-surface-darkSubtle dark:text-accent-dark tabular-nums';
-      countBadge.textContent =
-        state.lang === 'en'
-          ? `${entries.length} saved`
-          : `${entries.length}건 스크랩`;
-
-      headerRow.appendChild(titleWrap);
-      headerRow.appendChild(countBadge);
-      groupSection.appendChild(headerRow);
-
-      const grid = document.createElement('div');
-      grid.className =
-        'scrap-date-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 print:grid-cols-1';
-
-      entries.forEach((article) => {
-        grid.appendChild(createArticleCard(article, false, true));
-      });
-
-      groupSection.appendChild(grid);
-      groupsContainer.appendChild(groupSection);
-    });
-
-    groupsContainer.classList.remove('hidden');
+  function resetScrapFilters() {
+    state.scrapCategory = 'all';
+    state.scrapSearch = '';
+    setScrapSearchQuery('');
+    updateScrapCategoryTabsUI();
   }
 
   function renderArticles() {
-    const topStorySection = document.getElementById('top-story-section');
-    const topStoryContainer = document.getElementById('top-story-container');
-    const gridSection = document.getElementById('articles-grid-section');
-    const gridContainer = document.getElementById('articles-grid');
-    const emptyState = document.getElementById('empty-state');
-    const feedCountLabel = document.getElementById('feed-count-label');
-    const strings = t();
+    const topSec = document.getElementById('top-story-section');
+    const topBox = document.getElementById('top-story-container');
+    const gridSec = document.getElementById('articles-grid-section');
+    const gridBox = document.getElementById('articles-grid');
+    const empty = document.getElementById('empty-state');
+    const countLbl = document.getElementById('feed-count-label');
+    const s = t();
 
-    if (!state.hasLoadedData && state.articles.length === 0) {
-      return;
-    }
+    if (!state.hasLoadedData && state.articles.length === 0) return;
 
     const q = state.search.trim().toLowerCase();
-
-    const filtered = state.articles.filter((article) => {
-      const catName = resolveArticleCategory(article);
-      if (state.category !== 'all' && catName !== state.category) {
-        return false;
-      }
-      return matchesSearch(article, q);
+    const filtered = state.articles.filter((a) => {
+      if (state.category !== 'all' && resolveArticleCategory(a) !== state.category) return false;
+      return matchesSearch(a, q);
     });
 
     updateActiveFilterBar(filtered.length);
 
     if (filtered.length === 0) {
-      if (topStorySection) topStorySection.classList.add('hidden');
-      if (gridSection) gridSection.classList.add('hidden');
-      setTextById('empty-heading', strings.emptyFilterHeading);
-      setTextById('empty-desc', strings.emptyFilterDesc);
-      setTextById('reset-filter-btn', strings.emptyFilterBtn);
-      if (emptyState) emptyState.classList.remove('hidden');
+      if (topSec) topSec.classList.add('hidden');
+      if (gridSec) gridSec.classList.add('hidden');
+      setTextById('empty-heading', s.emptyFilterHeading);
+      setTextById('empty-desc', s.emptyFilterDesc);
+      setTextById('reset-filter-btn', s.emptyFilterBtn);
+      if (empty) empty.classList.remove('hidden');
       return;
     }
 
-    if (emptyState) emptyState.classList.add('hidden');
-    setTextById('grid-section-heading', strings.gridHeadingDefault);
+    if (empty) empty.classList.add('hidden');
 
-    // 최고 중요도 기사 1건 선정 (SPEC.md 3.3)
-    let topIndex = 0;
-    let highestScore = -1;
-    let topDate = '';
-    filtered.forEach((article, idx) => {
-      const score = Number(article.importance_score) || 0;
-      const pubDate = String(article.published_date || '');
-      if (
-        score > highestScore ||
-        (score === highestScore && state.sort === 'latest' && pubDate.localeCompare(topDate) > 0)
-      ) {
-        highestScore = score;
-        topDate = pubDate;
-        topIndex = idx;
+    let topIdx = 0;
+    let bestScore = -1;
+    let bestDate = '';
+    filtered.forEach((a, idx) => {
+      const sc = Number(a.importance_score) || 0;
+      const dt = String(a.published_date || '');
+      if (sc > bestScore || (sc === bestScore && state.sort === 'latest' && dt.localeCompare(bestDate) > 0)) {
+        bestScore = sc;
+        bestDate = dt;
+        topIdx = idx;
       }
     });
 
-    const topArticle = filtered[topIndex];
-    const restArticles = filtered.filter((_, idx) => idx !== topIndex);
-
-    // 정렬 (중요도순 / 최신순)
-    restArticles.sort((a, b) => {
+    const topArticle = filtered[topIdx];
+    const rest = filtered.filter((_, idx) => idx !== topIdx);
+    rest.sort((a, b) => {
       if (state.sort === 'latest') {
-        const byDate = String(b.published_date || '').localeCompare(String(a.published_date || ''));
-        if (byDate !== 0) return byDate;
+        const d = String(b.published_date || '').localeCompare(String(a.published_date || ''));
+        if (d !== 0) return d;
         return (Number(b.importance_score) || 0) - (Number(a.importance_score) || 0);
       }
-      const byScore = (Number(b.importance_score) || 0) - (Number(a.importance_score) || 0);
-      if (byScore !== 0) return byScore;
+      const sc = (Number(b.importance_score) || 0) - (Number(a.importance_score) || 0);
+      if (sc !== 0) return sc;
       return String(b.published_date || '').localeCompare(String(a.published_date || ''));
     });
 
-    if (topStoryContainer && topStorySection) {
-      topStoryContainer.replaceChildren(createArticleCard(topArticle, true, false));
-      topStorySection.classList.remove('hidden');
+    if (topBox && topSec) {
+      topBox.replaceChildren(createArticleCard(topArticle, true, false, false));
+      topSec.classList.remove('hidden');
     }
 
-    if (gridContainer && gridSection) {
-      gridContainer.replaceChildren();
-      if (restArticles.length > 0) {
-        restArticles.forEach((article) => {
-          gridContainer.appendChild(createArticleCard(article, false, false));
+    if (gridBox && gridSec) {
+      gridBox.replaceChildren();
+      if (rest.length > 0) {
+        rest.forEach((article, idx) => {
+          gridBox.appendChild(createArticleCard(article, false, false, idx < 2));
         });
-        if (feedCountLabel) {
-          const moreNoun = restArticles.length === 1 ? 'story' : 'stories';
-          feedCountLabel.textContent =
+        if (countLbl) {
+          countLbl.textContent =
             state.lang === 'en'
-              ? `${restArticles.length} more ${moreNoun}`
-              : `외 ${restArticles.length}건의 브리핑`;
+              ? `${rest.length} more ${rest.length === 1 ? 'story' : 'stories'}`
+              : `커버 외 ${rest.length}편`;
         }
-        gridSection.classList.remove('hidden');
+        gridSec.classList.remove('hidden');
       } else {
-        gridSection.classList.add('hidden');
+        gridSec.classList.add('hidden');
       }
     }
   }
 
+  function renderScrapLibrary() {
+    const groupsBox = document.getElementById('scrap-groups-container');
+    const empty = document.getElementById('scrap-empty-state');
+    const s = t();
+
+    updateScrapCountUI();
+    const q = state.scrapSearch.trim().toLowerCase();
+    const sorted = sortScrapsNewestFirst(state.scraps.slice());
+    const filtered = sorted.filter((entry) => {
+      if (state.scrapCategory !== 'all' && resolveArticleCategory(entry) !== state.scrapCategory) return false;
+      return matchesSearch(entry, q);
+    });
+
+    updateScrapActiveFilterBar(filtered.length);
+
+    if (filtered.length === 0) {
+      if (groupsBox) {
+        groupsBox.replaceChildren();
+        groupsBox.classList.add('hidden');
+      }
+      if (state.scraps.length === 0) {
+        setTextById('scrap-empty-heading', s.emptyScrapHeading);
+        setTextById('scrap-empty-desc', s.emptyScrapDesc);
+        setTextById('scrap-empty-action-btn', s.emptyScrapBtn);
+      } else {
+        setTextById('scrap-empty-heading', s.emptyScrapFilterHeading);
+        setTextById('scrap-empty-desc', s.emptyScrapFilterDesc);
+        setTextById('scrap-empty-action-btn', s.emptyScrapFilterBtn);
+      }
+      if (empty) empty.classList.remove('hidden');
+      return;
+    }
+
+    if (empty) empty.classList.add('hidden');
+    if (!groupsBox) return;
+
+    const groups = new Map();
+    filtered.forEach((e) => {
+      const k = getSavedDateKey(e);
+      if (!groups.has(k)) groups.set(k, []);
+      groups.get(k).push(e);
+    });
+
+    groupsBox.replaceChildren();
+    Array.from(groups.keys())
+      .sort((a, b) => b.localeCompare(a))
+      .forEach((dateKey) => {
+        const entries = groups.get(dateKey) || [];
+        const sec = document.createElement('section');
+        sec.setAttribute('data-saved-date', dateKey);
+
+        const head = document.createElement('div');
+        head.className = 'scrap-date-header';
+
+        const h3 = document.createElement('h3');
+        h3.className = 'scrap-date-heading tabular-nums';
+        h3.textContent = `${s.savedDatePrefix}${formatSavedDateGroupHeading(dateKey)}`;
+
+        const cnt = document.createElement('span');
+        cnt.className = 'scrap-date-count tabular-nums';
+        cnt.textContent = state.lang === 'en' ? `${entries.length} saved` : `${entries.length}건 스크랩`;
+
+        head.appendChild(h3);
+        head.appendChild(cnt);
+        sec.appendChild(head);
+
+        const grid = document.createElement('div');
+        grid.className = 'editorial-grid';
+        entries.forEach((art) => grid.appendChild(createArticleCard(art, false, true, false)));
+        sec.appendChild(grid);
+        groupsBox.appendChild(sec);
+      });
+
+    groupsBox.classList.remove('hidden');
+  }
+
   async function fetchNews() {
-    const loadingSkeleton = document.getElementById('loading-skeleton');
-    const errorState = document.getElementById('error-state');
-    const execSkeleton = document.getElementById('exec-summary-skeleton');
+    const skel = document.getElementById('loading-skeleton');
+    const errEl = document.getElementById('error-state');
+    const execSkel = document.getElementById('exec-summary-skeleton');
     const execText = document.getElementById('exec-summary-text');
 
-    if (loadingSkeleton) loadingSkeleton.classList.remove('hidden');
-    if (errorState) errorState.classList.add('hidden');
+    if (skel) skel.classList.remove('hidden');
+    if (errEl) errEl.classList.add('hidden');
 
     try {
-      const response = await fetch(`./data/news.json?t=${Date.now()}`, { cache: 'no-store' });
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status}`);
-      }
-      const data = await response.json();
-      if (!data || !Array.isArray(data.articles)) {
-        throw new Error('Invalid schema');
-      }
+      const res = await fetch(`${DATA_PATH}?t=${Date.now()}`, { cache: 'no-store' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      if (!data || !Array.isArray(data.articles)) throw new Error('Invalid schema');
 
       state.articles = data.articles;
       state.updatedAt = data.updated_at || '';
@@ -2160,106 +1538,77 @@
 
       enrichScrapsWithFetchedArticles(state.articles);
 
-      const strings = t();
-      const formattedUpdated = formatTimestamp(state.updatedAt);
-      setTextById('last-updated', `${strings.lastUpdatedPrefix}${formattedUpdated}`);
-      setTextById('footer-updated-at', `${strings.footerUpdatedPrefix}${formattedUpdated}`);
+      const s = t();
+      const fmtUpd = formatTimestamp(state.updatedAt);
+      setTextById('last-updated', `${s.lastUpdatedPrefix}${fmtUpd}`);
+      setTextById('footer-updated-at', `${s.footerUpdatedPrefix}${fmtUpd}`);
 
-      if (execSkeleton) execSkeleton.classList.add('hidden');
+      if (execSkel) execSkel.classList.add('hidden');
       if (execText) {
-        execText.textContent = pickArticleField(
-          state.executiveSummaryEn,
-          state.executiveSummary
-        );
+        execText.textContent = pickArticleField(state.executiveSummaryEn, state.executiveSummary);
         execText.classList.remove('hidden');
       }
 
       renderMetrics(state.articles);
       updateCategoryTabsUI();
       updateScrapCategoryTabsUI();
-      if (loadingSkeleton) loadingSkeleton.classList.add('hidden');
+      if (skel) skel.classList.add('hidden');
       renderArticles();
       renderScrapLibrary();
     } catch (err) {
       state.lastError = err && err.message ? err.message : 'Error';
-      if (loadingSkeleton) loadingSkeleton.classList.add('hidden');
-      if (execSkeleton) execSkeleton.classList.add('hidden');
-      if (errorState) errorState.classList.remove('hidden');
+      if (skel) skel.classList.add('hidden');
+      if (execSkel) execSkel.classList.add('hidden');
+      if (errEl) errEl.classList.remove('hidden');
       setTextById(
         'error-message',
         state.lang === 'en'
-          ? `Could not load ./data/news.json (${state.lastError}).`
-          : `데이터(./data/news.json)를 불러오지 못했습니다 (${state.lastError}).`
+          ? `Could not load ${DATA_PATH} (${state.lastError}).`
+          : `데이터(${DATA_PATH})를 불러오지 못했습니다 (${state.lastError}).`
       );
       renderScrapLibrary();
     }
   }
 
   function bindEvents() {
-    const langToggle = document.getElementById('lang-toggle');
-    if (langToggle) {
-      langToggle.addEventListener('click', toggleLang);
-    }
+    const on = (id, ev, fn) => {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener(ev, fn);
+    };
 
-    const themeToggle = document.getElementById('theme-toggle');
-    if (themeToggle) {
-      themeToggle.addEventListener('click', toggleTheme);
-    }
+    on('lang-toggle', 'click', toggleLang);
+    on('theme-toggle', 'click', toggleTheme);
+    on('scrap-library-btn', 'click', openScrapLibrary);
+    on('back-to-briefing-btn', 'click', closeScrapLibrary);
+    on('scrap-export-btn', 'click', exportScrapsJson);
 
-    const scrapLibraryBtn = document.getElementById('scrap-library-btn');
-    if (scrapLibraryBtn) {
-      scrapLibraryBtn.addEventListener('click', () => {
-        openScrapLibrary();
-      });
-    }
-
-    const backToBriefingBtn = document.getElementById('back-to-briefing-btn');
-    if (backToBriefingBtn) {
-      backToBriefingBtn.addEventListener('click', () => {
-        closeScrapLibrary();
-      });
-    }
+    const importInput = document.getElementById('scrap-import-input');
+    on('scrap-import-btn', 'click', () => {
+      if (importInput) importInput.click();
+    });
+    if (importInput) importInput.addEventListener('change', handleImportFileChange);
 
     window.addEventListener('hashchange', syncViewWithHash);
     window.addEventListener('popstate', syncViewWithHash);
 
-    const exportBtn = document.getElementById('scrap-export-btn');
-    if (exportBtn) {
-      exportBtn.addEventListener('click', exportScrapsJson);
-    }
-
-    const importBtn = document.getElementById('scrap-import-btn');
-    const importInput = document.getElementById('scrap-import-input');
-    if (importBtn && importInput) {
-      importBtn.addEventListener('click', () => {
-        importInput.click();
-      });
-      importInput.addEventListener('change', handleImportFileChange);
-    }
-
-    const tabs = document.querySelectorAll('.cat-tab');
-    tabs.forEach((tab) => {
+    document.querySelectorAll('.cat-tab').forEach((tab) => {
       tab.addEventListener('click', () => {
-        const cat = tab.getAttribute('data-category') || 'all';
-        state.category = cat;
-        setStorage(STORAGE_KEYS.CATEGORY, cat);
+        state.category = tab.getAttribute('data-category') || 'all';
+        setStorage(STORAGE_KEYS.CATEGORY, state.category);
         updateCategoryTabsUI();
         renderArticles();
       });
     });
 
-    const scrapTabs = document.querySelectorAll('.scrap-cat-tab');
-    scrapTabs.forEach((tab) => {
+    document.querySelectorAll('.scrap-cat-tab').forEach((tab) => {
       tab.addEventListener('click', () => {
-        const cat = tab.getAttribute('data-scrap-category') || 'all';
-        state.scrapCategory = cat;
+        state.scrapCategory = tab.getAttribute('data-scrap-category') || 'all';
         updateScrapCategoryTabsUI();
         renderScrapLibrary();
       });
     });
 
-    const metricCatBtns = document.querySelectorAll('.metric-cat-btn');
-    metricCatBtns.forEach((btn) => {
+    document.querySelectorAll('.metric-cat-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         const cat = btn.getAttribute('data-metric-category') || 'all';
         state.category = state.category === cat ? 'all' : cat;
@@ -2269,34 +1618,24 @@
       });
     });
 
-    const sortSelect = document.getElementById('sort-select');
-    if (sortSelect) {
-      sortSelect.addEventListener('change', (e) => {
-        state.sort = e.target.value === 'latest' ? 'latest' : 'importance';
-        setStorage(STORAGE_KEYS.SORT, state.sort);
-        renderArticles();
-      });
-    }
+    on('sort-select', 'change', (e) => {
+      state.sort = e.target.value === 'latest' ? 'latest' : 'importance';
+      setStorage(STORAGE_KEYS.SORT, state.sort);
+      renderArticles();
+    });
 
     const searchInput = document.getElementById('search-input');
     const searchClear = document.getElementById('search-clear');
-
     if (searchInput) {
       searchInput.addEventListener('input', (e) => {
         state.search = e.target.value || '';
-        if (searchClear) {
-          searchClear.classList.toggle('hidden', !state.search);
-        }
+        if (searchClear) searchClear.classList.toggle('hidden', !state.search);
         renderArticles();
       });
-
       searchInput.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && state.search) {
-          setSearchQuery('');
-        }
+        if (e.key === 'Escape' && state.search) setSearchQuery('');
       });
     }
-
     if (searchClear) {
       searchClear.addEventListener('click', () => {
         setSearchQuery('');
@@ -2304,87 +1643,48 @@
       });
     }
 
-    const scrapSearchInput = document.getElementById('scrap-search-input');
-    const scrapSearchClear = document.getElementById('scrap-search-clear');
-
-    if (scrapSearchInput) {
-      scrapSearchInput.addEventListener('input', (e) => {
+    const scrapSearch = document.getElementById('scrap-search-input');
+    const scrapClear = document.getElementById('scrap-search-clear');
+    if (scrapSearch) {
+      scrapSearch.addEventListener('input', (e) => {
         state.scrapSearch = e.target.value || '';
-        if (scrapSearchClear) {
-          scrapSearchClear.classList.toggle('hidden', !state.scrapSearch);
-        }
+        if (scrapClear) scrapClear.classList.toggle('hidden', !state.scrapSearch);
         renderScrapLibrary();
       });
-
-      scrapSearchInput.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && state.scrapSearch) {
-          setScrapSearchQuery('');
-        }
+      scrapSearch.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && state.scrapSearch) setScrapSearchQuery('');
       });
     }
-
-    if (scrapSearchClear) {
-      scrapSearchClear.addEventListener('click', () => {
+    if (scrapClear) {
+      scrapClear.addEventListener('click', () => {
         setScrapSearchQuery('');
-        if (scrapSearchInput) scrapSearchInput.focus();
+        if (scrapSearch) scrapSearch.focus();
       });
     }
 
-    // '/' 단축키로 현재 화면의 검색창 포커스
     document.addEventListener('keydown', (e) => {
-      const activeEl = document.activeElement;
+      const ae = document.activeElement;
       if (
         e.key === '/' &&
-        activeEl !== searchInput &&
-        activeEl !== scrapSearchInput &&
-        !['INPUT', 'TEXTAREA', 'SELECT'].includes((activeEl && activeEl.tagName) || '')
+        ae !== searchInput &&
+        ae !== scrapSearch &&
+        !['INPUT', 'TEXTAREA', 'SELECT'].includes((ae && ae.tagName) || '')
       ) {
         e.preventDefault();
-        if (state.view === 'scraps' && scrapSearchInput) {
-          scrapSearchInput.focus();
-        } else if (searchInput) {
-          searchInput.focus();
-        }
+        if (state.view === 'scraps' && scrapSearch) scrapSearch.focus();
+        else if (searchInput) searchInput.focus();
       }
     });
 
-    const resetBtn = document.getElementById('reset-filter-btn');
-    if (resetBtn) {
-      resetBtn.addEventListener('click', resetAllFilters);
-    }
-
-    const inlineResetBtn = document.getElementById('inline-reset-btn');
-    if (inlineResetBtn) {
-      inlineResetBtn.addEventListener('click', resetAllFilters);
-    }
-
-    const scrapInlineResetBtn = document.getElementById('scrap-inline-reset-btn');
-    if (scrapInlineResetBtn) {
-      scrapInlineResetBtn.addEventListener('click', resetScrapFilters);
-    }
-
-    const scrapEmptyActionBtn = document.getElementById('scrap-empty-action-btn');
-    if (scrapEmptyActionBtn) {
-      scrapEmptyActionBtn.addEventListener('click', () => {
-        if (state.scraps.length === 0) {
-          closeScrapLibrary();
-        } else {
-          resetScrapFilters();
-        }
-      });
-    }
-
-    const retryBtn = document.getElementById('retry-btn');
-    if (retryBtn) {
-      retryBtn.addEventListener('click', fetchNews);
-    }
-
-    const backToTop = document.getElementById('back-to-top');
-    if (backToTop) {
-      backToTop.addEventListener('click', () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-    }
+    on('reset-filter-btn', 'click', resetAllFilters);
+    on('inline-reset-btn', 'click', resetAllFilters);
+    on('scrap-inline-reset-btn', 'click', resetScrapFilters);
+    on('scrap-empty-action-btn', 'click', () => {
+      if (state.scraps.length === 0) closeScrapLibrary();
+      else resetScrapFilters();
+    });
+    on('retry-btn', 'click', fetchNews);
+    on('back-to-top', 'click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   }
 
   document.addEventListener('DOMContentLoaded', () => {

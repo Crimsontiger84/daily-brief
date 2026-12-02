@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="AI Agents and LLM Editorial Graphic">
+  <rect width="640" height="420" fill="#ECEAE4"/>
+  <rect x="330" y="46" width="260" height="328" fill="#2451D6" opacity="0.92"/>
+  <circle cx="245" cy="210" r="118" fill="none" stroke="#141413" stroke-width="2.5"/>
+  <circle cx="245" cy="210" r="72" fill="#FFFFFF" stroke="#141413" stroke-width="2"/>
+  <circle cx="245" cy="210" r="24" fill="#D9381E"/>
+  <line x1="245" y1="92" x2="460" y2="140" stroke="#141413" stroke-width="2"/>
+  <line x1="245" y1="328" x2="460" y2="280" stroke="#141413" stroke-width="2"/>
+  <line x1="363" y1="210" x2="520" y2="210" stroke="#FFFFFF" stroke-width="2.5"/>
+  <circle cx="460" cy="140" r="10" fill="#FFFFFF"/>
+  <circle cx="460" cy="280" r="10" fill="#FFFFFF"/>
+  <circle cx="520" cy="210" r="12" fill="#D9381E" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="44" y="46" width="96" height="2" fill="#141413"/>
+  <rect x="44" y="56" width="52" height="2" fill="#2451D6"/>
+</svg>

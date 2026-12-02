@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Golf and Sports Tech Editorial Graphic">
+  <rect width="640" height="420" fill="#ECEAE4"/>
+  <circle cx="486" cy="116" r="68" fill="#D9381E"/>
+  <path d="M0 326 C150 250, 300 258, 430 302 C520 332, 588 318, 640 292 L640 420 L0 420 Z" fill="#2F2E2B"/>
+  <path d="M0 368 C190 324, 356 350, 640 330 L640 420 L0 420 Z" fill="#141413"/>
+  <path d="M98 316 Q290 74 486 198" fill="none" stroke="#141413" stroke-width="2.5" stroke-dasharray="6 8"/>
+  <circle cx="98" cy="316" r="9" fill="#FFFFFF" stroke="#141413" stroke-width="2.5"/>
+  <line x1="486" y1="198" x2="486" y2="300" stroke="#141413" stroke-width="3"/>
+  <polygon points="486,198 546,216 486,236" fill="#D9381E"/>
+  <ellipse cx="486" cy="300" rx="24" ry="6" fill="#FFFFFF" opacity="0.22"/>
+  <rect x="40" y="38" width="108" height="2" fill="#141413"/>
+  <rect x="40" y="48" width="64" height="2" fill="#D9381E"/>
+</svg>

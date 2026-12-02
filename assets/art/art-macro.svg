@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="US-Korea Macro Economy Editorial Graphic">
+  <rect width="640" height="420" fill="#ECEAE4"/>
+  <line x1="44" y1="340" x2="596" y2="340" stroke="#141413" stroke-width="2.5"/>
+  <rect x="86" y="218" width="64" height="122" fill="#141413" opacity="0.14"/>
+  <rect x="180" y="176" width="64" height="164" fill="#141413" opacity="0.28"/>
+  <rect x="274" y="138" width="64" height="202" fill="#C24B1A" opacity="0.72"/>
+  <rect x="368" y="96" width="64" height="244" fill="#C24B1A"/>
+  <rect x="462" y="64" width="64" height="276" fill="#D9381E"/>
+  <polyline points="118,236 212,196 306,158 400,118 494,82" fill="none" stroke="#141413" stroke-width="3"/>
+  <circle cx="118" cy="236" r="6" fill="#FFFFFF" stroke="#141413" stroke-width="2.5"/>
+  <circle cx="306" cy="158" r="6" fill="#FFFFFF" stroke="#141413" stroke-width="2.5"/>
+  <circle cx="494" cy="82" r="8" fill="#141413"/>
+  <rect x="44" y="44" width="110" height="2" fill="#141413"/>
+  <rect x="44" y="54" width="58" height="2" fill="#C24B1A"/>
+</svg>
