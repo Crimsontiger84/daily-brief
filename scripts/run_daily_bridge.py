@@ -187,6 +187,12 @@ def main():
         say("check-only: 배포 생략")
         office("01_director", "DONE", "데일리 브리프 검증 완료(배포 생략)")
         return 0
+    sync_code, sync_out = run([PY, "scripts/sync_archive_and_feeds.py", "--sync-today"], timeout=120)
+    if sync_code != 0:
+        say(f"아카이브·피드 갱신 실패:\n{sync_out.strip()[-400:]}")
+        office("06_qa_publisher", "REJECTED", "데일리 브리프 아카이브·피드 갱신 실패", sync_out.strip()[-300:])
+        return sync_code
+    say(sync_out.strip() or "아카이브·피드 갱신 완료")
     code, out, _ = validate("--deploy-only")
     if code != 0:
         say(f"배포 실패:\n{out.strip()[-500:]}")

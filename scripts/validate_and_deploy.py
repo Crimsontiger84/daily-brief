@@ -35,6 +35,8 @@ from datetime import date, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEWS_PATH = os.path.join(ROOT, "data", "news.json")
+ARCHIVE_DIR = os.path.join(ROOT, "data", "archive")
+ARCHIVE_INDEX_PATH = os.path.join(ARCHIVE_DIR, "index.json")
 SCHEMA_PATH = os.path.join(ROOT, "schema.json")
 CACHE_PATH = os.path.join(ROOT, "logs", "url_cache.json")
 OK_TTL_SECONDS = 7 * 24 * 3600
@@ -170,6 +172,76 @@ def extra_checks(news, schema, errors):
     for source, count in sources.items():
         if count > MAX_PER_SOURCE:
             errors.append(f"$.articles: 같은 매체 '{source}' 기사가 {count}건 — 하루 최대 {MAX_PER_SOURCE}건")
+
+
+def validate_archive(errors):
+    """data/archive/index.json 및 지난 호 JSON 형식을 검증한다(지난 호 링크는 재검사하지 않음)."""
+    if not os.path.isdir(ARCHIVE_DIR):
+        return
+    if not os.path.isfile(ARCHIVE_INDEX_PATH):
+        errors.append("data/archive/index.json: 파일이 없습니다")
+        return
+    try:
+        with open(ARCHIVE_INDEX_PATH, "r", encoding="utf-8-sig") as handle:
+            idx = json.load(handle)
+    except Exception as exc:
+        errors.append(f"data/archive/index.json: JSON 파싱 실패 ({exc})")
+        return
+
+    if not isinstance(idx, dict) or not isinstance(idx.get("issues"), list):
+        errors.append("data/archive/index.json: 'issues' 배열이 필요합니다")
+        return
+
+    seen_dates = set()
+    req_art_fields = ("id", "category", "importance_score", "published_date", "source_name", "source_url", "original_title", "korean_title", "summary", "pm_insights", "tags")
+    for pos, entry in enumerate(idx["issues"]):
+        if not isinstance(entry, dict):
+            errors.append(f"data/archive/index.json: issues[{pos}] 가 객체가 아님")
+            continue
+        day = entry.get("date")
+        if not isinstance(day, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
+            errors.append(f"data/archive/index.json: issues[{pos}].date 형식 오류 ({day!r})")
+            continue
+        if day in seen_dates:
+            errors.append(f"data/archive/index.json: 날짜 중복 ({day})")
+            continue
+        seen_dates.add(day)
+
+        fpath = os.path.join(ARCHIVE_DIR, f"{day}.json")
+        if not os.path.isfile(fpath):
+            errors.append(f"data/archive/{day}.json: index.json 에 있으나 파일이 없음")
+            continue
+        try:
+            with open(fpath, "r", encoding="utf-8-sig") as handle:
+                doc = json.load(handle)
+        except Exception as exc:
+            errors.append(f"data/archive/{day}.json: JSON 파싱 실패 ({exc})")
+            continue
+
+        if not isinstance(doc, dict):
+            errors.append(f"data/archive/{day}.json: 루트가 객체가 아님")
+            continue
+        upd = doc.get("updated_at")
+        if not isinstance(upd, str) or not upd.startswith(day):
+            errors.append(f"data/archive/{day}.json: updated_at({upd!r}) 이 파일 날짜({day})와 불일치")
+        if not isinstance(doc.get("executive_summary"), str) or not doc["executive_summary"].strip():
+            errors.append(f"data/archive/{day}.json: executive_summary 누락")
+        arts = doc.get("articles")
+        if not isinstance(arts, list) or len(arts) == 0:
+            errors.append(f"data/archive/{day}.json: articles 배열이 비어 있음")
+            continue
+        if entry.get("article_count") != len(arts):
+            errors.append(f"data/archive/index.json: {day} article_count({entry.get('article_count')}) != 실제({len(arts)})")
+        for aidx, art in enumerate(arts):
+            if not isinstance(art, dict):
+                errors.append(f"data/archive/{day}.json: articles[{aidx}] 가 객체가 아님")
+                continue
+            for rk in req_art_fields:
+                if rk not in art:
+                    errors.append(f"data/archive/{day}.json: articles[{aidx}].{rk} 누락")
+            surl = art.get("source_url")
+            if isinstance(surl, str) and not re.match(r"^https?://", surl):
+                errors.append(f"data/archive/{day}.json: articles[{aidx}].source_url 형식 오류")
 
 
 def is_search_redirect(url):
@@ -377,6 +449,22 @@ def deploy():
         print("[ERROR] 원격 'origin' 이 없습니다. `git remote add origin <GitHub 저장소 URL>` 을 실행하세요.")
         sys.exit(2)
 
+    sync_script = os.path.join(ROOT, "scripts", "sync_archive_and_feeds.py")
+    if os.path.isfile(sync_script):
+        res = subprocess.run(
+            [sys.executable, sync_script, "--sync-today"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+        if res.returncode != 0:
+            print(f"[ERROR] 아카이브·피드 갱신 실패:\n{(res.stderr or res.stdout).strip()}")
+            sys.exit(2)
+        if res.stdout.strip():
+            print(res.stdout.strip())
+
     git("add", ".")
     if git("diff", "--cached", "--quiet", check=False).returncode == 0:
         print("[INFO] 변경 사항이 없어 커밋을 건너뜁니다.")
@@ -414,6 +502,7 @@ def main():
             print("[OK] 리다이렉트 주소를 원문 URL 로 바꿔 news.json 에 저장했습니다.")
     validate(news, schema, "$", errors)
     extra_checks(news, schema, errors)
+    validate_archive(errors)
 
     for message in warnings:
         print(f"[WARN] {message}")

@@ -1,0 +1,271 @@
+{
+  "updated_at": "2026-12-04T07:36:00+09:00",
+  "executive_summary": "골프 비즈니스·테크 분야에서는 R&A와 USGA가 2028년 정식 도입을 목표로 글로벌 시뮬레이터 골프 핸디캡 표준 개발을 공식화했고, 트루골프가 AI 보조 연동 도구로 론치 모니터 통합 기간을 수주에서 2~3일로 단축하며 블루 티스 레인메이커와 직연동에 나섰다. 아울러 대럴 서베이가 프로 골프 장비 데이터 소유권을 놓고 PGA 투어를 상대로 반독점 소송을 제기하며 스포츠 데이터 권리 경쟁이 본격화됐다. AI 분야에서는 코딩 에이전트 기업 코그니션이 연매출 14억 달러를 돌파하며 기업가치 780억 달러로 도약했고, AWS와 앤트로픽이 기업 자체 데이터센터용 'AWS AI 팩토리'를 선보였으며 오픈AI는 스페이스X와의 합의로 커서(현 그록 빌드) 모델 공급을 유지하기로 선회했다. 거시경제에서는 미국 주간 실업수당 청구 건수가 18만 1,000건으로 급감해 견조한 고용을 확인한 반면 미 상원의 엔비디아 대중국 칩 우회 수출 추궁이 통상 리스크를 키웠고, 한국은행은 AI 반도체 호황에 힘입어 2026~2028년 잠재성장률을 2.4%로 2000년 이후 처음 반등 전망했다.",
+  "executive_summary_en": "In golf business and tech, The R&A and the USGA announced plans to launch a global simulator golf handicap standard by 2028. TruGolf also cut launch monitor integration times from weeks to days with AI tools, while Darrell Survey sued the PGA Tour over equipment data rights. In AI, coding-agent firm Cognition hit a $78 billion valuation with $1.4 billion in annual revenue, AWS and Anthropic brought Claude models to private enterprise data centers, and OpenAI reversed its plan to cut off Cursor. In macroeconomics, U.S. weekly jobless claims fell to 181,000, Senate lawmakers pressed Nvidia on chip smuggling to China, and the Bank of Korea lifted South Korea's potential growth estimate to 2.4%.",
+  "articles": [
+    {
+      "id": "2026-12-04-golf-01",
+      "category": "Golf & Sports Tech",
+      "importance_score": 10,
+      "published_date": "2026-12-01",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/indoor-golf/the-ra-and-usga-announce-plans-to-develop-a-simulator-golf-handicap/",
+      "original_title": "The R&A and USGA announce plans to develop a simulator golf handicap",
+      "korean_title": "R&A·USGA, 글로벌 '시뮬레이터 골프 핸디캡' 공식 표준 공동 개발… 2027년 시범·2028년 도입",
+      "summary": "세계 골프 규칙 기구인 R&A와 미국골프협회(USGA)가 급성장하는 실내 골프 시장을 월드 핸디캡 시스템(WHS)으로 편입하기 위해 글로벌 시뮬레이터 골프 핸디캡 표준을 공동 개발한다고 발표했다. 양 기구는 2027년 주요 업계 파트너와 시범 사업을 거쳐 2028년 전 세계 정식 도입을 목표로 하며, 초기에는 각 시뮬레이터 플랫폼 내부에서 실력을 공정하게 산정하는 방식부터 적용할 계획이다. R&A에 따르면 미국·멕시코 외 전 세계 오프코스 골프 참여자는 6,830만 명에 달하며, 2025년 NGF 보고서 기준 미국 내 시뮬레이터 이용자는 골퍼 400만 명 이상과 비골퍼 400만 명 이상으로 이 중 29%가 필드 라운드 참여까지 늘린 것으로 나타났다.",
+      "pm_insights": "시뮬레이터 골프가 공식 WHS 핸디캡 생태계에 들어오는 역사적 전환점으로, 향후 인증 표준을 선점한 시뮬레이터 플랫폼이 글로벌 대회·리그·매장 도입에서 결정적 우위를 차지하게 된다. 2027년 R&A·USGA 파일럿 파트너십 참여를 조기 타진하고, 코스 난이도(코스 레이팅·슬로프) 및 샷 데이터 무결성 검증 구조를 WHS 요건에 맞춰 선제 설계해야 한다.",
+      "english_title": "The R&A and USGA Plan a Global Handicap Standard for Simulator Golf by 2028",
+      "summary_en": "Golf's two governing bodies, The R&A and the USGA, are building a global handicap standard for simulator golf under the World Handicap System. They plan to run a pilot test with industry partners in 2027 and launch the system worldwide in 2028. At first, simulator handicaps will stay inside each specific platform rather than transfer to outdoor courses. The R&A noted 68.3 million people play off-course golf outside the U.S. and Mexico, while over four million U.S. golfers use simulators.",
+      "pm_insights_en": "An official global simulator handicap will boost trust in indoor leagues and competitions. Simulator teams should join the 2027 pilot early and design clean course-rating and shot-verification data pipelines.",
+      "tags": [
+        "Simulator Handicap",
+        "R&A",
+        "USGA",
+        "WHS",
+        "Indoor Golf"
+      ]
+    },
+    {
+      "id": "2026-12-04-ai-01",
+      "category": "AI Agents & LLM",
+      "importance_score": 10,
+      "published_date": "2026-12-03",
+      "source_name": "Cognition",
+      "source_url": "https://cognition.com/blog/cognition-at-78b",
+      "original_title": "Cognition at $78B: Building and Securing the World’s Software",
+      "korean_title": "AI 코딩 에이전트 '데빈' 개발사 코그니션, 30억 달러 투자 유치… 기업가치 780억 달러·연매출 14억 달러 돌파",
+      "summary": "자율 AI 소프트웨어 엔지니어 '데빈(Devin)'을 만드는 코그니션(Cognition)이 12월 3일 파운더스 펀드, 제너럴 캐털리스트, 라이트스피드, 코슬라 벤처스 등이 참여한 라운드에서 30억 달러 이상을 조달하며 기업가치 780억 달러를 달성했다. 지난 9월 투자 유치 이후 불과 3개월 만에 데빈이 하루에 병합하는 코드 풀리퀘스트(PR)는 95% 급증했고, 연간 환산 매출(ARR)은 약 9억 달러에서 14억 달러 이상으로 뛰어올랐다. 회사는 최근 데빈 봇(Devin Bots)과 보안 제품 데빈 시큐리티 2.0을 출시하며 세션 비용을 최대 40% 절감했으며, 엔비디아·메르세데스-벤츠·골드만삭스·NASA 등 대형 고객사로 확장을 가속화하고 있다.",
+      "pm_insights": "자율 코딩·보안 에이전트가 단일 개발자 보조 도구를 넘어 엔터프라이즈 조직의 코드 생산과 취약점 패치를 상시 담당하는 핵심 인프라로 자리 잡았다. 스포츠 테크·시뮬레이터 소프트웨어 개발 조직도 반복적인 펌웨어 테스트, API 연동, 보안 점검 워크플로에 자율 코딩 에이전트를 도입해 출시 속도와 품질을 동시에 끌어올려야 한다.",
+      "english_title": "AI Coding Startup Cognition Hits $78 Billion Valuation as Revenue Tops $1.4 Billion",
+      "summary_en": "On December 3, Cognition, the maker of the AI coding agent Devin, announced over $3 billion in new funding at a $78 billion valuation. Since its last round in September, daily code updates merged by Devin jumped 95%, and annual revenue grew from nearly $900 million to over $1.4 billion. The company also launched Devin Bots and Devin Security 2.0 while cutting session costs by up to 40%. Major users include Nvidia, Mercedes-Benz, Goldman Sachs, and NASA.",
+      "pm_insights_en": "Autonomous coding and security agents are becoming core tools for fast-moving engineering teams. Simulator software groups can use these agents to speed up testing, integrations, and security fixes.",
+      "tags": [
+        "Cognition",
+        "Devin",
+        "AI Agents",
+        "Coding AI",
+        "Funding"
+      ]
+    },
+    {
+      "id": "2026-12-04-golf-02",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-12-03",
+      "source_name": "Business Insider",
+      "source_url": "https://markets.businessinsider.com/news/currencies/trugolf-holdings-nasdaq-trug-expands-e6-golf-platform-with-blue-tees-golf-rainmaker-integration-1036822271",
+      "original_title": "TruGolf Holdings (NASDAQ: TRUG) Expands E6 Golf Platform With Blue Tees Golf Rainmaker Integration",
+      "korean_title": "트루골프, AI 연동 도구로 론치 모니터 통합 기간 '4~6주→2~3일' 단축… 블루 티스 레인메이커 직연동",
+      "summary": "나스닥 상장 시뮬레이터 기업 트루골프 홀딩스(TruGolf Holdings)가 12월 3일 자사 E6 골프 시뮬레이션 플랫폼과 블루 티스 골프(Blue Tees Golf)의 휴대용 론치 모니터 '레인메이커(Rainmaker)' 간 직접 연동을 발표했다. 이번 통합으로 레인메이커 이용자는 별도 브리지 소프트웨어 없이 1만 5,000개 이상의 가상 골프 코스와 연습장, 온라인 대회에 바로 접속할 수 있다. 특히 트루골프가 베타 도입한 AI 보조 통합 도구는 기존 4~6주가 걸리던 신규 론치 모니터 연동 작업 기간을 최소 2~3일로 줄이며 하드웨어 생태계 확장 속도를 크게 끌어올렸다.",
+      "pm_insights": "중저가 휴대용 론치 모니터가 급증하는 가운데 시뮬레이션 소프트웨어의 핵심 경쟁력이 '얼마나 빠르고 매끄럽게 외부 하드웨어를 붙이느냐'로 이동하고 있다. 당사 시뮬레이터 소프트웨어 역시 서드파티 센서 SDK와 AI 기반 프로토콜 매핑 자동화 도구를 구축하면 신규 하드웨어 파트너 온보딩 비용을 획기적으로 줄이고 소프트웨어 구독 기반을 넓힐 수 있다.",
+      "english_title": "TruGolf Links E6 Software With Blue Tees Launch Monitor Using Faster AI Integration Tools",
+      "summary_en": "On December 3, TruGolf Holdings announced a direct link between its E6 Golf simulator software and Blue Tees Golf's portable Rainmaker launch monitor. Rainmaker owners can now play over 15,000 virtual courses, practice ranges, and online events without extra bridge apps. TruGolf used new beta AI tools to build the connection. In early tests, those AI tools cut hardware integration time from four to six weeks down to just two or three days.",
+      "pm_insights_en": "Faster onboarding for third-party launch monitors is now a major edge for golf simulator software platforms. Building an open sensor SDK with AI-assisted testing can grow software subscriptions quickly.",
+      "tags": [
+        "TruGolf",
+        "E6 Golf",
+        "Blue Tees Golf",
+        "Launch Monitor",
+        "AI Integration"
+      ]
+    },
+    {
+      "id": "2026-12-04-golf-03",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-12-03",
+      "source_name": "Front Office Sports",
+      "source_url": "https://frontofficesports.com/article/lawsuit-alleges-rift-pga-tour-players-equipment-data/",
+      "original_title": "Lawsuit Alleges Rift Between PGA Tour and Players Over Equipment Data",
+      "korean_title": "장비 데이터 조사기관 대럴 서베이, PGA 투어 상대 반독점 소송… 프로 선수 용품 데이터 소유권 갈등 격화",
+      "summary": "프로 골프 대회에서 선수들이 사용하는 클럽과 볼을 수십 년간 독립 집계해 온 대럴 서베이(Darrell Survey)가 12월 1일 미국 캘리포니아 중앙지방법원에 PGA 투어를 상대로 반독점 소송을 제기했다. 대럴 서베이는 장비 제조사들로부터 연간 라이선스 수수료를 받고 투어 선수 용품 데이터베이스를 구축해 스폰서십 이행 검증을 지원해 왔는데, PGA 투어가 지난해 선수 동의 없이 기존·역대 데이터 일체 인도를 요구하고 거절당하자 영국 경쟁사 스포팅 인사이츠(Sporting Insights)와 계약했다고 주장했다. 소장에는 일부 선수들 역시 투어가 개인 장비 사용 데이터를 독점 소유하는 데 우려를 표하고 있다는 내용이 담겼다.",
+      "pm_insights": "프로 투어와 데이터 사업자 간 갈등이 '경기 스코어'를 넘어 '선수 장비·스윙·사용 이력 데이터 소유권'으로 번지고 있다. 아마추어·프로용 시뮬레이터 및 피팅 플랫폼을 운영할 때 데이터 수집 동의(Opt-in), 선수·고객 데이터 소유권 명시, 브랜드 제휴용 익명 통계 라이선스 약관을 선제적으로 정비해야 향후 법적 분쟁과 플랫폼 이탈을 막을 수 있다.",
+      "english_title": "Equipment Tracker Darrell Survey Sues PGA Tour Over Rights to Player Gear Data",
+      "summary_en": "Longtime golf gear auditor Darrell Survey filed an antitrust lawsuit against the PGA Tour in California federal court on December 1. Equipment brands pay Darrell Survey yearly fees to track which clubs and balls pros use at tournaments and confirm sponsorship deals. The lawsuit claims the PGA Tour demanded all current and past gear data without player consent, then signed a rival firm called Sporting Insights when Darrell Survey refused. The filing also says some players worry about the tour owning their equipment data.",
+      "pm_insights_en": "Ownership of player equipment and performance data is becoming a fierce legal battleground in golf. Simulator and club-fitting platforms should set clear user consent rules and data-licensing policies early.",
+      "tags": [
+        "PGA Tour",
+        "Darrell Survey",
+        "Golf Equipment",
+        "Sports Data",
+        "Antitrust"
+      ]
+    },
+    {
+      "id": "2026-12-04-ai-02",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-02",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments/",
+      "original_title": "AWS and Anthropic bring frontier AI to customers' on-premises environments",
+      "korean_title": "AWS·앤트로픽, 기업 자체 데이터센터용 'AWS AI 팩토리' 공개… 온프레미스 클로드·관리형 에이전트 확대",
+      "summary": "아마존웹서비스(AWS)와 앤트로픽(Anthropic)이 라스베이거스 'AWS 리인벤트 2026'에서 규제 산업 고객이 자사 물리적 데이터센터 내부에서 최신 클로드(Claude) 프런티어 모델을 직접 구동할 수 있는 'AWS AI 팩토리(AWS AI Factories)'를 발표했다. 고객사가 데이터센터 물리 인프라를 제공하면 AWS가 퍼블릭 클라우드와 동일한 운영 기준으로 AI 환경을 배포·관리해 주며, 민감 데이터가 외부로 나가지 않아 금융·의료·공공 분야의 도입 장벽을 크게 낮춘다. 양사는 이와 함께 아마존 베드록에서 자율 에이전트를 안전하게 운영하는 '클로드 매니지드 에이전트' 프리뷰도 공개했다.",
+      "pm_insights": "프런티어 AI 도입이 '퍼블릭 클라우드 API 호출'에서 '보안 격리된 온프레미스·관리형 에이전트'로 진화하고 있다. 대형 골프 리조트 체인이나 프랜차이즈 본사처럼 고객 결제·회원·영상 데이터의 외부 반출에 민감한 B2B 고객에게는 프라이빗 클라우드·로컬 추론 옵션과 결합된 AI 운영·코칭 에이전트 패키지가 강력한 차별화 포인트가 된다.",
+      "english_title": "AWS and Anthropic Let Companies Run Frontier Claude AI Models Inside Private Data Centers",
+      "summary_en": "At AWS re:Invent 2026, Amazon Web Services and Anthropic launched a way for companies to run frontier Claude AI models inside their own private data centers using AWS AI Factories. Customers provide the physical building and hardware space, while AWS installs and manages the AI system to cloud standards. This setup helps banks, hospitals, and governments use top AI tools without sending private data to the public cloud. The partners also previewed Claude Managed Agents on Amazon Bedrock.",
+      "pm_insights_en": "Regulated and privacy-focused businesses increasingly demand private AI deployments instead of public cloud tools. Enterprise venue and golf franchise platforms can win big clients by offering isolated AI analytics and agent workflows.",
+      "tags": [
+        "AWS",
+        "Anthropic",
+        "Claude",
+        "On-Premises AI",
+        "Enterprise Agents"
+      ]
+    },
+    {
+      "id": "2026-12-04-macro-01",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-12-03",
+      "source_name": "BNN Bloomberg",
+      "source_url": "https://www.bnnbloomberg.ca/business/international/2026/12/03/us-unemployment-claims-tumble-to-181000-as-layoffs-remain-scarce/",
+      "original_title": "US unemployment claims tumble to 181,000 as layoffs remain scarce",
+      "korean_title": "미국 주간 실업수당 청구 18만 1,000건으로 급감… 해고 희소한 견조한 고용 흐름 재확인",
+      "summary": "미국 노동부가 12월 3일 발표한 지난주 신규 실업수당 청구 건수가 전주 수정치(18만 9,000건)보다 줄어든 18만 1,000건으로 급감했다. 주간 변동성을 완화한 4주 이동평균 청구 건수 역시 19만 4,000건으로 내려왔으며, 올해 미국 주간 실업수당 청구는 단 한 번도 23만 건을 넘지 않고 9월 중순 이후 20만 건 안팎의 역사적 저점을 유지하고 있다. 올해 미국 고용주들은 10월 16만 5,000명 증가를 포함해 월평균 8만 6,000개의 일자리를 꾸준히 추가하며 부진했던 2025년보다 안정된 노동 시장 흐름을 이어갔다.",
+      "pm_insights": "미국 노동 시장에서 대규모 해고가 거의 나타나지 않으면서 북미 가계의 레저·골프 지출 여력은 탄탄하게 버티고 있으나, 동시에 연준의 고금리 기조가 길어질 가능성도 커졌다. 북미 사업팀은 연말·신년 홈 시뮬레이터 성수기 소비 수요를 적극 공략하되, B2B 매장 설비 투자 고객에게는 금리 부담을 덜어주는 분납·리스 옵션을 병행 제시해야 한다.",
+      "english_title": "U.S. Weekly Jobless Claims Drop to 181,000 as Layoffs Stay Rare",
+      "summary_en": "The U.S. Labor Department reported on December 3 that weekly applications for unemployment aid fell to 181,000 from a revised 189,000 the week before. The four-week average also declined to 194,000, showing that layoffs remain rare across the U.S. economy. Claims have never topped 230,000 in any week this year and have stayed near 200,000 since mid-September. Employers have added an average of 86,000 jobs per month in 2026, improving on a slower 2025.",
+      "pm_insights_en": "Low U.S. layoffs support steady consumer spending on golf and home entertainment, though tight jobs keep interest rates higher. North American teams should push seasonal home-simulator sales while offering flexible B2B financing.",
+      "tags": [
+        "US Economy",
+        "Jobless Claims",
+        "Labor Market",
+        "Federal Reserve",
+        "Macro Economy"
+      ]
+    },
+    {
+      "id": "2026-12-04-macro-02",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-12-03",
+      "source_name": "Chosun Ilbo",
+      "source_url": "https://www.chosun.com/english/market-money-en/2026/12/03/ENFRG2PY5VBBTKH6IONEZKJNUA/",
+      "original_title": "BOK Estimates Potential Growth Rate at 2.4% for 2026 to 2028",
+      "korean_title": "한국은행, 2026~2028년 한국 잠재성장률 2.4% 추정… AI 반도체 호황에 2000년 이후 첫 반등",
+      "summary": "한국은행이 2026~2028년 한국의 연평균 잠재성장률을 2.4%로 추정하며 2021~2025년(2.3%)보다 0.1%포인트 상향했다. 현행 기준으로 통계를 산출한 2000년 이후 하락세만 이어오던 잠재성장률이 반등한 것은 이번이 처음으로, IMF 전망치(올해 2.14%, 내년 2.2%)도 웃돌았다. 항목별로는 노동 기여도가 0.3%포인트로 정체되고 자본 투자는 0.9%포인트로 소폭 낮아졌으나, 글로벌 AI 붐에 따른 반도체 수출·설비 투자 확대와 고생산성 IT 비중 상승으로 생산성 기여도가 0.8%포인트에서 1.3%포인트로 크게 뛰었다.",
+      "pm_insights": "한국 경제의 반등 동력이 인구·전통 내수가 아닌 'AI·IT 고생산성 부문'에 집중되고 있음을 보여준다. 국내 스크린골프·스포츠 테크 기업 역시 단순 하드웨어 보급 포화를 넘어 AI 스윙 분석, 자동화 무인 매장 운영, SaaS 데이터 서비스 등 고생산성 IT 비중을 높이는 사업 재편이 중장기 성장의 핵심이다.",
+      "english_title": "Bank of Korea Raises South Korea's 2026-2028 Potential Growth Forecast to 2.4%",
+      "summary_en": "The Bank of Korea estimated that South Korea's potential economic growth rate will average 2.4% per year from 2026 to 2028, up from 2.3% in 2021 to 2025. This is the first rebound since the central bank started using its current method in 2000, and it beats IMF forecasts of 2.14% this year and 2.2% next year. Productivity rose from 0.8 to 1.3 percentage points as the global AI boom lifted chip exports and IT investment. However, officials warned that long-term growth remains uncertain.",
+      "pm_insights_en": "South Korea's growth rebound is driven by high-productivity AI and IT exports rather than labor growth. Domestic sports tech firms should shift toward software, AI coaching, and automated venue tools to capture this momentum.",
+      "tags": [
+        "Bank of Korea",
+        "South Korea Economy",
+        "Potential Growth",
+        "Semiconductors",
+        "AI Boom"
+      ]
+    },
+    {
+      "id": "2026-12-04-ai-03",
+      "category": "AI Agents & LLM",
+      "importance_score": 8,
+      "published_date": "2026-12-02",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "original_title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "korean_title": "오픈AI, 스페이스X와 새 합의로 '커서(현 그록 빌드)' 모델 차단 철회… IPO 앞두고 실리 노선 선택",
+      "summary": "오픈AI가 지난 8월 스페이스X의 커서(Cursor) 인수를 이유로 11월 12일부터 모델 공급을 중단하겠다던 강경 입장을 철회하고, 스페이스X와 새 계약을 체결했다고 12월 2일 밝혔다. 이번 합의로 구 커서인 '그록 빌드(Grok Build)'에서 오픈AI 모델이 계속 제공되며 차세대 아스트라(Astra) 모델 접근성도 확대된다. 업계는 일론 머스크와 오픈AI의 법정 공방에도 불구하고 기업공개(IPO)를 앞둔 오픈AI의 매출 확대 필요성과 600억 달러를 들여 커서를 인수한 스페이스X의 멀티모델 유지 전략이 맞아떨어진 결과로 보고 있다.",
+      "pm_insights": "치열한 경쟁 구도 속에서도 대형 AI 플랫폼들이 결국 개발자·고객이 원하는 '멀티모델 호환성' 쪽으로 타협하고 있다. 사내 AI 코딩 도구나 고객용 AI 캐디·챗봇을 설계할 때 특정 LLM 벤더에 종속되지 않는 모델 라우팅(Model-agnostic) 아키텍처를 유지하면 가격 협상력과 기능 전환 유연성을 모두 확보할 수 있다.",
+      "english_title": "OpenAI Reverses Plan to Cut Off Coding Tool Cursor After New Deal With SpaceX",
+      "summary_en": "OpenAI canceled its earlier plan to block the popular AI coding tool Cursor from using its models after SpaceX bought the product for $60 billion. On December 2, OpenAI announced a new deal with SpaceX that keeps OpenAI models inside Grok Build, the new name for Cursor, and expands access to its Astra models. Even with a bitter legal rivalry between OpenAI and SpaceX CEO Elon Musk, both sides benefit from keeping top models available to developers.",
+      "pm_insights_en": "Even fierce AI rivals are choosing multi-model support because developers demand choice. Product teams should design AI features to switch easily between LLM providers rather than locking into a single vendor.",
+      "tags": [
+        "OpenAI",
+        "SpaceX",
+        "Cursor",
+        "Grok Build",
+        "Coding AI"
+      ]
+    },
+    {
+      "id": "2026-12-04-macro-03",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 8,
+      "published_date": "2026-12-03",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "original_title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "korean_title": "엔비디아 젠슨 황, 미 상원 청문회서 중국 칩 밀수 추궁 받아… '공급망 누수' 해명에 규제 강화 압박",
+      "summary": "엔비디아 CEO 젠슨 황이 12월 3일 미국 상원 은행위원회 청문회에 출석해 수출 통제 대상인 고성능 AI 칩이 중국으로 유입된 경위를 놓고 거센 추궁을 받았다. 특히 엘리자베스 워런 상원의원 등은 2025년 엔비디아 거래 금지 목록에 오르기 전까지 46억 달러 규모의 칩을 구매한 싱가포르 네오클라우드 기업 메가스피드(Megaspeed)를 거론하며 우회 수출 인지 여부를 집중 질의했다. 젠슨 황은 중국 전용 의도가 의심되는 고객에게는 판매하지 않았다며 '공급망 누수' 문제로 해명했으나, 미 의회의 대중국 반도체 수출 통제 및 유통 추적 강화 기조는 한층 뚜렷해졌다.",
+      "pm_insights": "미국의 고성능 GPU·AI 칩 수출 통제와 유통 이력 감사가 강화되면서 글로벌 GPU 조달 및 아시아 지역 AI 클라우드·하드웨어 공급망 변동성이 커지고 있다. 고사양 GPU를 탑재하는 골프 시뮬레이터 PC와 엣지 비전 하드웨어 사업부는 부품 조달선 다변화와 수출 규제 준수(컴플라이언스) 점검을 상시화해야 한다.",
+      "english_title": "U.S. Senators Grill Nvidia CEO Jensen Huang Over AI Chip Smuggling to China",
+      "summary_en": "Nvidia CEO Jensen Huang faced tough questions from the U.S. Senate Banking Committee on December 3 about how restricted AI chips ended up in China. Lawmakers focused on Megaspeed, a Singapore cloud firm that reportedly bought $4.6 billion in Nvidia chips before Nvidia placed it on a no-sell list in 2025. Huang said Nvidia never sold restricted chips to customers it believed would send them to China and blamed supply chain leakages. The hearing signals stricter U.S. oversight of global chip trade.",
+      "pm_insights_en": "Tighter U.S. export checks on AI chips can disrupt global GPU supply chains and cloud pricing across Asia. Hardware teams building GPU-powered golf simulators should diversify component sourcing and track trade rules closely.",
+      "tags": [
+        "Nvidia",
+        "Export Controls",
+        "Semiconductors",
+        "US Senate",
+        "Supply Chain"
+      ]
+    },
+    {
+      "id": "2026-12-04-sci-01",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-12-03",
+      "source_name": "Space.com",
+      "source_url": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
+      "original_title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
+      "korean_title": "NASA '유로파 클리퍼', 12월 3일 지구 중력도움 근접 통과… 9종 과학장비 실전 보정 완료",
+      "summary": "미국항공우주국(NASA)의 목성 위성 탐사선 '유로파 클리퍼(Europa Clipper)'가 12월 3일 오후 3시 14분(미 동부시간) 지구를 근접 통과하며 연료를 절약하고 속도를 높이는 중력도움(스윙바이) 기동을 수행했다. 지난해 3월 화성 상공 약 884㎞를 통과한 데 이은 두 번째 행성 중력도움으로, 탐사선은 이번 가속을 발판 삼아 2030년 4월 목성 궤도에 도착해 얼음 위성 유로파의 지하 바다를 탐사할 예정이다. NASA 제트추진연구소(JPL) 연구진은 지구 근접 통과를 활용해 이미 관측 기준 데이터가 확보된 지구를 대상으로 자력계 등 탑재된 9종 과학장비 전체의 정밀도를 교정했다.",
+      "pm_insights": "실제 임무 투입 전 이미 기준값(Ground Truth)이 알려진 환경에서 9개 이종 센서를 동시에 교정하는 JPL의 검증 방식은 다중 카메라·레이더 복합 론치 모니터의 공장 출하 캘리브레이션 및 필드 자가 보정 파이프라인 설계에 훌륭한 참고 모델이다.",
+      "english_title": "NASA's Europa Clipper Uses Earth Flyby to Boost Speed and Test Nine Science Instruments",
+      "summary_en": "On December 3, NASA's Europa Clipper spacecraft flew closely past Earth to gain speed without burning fuel, following an earlier Mars flyby in March 2025. The gravity boost puts the probe on track to reach Jupiter's orbit in April 2030, where it will study the icy moon Europa and its hidden ocean. NASA Jet Propulsion Laboratory teams used the Earth pass to test and calibrate all nine science instruments, especially its magnetometer, against known Earth data.",
+      "pm_insights_en": "Calibrating nine sensors against well-known baseline data before full deployment is a smart engineering practice. Multi-sensor hardware teams, such as camera and radar launch monitor makers, can apply the same method to tighten factory calibration.",
+      "tags": [
+        "NASA",
+        "Europa Clipper",
+        "Space Exploration",
+        "Sensor Calibration",
+        "JPL"
+      ]
+    },
+    {
+      "id": "2026-12-04-sci-02",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-12-02",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+      "original_title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+      "korean_title": "옥스퍼드대 연구진, 태양광 에너지 물리 한계 깨는 반도체 '황화비스무트' 규명… 네이처 게재",
+      "summary": "영국 옥스퍼드대 물리학과 로라 헤르츠·마리나 필립 교수 연구팀이 빛을 강하게 흡수하면서도 전하 손실을 억제하는 반도체 소재 '황화비스무트(bismuth sulfide)'의 작동 원리를 규명해 국제학술지 네이처(Nature)에 발표했다. 기존 태양전지 반도체는 빛 흡수력이 높을수록 전자와 정공이 빠르게 재결합해 전력이 소실되는 근본적 상충 관계가 효율 향상을 가로막아 왔다. 연구팀이 초고속 테라헤르츠 분광법으로 분석한 결과, 황화비스무트는 내부의 숨겨진 전자 저장소(electronic reservoir) 구조 덕분에 빛을 강하게 흡수하면서도 전하가 훨씬 오래 생존해 차세대 고효율 태양전지 설계의 새 청사진을 제시했다.",
+      "pm_insights": "빛 흡수 효율과 전하 수명의 상충 관계를 소재 구조로 돌파한 이번 연구는 향후 초고효율·박막 태양전지 상용화뿐 아니라 야외 골프장·드라이빙 레인지용 자가발전 IoT 센서, 태양광 충전식 스마트 볼트래커·카트 단말기의 배터리 수명 혁신으로 이어질 중장기 기술 신호다.",
+      "english_title": "Oxford Scientists Find Solar Material That Absorbs Strong Light Without Fast Charge Loss",
+      "summary_en": "Researchers at the University of Oxford reported in the journal Nature that a semiconductor called bismuth sulfide breaks a longstanding rule in solar energy physics. Normally, solar materials that absorb sunlight very well also lose electrical charges quickly before they can create power. Using ultrafast terahertz light tests, the Oxford team discovered that bismuth sulfide has a hidden electronic structure that keeps electrical charges alive much longer. The finding offers a new blueprint for higher-efficiency solar cells.",
+      "pm_insights_en": "Higher-efficiency thin-film solar materials could power future outdoor IoT devices without frequent battery swaps. Sports tech teams building outdoor range sensors or GPS golf devices should track advances in low-loss solar harvesting.",
+      "tags": [
+        "University of Oxford",
+        "Nature",
+        "Solar Energy",
+        "Materials Science",
+        "Semiconductors"
+      ]
+    },
+    {
+      "id": "2026-12-04-golf-04",
+      "category": "Golf & Sports Tech",
+      "importance_score": 7,
+      "published_date": "2026-12-02",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/ryder-cup-business/boyle-sports-becomes-official-betting-operator-of-the-2027-ryder-cup/",
+      "original_title": "BOYLE Sports becomes official betting operator of the 2027 Ryder Cup",
+      "korean_title": "아일랜드 보일스포츠, 2027 라이더컵 영국·아일랜드 사상 첫 공식 베팅 파트너 선정",
+      "summary": "아일랜드의 가족 경영 베팅 기업 보일스포츠(BOYLE Sports)가 2027년 아일랜드 아데어 매너(Adare Manor)에서 열리는 라이더컵의 영국·아일랜드 지역 사상 첫 공식 베팅 파트너로 선정됐다. 라이더컵 100주년을 맞아 2006년 K클럽 이후 두 번째로 아일랜드에서 개최되는 이번 대회에서 보일스포츠는 대회장 인근 아데어 지역에 유일하게 오프라인 매장을 보유한 강점을 살려 코스 내 현장 활성화, 팬 체험 이벤트, 2027년 연중 디지털 콘텐츠를 전개할 계획이다. 유럽투어그룹 측은 아일랜드 현지 브랜드와의 전략적 파트너십을 통해 2027년 대회의 상업적 파급력을 극대화하겠다고 밝혔다.",
+      "pm_insights": "보수적이던 라이더컵까지 영국·아일랜드 전용 공식 베팅 파트너 카테고리를 신설하며 골프 이벤트의 상업화·팬 참여 데이터 연동이 한 단계 확장되고 있다. 글로벌 시뮬레이터 대회나 매치플레이 콘텐츠에서도 실시간 승률 예측, 팬 참여형 픽엠(Pick'em) 이벤트, 브랜드 스폰서십 슬롯을 결합해 체류 시간과 B2B 스폰서 수익을 다각화할 여지가 크다.",
+      "english_title": "BOYLE Sports Named First Official U.K. and Ireland Betting Partner of 2027 Ryder Cup",
+      "summary_en": "Irish family-owned bookmaker BOYLE Sports has become the first official betting operator of the Ryder Cup in the U.K. and Ireland. The deal covers the 2027 Ryder Cup at Adare Manor in Ireland, which celebrates 100 years since the first contest and marks Ireland's second time hosting. BOYLE Sports is the only bookmaker with an existing shop in the town of Adare and will add on-course activations, fan experiences, and digital content throughout 2027.",
+      "pm_insights_en": "Even traditional golf events like the Ryder Cup are opening new commercial categories around live fan engagement and betting. Simulator leagues can also add safe pick-em games and live win-probability graphics to attract sponsors.",
+      "tags": [
+        "Ryder Cup",
+        "BOYLE Sports",
+        "Golf Sponsorship",
+        "DP World Tour",
+        "Sports Business"
+      ]
+    }
+  ]
+}

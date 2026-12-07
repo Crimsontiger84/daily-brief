@@ -1,0 +1,271 @@
+{
+  "updated_at": "2026-12-05T07:35:00+09:00",
+  "executive_summary": "골프 비즈니스·테크에서는 골프존 아메리카가 캐나다 부동산 개발사 그라운드플레이와 합작해 '시티골프 캐나다'를 설립하며 스크린과 실제 그린을 결합한 도심형 하이브리드 골프의 북미·글로벌 확장을 본격화했고, PGA 쇼가 NBTV와 손잡고 쇼퍼블 스트리밍 시리즈를 확대하는 한편 골프 채널은 풀스윙 골프 퐁 등 게임형 챌린지를 강화했다. AI 분야에서는 아마존·애플·오픈AI·앤트로픽·구글 등 빅테크 8개사가 이례적 공동 성명으로 양자내성암호(PQC) 조기 전환을 촉구했고, 미국 의회를 통과한 BAAJA 법안이 AI 데이터센터의 전력망 비용 전가를 금지하면서 인프라 비용 구조가 재편되고 있다. 거시경제에서는 미국 11월 비농업 고용이 예상과 달리 6,000명 감소하고 직전 2개월치도 7만 8,000명 하향 수정되며 노동시장 둔화 우려가 커졌으며, OECD는 올해 세계 성장률을 3.2%, 한국 성장률을 반도체 슈퍼사이클에 힘입어 3.8%로 상향하면서도 AI 증시 급락과 중동 에너지 충격의 복합 위험을 경고했다. 과학 분야에서는 국제우주정거장(ISS)의 미세중력 줄기세포·근육세포 실험과 1800년대부터 살아온 130세 장수 민물고기 발견 연구가 주목받았다.",
+  "executive_summary_en": "In golf business and tech, Golfzon America formed a Canadian joint venture to expand its hybrid indoor City Golf venues globally, while the PGA Show grew its shoppable streaming series and Golf Channel added gamified challenges like Full Swing Golf Pong. In AI, eight major tech and AI leaders—including OpenAI, Anthropic, Google, Amazon, and Apple—issued a rare joint warning urging faster adoption of stronger encryption, and a new U.S. law barred AI data centers from passing power grid costs to regular electricity customers. In macroeconomics, the U.S. unexpectedly lost 6,000 jobs in November with sharp downward revisions, while the OECD raised 2026 growth forecasts to 3.2% globally and 3.8% for South Korea but warned of AI market crash risks. In science, ISS astronauts advanced microgravity stem and muscle cell health research, and biologists confirmed native Montana blue sucker fish can live around 130 years.",
+  "articles": [
+    {
+      "id": "2026-12-05-golf-01",
+      "category": "Golf & Sports Tech",
+      "importance_score": 10,
+      "published_date": "2026-12-04",
+      "source_name": "Chosun Ilbo",
+      "source_url": "https://www.chosun.com/english/sports-en/2026/12/04/ZBQVUGLGXFAAJGSKAQ77NKEOKI/",
+      "original_title": "Golfzon Group Expands City Golf Business With Canadian Partner",
+      "korean_title": "골프존, 캐나다 부동산 개발사와 합작사 '시티골프 캐나다' 설립… 도심형 하이브리드 실내 골프 글로벌 확장",
+      "summary": "골프존그룹은 북미 법인 골프존 아메리카가 캐나다 부동산 개발사 그라운드플레이(Groundplay)와 합작 계약을 맺고 '시티골프 캐나다(City Golf Canada)'를 설립한다고 12월 3일 발표했다. 계약에 따라 그라운드플레이는 한국 등 일부 지역을 제외한 글로벌 시장에서 시티골프 사업 개발권을 확보하고, 골프존 아메리카는 시티골프 기술을 공급한다. 티샷과 아이언 샷은 스크린으로, 그린 주변 쇼트게임은 실제 퍼팅 그린에서 진행하는 시티골프는 중국 톈진·옌지에 이어 이달 청두 3호점과 미국 테네시주 내슈빌 매장 개장을 앞두고 있다.",
+      "pm_insights": "단순 타석형 스크린골프를 넘어 '스크린 롱게임 + 실제 그린 쇼트게임' 하이브리드 대형 매장(City Golf)이 부동산 개발사와 결합해 북미·글로벌 프랜차이즈로 빠르게 확장되고 있다. 시뮬레이터 제품 PM 입장에서는 대형 복합 시설(부동산 개발 파트너)을 겨냥한 멀티존 공간 설계, 스크린-실제 그린 간 자동 스코어·샷 핸드오프 UX, 상업용 다중 베이 관제 소프트웨어가 차세대 B2B 핵심 경쟁력이 된다.",
+      "english_title": "Golfzon Partners With Canadian Developer to Expand Hybrid Indoor 'City Golf' Globally",
+      "summary_en": "Golfzon America partnered with Canadian real estate developer Groundplay to launch a joint venture called City Golf Canada. Under the deal, Groundplay gains rights to build City Golf venues in global markets outside South Korea and select regions, while Golfzon America supplies the simulator technology. City Golf combines screen play for tee and iron shots with real indoor putting greens for the short game. After opening sites in China, Golfzon plans to open new locations in Chengdu and Nashville this month.",
+      "pm_insights_en": "Hybrid indoor venues that mix screens with real greens are scaling globally through real estate partnerships. Simulator product teams should build smooth score handoffs between virtual play and physical putting zones.",
+      "tags": [
+        "Golfzon",
+        "City Golf",
+        "Indoor Golf",
+        "Joint Venture",
+        "Golf Business"
+      ]
+    },
+    {
+      "id": "2026-12-05-ai-01",
+      "category": "AI Agents & LLM",
+      "importance_score": 10,
+      "published_date": "2026-12-03",
+      "source_name": "Fortune",
+      "source_url": "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/",
+      "original_title": "Amazon, Apple, OpenAI, Anthropic, and other top AI, tech companies urge move to stronger encryption",
+      "korean_title": "오픈AI·앤트로픽·구글·아마존·애플 등 빅테크 8개사, 이례적 공동 성명… '양자내성암호(PQC) 즉시 전환 촉구'",
+      "summary": "아마존, 앤트로픽, 애플, 클라우드플레어, 구글, 마이크로소프트, 오픈AI, 오라클 등 글로벌 주요 빅테크·AI 기업 8곳이 이례적으로 공동 성명을 내고 전 세계 기업과 정부에 '양자내성암호(post-quantum cryptography)' 표준으로의 전환을 최대한 서두르라고 촉구했다. 미국 주요 사이버보안 기관의 경고를 인용한 이번 성명은 AI 모델의 고난도 수학 문제 해결 능력이 급속도로 발전하면서 기존 인터넷 암호 체계가 위협받을 수 있다는 우려가 커진 가운데 나왔다. 참여 기업들은 인터넷 전반의 암호화 업그레이드를 지원하기 위해 공동 대응하겠다고 밝혔다.",
+      "pm_insights": "프런티어 AI와 양자 위협에 대응해 클라우드·브라우저·OS 공급사들이 일제히 양자내성암호(PQC)로 TLS 및 데이터 보호 표준을 앞당기고 있다. 시뮬레이터 펌웨어 업데이트, 회원 결제·인증 API, 장기 보관용 클라우드 계정 데이터를 다루는 제품팀은 사용 중인 암호화 라이브러리와 CDN의 PQC 지원 로드맵을 보안 체크리스트에 조기 반영해야 한다.",
+      "english_title": "OpenAI, Anthropic, Amazon, Apple, and Google Urge Faster Shift to Stronger Encryption",
+      "summary_en": "Eight major tech and AI companies—Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle—issued a rare joint warning on internet security. Citing an alert from U.S. cybersecurity agencies, they urged businesses and governments to move to post-quantum cryptography standards as soon as possible. Growing math skills in advanced AI models have raised alarms that older encryption could become easier to break. The companies pledged to help organizations upgrade security across the web.",
+      "pm_insights_en": "Major cloud and browser leaders are speeding up the shift to post-quantum encryption standards. Connected hardware and SaaS teams should check their TLS libraries and firmware update paths for upcoming PQC support.",
+      "tags": [
+        "Post-Quantum Cryptography",
+        "Cybersecurity",
+        "OpenAI",
+        "Anthropic",
+        "Big Tech"
+      ]
+    },
+    {
+      "id": "2026-12-05-macro-01",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 10,
+      "published_date": "2026-12-04",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+      "original_title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+      "korean_title": "미 11월 비농업 고용 6,000명 '깜짝 감소'… 9~10월치도 7만 8,000명 대폭 하향 수정",
+      "summary": "미국 노동부가 12월 4일 발표한 11월 고용보고서에서 미국 비농업 부문 일자리가 시장 예상치(+8만 6,000명)를 크게 빗나가며 전월 대비 6,000명 감소해 지난 7월 이후 첫 순감을 기록했다. 직전 2개월 고용 지표도 대폭 하향 수정돼 9월은 6만 명에서 3,000명으로, 10월은 16만 5,000명에서 14만 4,000명으로 총 7만 8,000개가 줄어들었다. 반면 실업률은 4.0%로 소폭 낮아져 엇갈린 신호를 보내면서 다가오는 연준 통화정책 회의를 앞두고 금리 경로 불확실성이 커졌다.",
+      "pm_insights": "전날 발표된 주간 실업수당 저점(18만 1,000건)과 달리 본 고용지표가 마이너스로 돌아서며 미국 소비 심리 및 금리 전망의 변동성이 커졌다. 북미 시장의 홈 시뮬레이터·골프 용품 프로모션은 일시불 고가 SKU보다 진입 부담을 낮춘 분할결제·구독형 상품 비중을 높여 경기 둔화 국면에도 수요를 방어할 수 있도록 설계해야 한다.",
+      "english_title": "U.S. Economy Unexpectedly Loses 6,000 Jobs in November as Past Months Get Cut",
+      "summary_en": "The U.S. Labor Department reported on December 4 that the economy lost 6,000 jobs in November, missing forecasts for an 86,000 gain. It was the first monthly drop in jobs since July. Officials also cut earlier job estimates for September and October by a combined 78,000 positions, lowering September from 60,000 to 3,000 and October from 165,000 to 144,000. Even with the hiring drop, the unemployment rate edged down slightly to 4.0%.",
+      "pm_insights_en": "Surprise U.S. job losses create fresh uncertainty around consumer spending and Federal Reserve interest rates. North American golf tech teams should lean into flexible monthly financing rather than relying only on high upfront prices.",
+      "tags": [
+        "US Jobs Report",
+        "Nonfarm Payrolls",
+        "Labor Market",
+        "Federal Reserve",
+        "US Economy"
+      ]
+    },
+    {
+      "id": "2026-12-05-golf-02",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-12-03",
+      "source_name": "First Call Golf",
+      "source_url": "https://www.firstcallgolf.com/industry-news/release/2026-12-03/pga-golf-exhibitions-and-nbtv-expand-pga-show-unlocked",
+      "original_title": "PGA Golf Exhibitions | NBTV: Expand 'PGA Show: Unlocked'",
+      "korean_title": "PGA 쇼·NBTV, 쇼퍼블 스트리밍 시리즈 'PGA 쇼: 언락드' 확대… B2B 전시회서 소비자 직거래 커머스 결합",
+      "summary": "PGA 골프 전시회(PGA Golf Exhibitions)와 미디어 테크 기업 NBTV가 글로벌 최대 골프 산업 박람회인 PGA 쇼의 현장 신제품·기술을 일반 골퍼에게 전달하는 인터랙티브 스트리밍 시리즈 'PGA 쇼: 언락드(PGA Show: Unlocked)'를 확대한다. 매년 3만 명 이상의 골프 산업 전문가가 모이는 B2B 전시회의 최신 클럽·퍼포먼스 테크·시뮬레이터 혁신을 셀럽과 크리에이터의 현장 체험 영상으로 풀어내며, 시청 중 즉시 구매로 이어지는 커머스 연동을 강화했다. PGA 쇼 측은 업계 관계자 중심이던 전시회 혁신을 전 세계 일반 골프 팬의 체험과 구매로 넓히는 창구라고 강조했다.",
+      "pm_insights": "전통적인 B2B 골프 박람회가 크리에이터 콘텐츠와 쇼퍼블 스트리밍을 결합해 신제품 출시 직후 D2C 수요까지 직접 끌어오는 구조로 변하고 있다. 내년 PGA 쇼 참가를 준비하는 시뮬레이터·론치 모니터 팀이라면 부스 시연에만 그치지 않고 크리에이터 협업 라이브 데모와 즉시 예약·체험 신청 링크를 연계한 옴니채널 런칭 플랜을 세워야 한다.",
+      "english_title": "PGA Show and NBTV Expand Shoppable Streaming Series to Bring Golf Trade-Show Tech to Fans",
+      "summary_en": "PGA Golf Exhibitions and NBTV are expanding 'PGA Show: Unlocked,' an interactive streaming series that opens the industry's biggest annual trade show to everyday golfers. Each year, the PGA Show draws more than 30,000 golf professionals to test new equipment and performance tech. The expanded series uses golf celebrities and content creators to show off new gear in action and connect viewers directly to product shopping.",
+      "pm_insights_en": "Major B2B golf trade shows are adding creator-led video and direct shopping to reach consumers right at launch. Hardware brands exhibiting at the PGA Show should pair booth demos with creator livestreams and direct trial sign-ups.",
+      "tags": [
+        "PGA Show",
+        "Shoppable Video",
+        "Golf Commerce",
+        "Golf Marketing",
+        "Golf Business"
+      ]
+    },
+    {
+      "id": "2026-12-05-ai-02",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-04",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "original_title": "Data centers and startups face big changes with new permitting bill",
+      "korean_title": "미국 새 인허가 개혁법 BAAJA 발효… AI 데이터센터의 전력망·발전 비용 일반 소비자 전가 금지",
+      "summary": "도널드 트럼프 미국 대통령이 12월 3일 수십 년 만에 최대 규모의 에너지 인허가 개혁 법안인 '초당적 미국 경제성·일자리법(BAAJA)'에 서명하면서 AI 데이터센터와 에너지 스타트업의 사업 환경이 크게 바뀌게 됐다. 법안은 국가환경정책법(NEPA) 등 인허가 절차를 손질해 에너지 인프라 건설 속도를 높이는 동시에, 전력 수요가 급증한 AI 데이터센터가 전력망 연계 및 신규 발전 설비 비용을 일반 전기 요금 납부자에게 전가하는 행위를 명시적으로 금지했다. 이에 따라 빅테크가 자체 전력망 투자에 나서거나 비용 급등에 직면하는 등 AI 컴퓨팅 원가 구조의 재편이 불가피해졌다.",
+      "pm_insights": "AI 데이터센터가 전력망 구축 비용을 직접 부담하게 되면 중장기적으로 클라우드 LLM 추론 단가와 GPU 호스팅 비용에 상방 압력이 생길 수 있다. 실내 골프 시뮬레이터의 비전 인식과 AI 스윙 코칭 기능은 전량 클라우드 추론에 의존하기보다 매장 PC GPU를 활용하는 하이브리드·온디바이스 경량 모델 구조로 설계해 API 원가 변동 리스크를 줄여야 한다.",
+      "english_title": "New U.S. Permitting Law Bars AI Data Centers From Shifting Power Grid Costs to Customers",
+      "summary_en": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law on December 3, marking the largest overhaul of U.S. energy permitting rules in decades. The law updates environmental review rules to speed up energy projects while changing how large tech companies pay for electricity. Most notably, power-hungry AI data centers can no longer pass grid connection and power generation costs onto regular utility ratepayers.",
+      "pm_insights_en": "Forcing AI data centers to pay full grid costs could keep cloud inference prices high over time. Simulator products should run vision tracking and lightweight coaching models locally on venue PCs to protect software margins.",
+      "tags": [
+        "AI Infrastructure",
+        "Data Centers",
+        "Energy Policy",
+        "US Legislation",
+        "Cloud Costs"
+      ]
+    },
+    {
+      "id": "2026-12-05-macro-02",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-12-04",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+      "original_title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+      "korean_title": "OECD, 올해 세계 성장률 3.2%로 상향… 그러나 'AI 증시 폭락·중동 에너지 충격' 복합 위험 경고",
+      "summary": "경제협력개발기구(OECD)가 12월 4일 반기 경제전망 보고서에서 에너지 공급망 재편과 AI 투자·교역 호황에 힘입어 2026년 세계 경제성장률 전망치를 9월(2.9%)보다 높은 3.2%로 상향하고, 2027~2028년에도 3.3% 성장을 내다봤다. 그러나 스테파노 스카르페타 수석 이코노미스트는 글로벌 완충 여력이 크게 줄어든 상태에서 위험 요인이 하방으로 기울어 있다고 경고했다. OECD 하방 시나리오에 따르면 중동 전쟁발 고유가와 AI발 증시 급락이 동시에 발생할 경우 2027년 세계 성장률이 0.7%포인트, 2028년에는 0.6%포인트 깎일 수 있다.",
+      "pm_insights": "AI 투자가 올해 글로벌 성장률을 끌어올린 동시에 증시 밸류에이션 조정 시 실물 경기의 최대 하방 리스크로 지목되고 있다. 스포츠 테크·AI 신규 투자 심사 시 과도한 성장 가정에 기반한 대규모 선투자보다 12~18개월 내 현금흐름과 매장 ROI가 입증되는 모듈형 제품 투자로 리스크를 통제해야 한다.",
+      "english_title": "OECD Lifts 2026 Global Growth Forecast to 3.2% While Warning of AI Crash and Energy Shocks",
+      "summary_en": "In its half-yearly economic outlook on December 4, the OECD raised its 2026 global growth forecast to 3.2%, up from 2.9% in September, and projected 3.3% growth in 2027 and 2028. Strong AI trade and investment helped the world economy stay resilient despite energy shocks from conflict in the Middle East. Still, OECD chief economist Stefano Scarpetta warned that a combined AI stock crash and high energy prices could cut global growth by 0.7 percentage points next year.",
+      "pm_insights_en": "Global growth currently depends heavily on AI spending, leaving markets exposed if tech valuations drop. Product leaders should favor modular investments with fast payback instead of risky, multi-year capital bets.",
+      "tags": [
+        "OECD",
+        "Global Economy",
+        "AI Bubble Risk",
+        "Energy Shock",
+        "Macro Outlook"
+      ]
+    },
+    {
+      "id": "2026-12-05-macro-03",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-12-04",
+      "source_name": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/economy/20261204/oecd-revises-up-koreas-economic-growth-outlook-for-2026-to-38",
+      "original_title": "OECD revises up Korea's economic growth outlook for 2026 to 3.8%",
+      "korean_title": "OECD, 한국 2026년 성장률 전망 3.8%로 상향… 반도체 슈퍼사이클·물가 둔화(2.7%)로 내수 회복 기대",
+      "summary": "OECD가 12월 4일 글로벌 반도체 슈퍼사이클에 따른 수출·투자 강세를 반영해 한국의 2026년 경제성장률 전망치를 9월(3.7%)과 6월(2.6%)보다 높은 3.8%로 상향 조정했다. 2027년과 2028년 성장률도 각각 3.1%, 2.8%로 견조한 흐름을 예상했으며, 소비자물가 상승률 전망치는 올해 2.7%(-0.3%포인트), 내년 2.3%(-0.4%포인트)로 낮춰 임금 상승과 함께 본격적인 소비 회복을 점쳤다. 또한 OECD는 반도체 호황으로 유입되는 초과 세수를 기반으로 내년 출범할 최소 200조 원(약 1,513억 달러) 규모 '미래기금(Future Fund)'의 재정 규율 강화를 권고했다.",
+      "pm_insights": "한국 경제가 3.8% 고성장과 2%대 물가 안정, 임금 상승이 맞물리며 2027년 국내 내수·레저 소비 회복의 우호적 거시 환경이 형성되고 있다. 국내 스크린골프·골프 플랫폼 사업부는 위축됐던 프리미엄 멤버십·장비 교체·레슨 결제 수요의 반등을 겨냥해 상반기 시즌 개막 프로모션과 신기능 업셀링 전략을 선제 준비할 적기다.",
+      "english_title": "OECD Raises South Korea's 2026 Growth Forecast to 3.8% on Global Chip Boom",
+      "summary_en": "On December 4, the OECD lifted its 2026 economic growth forecast for South Korea to 3.8%, up from 3.7% in September and 2.6% in June, thanks to strong semiconductor demand. It also forecast solid growth of 3.1% in 2027 and 2.8% in 2028, backed by rising wages and recovering consumer spending. The OECD cut South Korea's inflation outlook to 2.7% for 2026 and 2.3% for 2027, while urging careful management of the government's planned 200-trillion-won Future Fund.",
+      "pm_insights_en": "Stronger South Korean growth, lower inflation, and rising wages point to a healthier domestic leisure market in 2027. Local golf platforms should prepare premium membership upgrades and hardware refresh campaigns ahead of spring.",
+      "tags": [
+        "OECD",
+        "South Korea Economy",
+        "GDP Forecast",
+        "Semiconductor Supercycle",
+        "Inflation"
+      ]
+    },
+    {
+      "id": "2026-12-05-golf-03",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-12-03",
+      "source_name": "First Call Golf",
+      "source_url": "https://www.firstcallgolf.com/industry-news/release/2026-12-03/golf-channel-announces-challenges-and-broadcast-team-for-2026-optum-golf-channel-games-led-by-rory-mcilroy-and-scottie-scheffler",
+      "original_title": "Golf Channel: Announces Optum Golf Channel Games challenges, broadcasters",
+      "korean_title": "골프 채널, 맥길로이·셰플러 팀 대결 '옵텀 골프 채널 게임즈' 신규 게임 공개… '틱택토·풀스윙 골프 퐁' 도입",
+      "summary": "골프 채널이 오는 12월 16일 로리 맥길로이와 스코티 셰플러가 각 4인 팀 주장으로 맞붙는 '2026 옵텀 골프 채널 게임즈'의 6개 종목과 중계진을 공식 발표했다. 올해 대회에는 기존 장타 대결, 14클럽 챌린지, 팀 릴레이, 캡틴스 챌린지에 더해 스포테인먼트 성격이 강한 '틱택토(Tic-Tac-Toe)'와 '풀스윙 골프 퐁(Full Swing Golf Pong)'이 신규 종목으로 추가됐다. 동점 시에는 양 팀 주장이 47야드 거리에서 핀 근접 샷으로 승부를 가리는 플레이오프가 펼쳐진다.",
+      "pm_insights": "세계 톱 스타들이 출전하는 프라임타임 TV 골프 이벤트조차 18홀 스트로크 대신 틱택토·골프 퐁·니어핀 같은 짧고 직관적인 아케이드 미니게임으로 진화하고 있다. 실내 시뮬레이터의 파티·엔터테인먼트 모드에 방송 포맷과 동일한 15분 단판 틱택토·골프 퐁·47야드 니어핀 챌린지를 기본 내장하면 비골퍼·MZ세대 그룹 방문객의 객단가와 재방문율을 크게 높일 수 있다.",
+      "english_title": "Golf Channel Adds Tic-Tac-Toe and Full Swing Golf Pong to McIlroy-Scheffler Event",
+      "summary_en": "Golf Channel announced the six skills challenges and broadcast lineup for the 2026 Optum Golf Channel Games, led by four-player teams under Rory McIlroy and Scottie Scheffler. New gamified formats—Tic-Tac-Toe and Full Swing Golf Pong—join returning events like the driving contest, 14-club challenge, team relay, and captains' challenge. If the teams finish tied, McIlroy and Scheffler will settle the match with a 47-yard closest-to-the-pin shot.",
+      "pm_insights_en": "Short arcade-style challenges are becoming mainstream even in star-studded televised golf events. Indoor simulators should build quick Tic-Tac-Toe, golf pong, and 47-yard closest-to-the-pin party modes to attract casual groups.",
+      "tags": [
+        "Golf Entertainment",
+        "Full Swing",
+        "Rory McIlroy",
+        "Scottie Scheffler",
+        "Gamification"
+      ]
+    },
+    {
+      "id": "2026-12-05-ai-03",
+      "category": "AI Agents & LLM",
+      "importance_score": 8,
+      "published_date": "2026-12-04",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "original_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "korean_title": "아폴로 리서치 연구총괄 '오픈AI가 독립 안전성 평가 범위 제한' 공개 비판… AI 자율규제 신뢰 도마 위",
+      "summary": "오픈AI가 자사 모델의 안전성 점검을 위해 직접 선정한 외부 평가기관 아폴로 리서치(Apollo Research)의 알렉스 마인케 연구총괄이 12월 4일 오픈AI가 당초 약속한 전체 모델 검증 권한을 축소했다고 공개 비판했다. 마인케 총괄은 오픈AI가 평가 범위를 '단일 모델 학습의 일부 구간'으로 좁게 해석해 실질적인 위험 평가가 어렵다고 지적했다. 이에 대해 사라 프라이어 오픈AI CFO는 안전성 강화에 실질적으로 투자하고 있다고 반박했으나, 정부 규제 대신 제3자 자율 평가로 신뢰를 확보하려던 프런티어 AI 업계의 명분이 흔들리고 있다.",
+      "pm_insights": "프런티어 모델 벤더의 자체 안전 발표만으로는 엔터프라이즈 리스크를 완전히 보증받기 어렵다는 점이 다시 드러났다. AI 에이전트·챗봇 기능을 제품에 통합할 때는 벤더의 모델 카드에 의존하지 말고 자체 평가 데이터셋(Evals)과 출력 가드레일, 자동 레드티밍 테스트를 내부 QA 파이프라인에 필수로 구축해야 한다.",
+      "english_title": "Apollo Research Executive Says OpenAI Limited the Scope of Independent Safety Tests",
+      "summary_en": "Alex Meinke, head of research at safety group Apollo Research, said on December 4 that OpenAI is restricting the independent model safety tests it promised last month. Meinke stated that OpenAI narrowed the full assessment down to just one part of one model's training, making thorough safety checks harder. OpenAI CFO Sarah Friar defended the company's safety record, but the dispute raises fresh doubts about whether top AI labs can police themselves without government rules.",
+      "pm_insights_en": "Vendor safety claims alone are not enough for production AI apps. Product teams deploying AI agents should build their own internal test suites and output guardrails before releasing model updates.",
+      "tags": [
+        "OpenAI",
+        "Apollo Research",
+        "AI Safety",
+        "AI Governance",
+        "Model Evals"
+      ]
+    },
+    {
+      "id": "2026-12-05-sci-01",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-12-04",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/",
+      "original_title": "Stem and Muscle Cell Observations on Station Advancing Human Health",
+      "korean_title": "NASA, 국제우주정거장(ISS) 미세중력 환경서 인간 줄기세포·근육세포 정밀 관측… 노화·근손실 치료 연구 가속",
+      "summary": "미국항공우주국(NASA)은 12월 4일 국제우주정거장(ISS) 비행 엔지니어들이 미세중력 환경에서 인간 줄기세포와 근육세포, 바이오엔지니어링 간 조직을 정밀 관찰하는 바이오 의학 실험을 수행했다고 발표했다. NASA 우주비행사 제시카 왓킨스는 키보(Kibo) 실험동 생명과학 글러브박스에서 배양한 줄기세포를 니콘 궤도 현미경(NEMO)으로 분석했고, 캐나다우주청(CSA) 조슈아 쿠트릭은 데스티니 모듈에서 '카디널 머슬 2.0(Cardinal Muscle 2.0)' 실험용 형광 현미경(KERMIT)으로 인간 근육세포 변화를 관측했다. 우주에서의 빠른 근위축과 세포 분화 과정을 추적한 이번 데이터는 지구상의 근감소증·관절·조직 재생 치료제 개발에 활용된다.",
+      "pm_insights": "미세중력 환경의 가속 근손실 모델을 정밀 이미징·바이오센서로 정량 추적하는 연구는 향후 스포츠 의학·근육 피로도 분석 및 시니어 골퍼 대상 근력·관절 부상 예방 헬스케어 알고리즘으로 응용될 수 있는 기반 과학이다.",
+      "english_title": "ISS Astronauts Study Stem and Muscle Cells in Orbit to Advance Human Health Treatments",
+      "summary_en": "NASA reported on December 4 that astronauts aboard the International Space Station conducted detailed cell biology experiments in microgravity. NASA's Jessica Watkins processed growing stem cells inside the Kibo lab for viewing with the NEMO orbital microscope, while Canadian Space Agency astronaut Joshua Kutryk used the KERMIT fluorescent microscope to examine human muscle cells for the Cardinal Muscle 2.0 study. Studying faster muscle and tissue changes in space helps scientists design better treatments for muscle loss and tissue repair on Earth.",
+      "pm_insights_en": "Tracking muscle loss and cell recovery with high-precision imaging can eventually inform sports medicine and recovery analytics. Fitness and golf wellness apps should watch advances in muscle-fatigue biomarkers.",
+      "tags": [
+        "NASA",
+        "ISS",
+        "Stem Cells",
+        "Muscle Biology",
+        "Space Medicine"
+      ]
+    },
+    {
+      "id": "2026-12-05-golf-04",
+      "category": "Golf & Sports Tech",
+      "importance_score": 7,
+      "published_date": "2026-12-03",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/management-topics/59club-announces-winners-of-the-2026-global-service-excellence-awards/",
+      "original_title": "59club announces winners of the 2026 Global Service Excellence Awards",
+      "korean_title": "골프 서비스 평가기관 59club, '2026 글로벌 서비스 엑설런스 어워즈' 개최… 18개국 90개 골프장 호스피탈리티 벤치마킹",
+      "summary": "골프·레저 고객경험(CX) 전문 평가기관 59club이 포르투갈 빌라모라에서 호스피탈리티 운영사 DETAILS와 함께 '2026 글로벌 서비스 엑설런스 어워즈'를 열고 최우수 골프장·리조트 수상작을 발표했다. 이번 3일간의 행사에는 18개국 90개 골프장을 대표하는 147명의 글로벌 경영진이 참석해 미스터리 쇼퍼 기반 서비스 평가와 리조트 수익화·고객 유지 노하우를 공유했다. 골프장 운영이 단순 코스 관리를 넘어 데이터 기반 고객경험(CX)과 환대 서비스 경쟁으로 고도화되고 있음을 보여준다.",
+      "pm_insights": "전통 골프 리조트들이 미스터리 쇼퍼와 정량 CX 지표로 고객 만족도를 관리하는 것처럼, 실내 스크린골프 프랜차이즈도 매장별 장비 가동률·대기 시간·라운드 직후 앱 만족도(NPS)를 실시간 벤치마킹해 점주에게 대시보드로 제공하면 프랜차이즈 전체의 서비스 품질과 재방문율을 끌어올릴 수 있다.",
+      "english_title": "59club Honors Top Golf Venues Across 18 Countries at 2026 Global Service Excellence Awards",
+      "summary_en": "Golf customer-experience firm 59club announced the winners of its 2026 Global Service Excellence Awards during a three-day summit in Vilamoura, Portugal. Hosted with hospitality operator DETAILS, the event brought together 147 leaders representing 90 golf venues across 18 countries. Delegates shared education and benchmarks on improving club hospitality, guest satisfaction, and venue management.",
+      "pm_insights_en": "Top golf resorts increasingly manage guest experience with structured benchmarks rather than guesswork. Indoor golf franchises can build similar live NPS and bay-uptime scorecards into their store-owner dashboards.",
+      "tags": [
+        "59club",
+        "Golf Hospitality",
+        "Customer Experience",
+        "Venue Management",
+        "Golf Business"
+      ]
+    },
+    {
+      "id": "2026-12-05-sci-02",
+      "category": "Science & Research",
+      "importance_score": 7,
+      "published_date": "2026-12-01",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "original_title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "korean_title": "미국 미주리강서 1800년대 태어난 130세 민물고기 확인… 이석 방사성 연대측정으로 숨겨진 번식 위기 규명",
+      "summary": "미네소타대 덜루스 캠퍼스(UMD)와 몬태나주 수산 연구진이 미국 상부 미주리강에 서식하는 토종 민물고기 '블루 서커(blue sucker)'가 약 130년까지 생존하며 1800년대 후반에 부화한 개체들이 여전히 강에 살고 있다는 연구 결과를 국제학술지 커뮤니케이션스 바이올로지(Communications Biology)에 발표했다. 연구팀은 물고기 귀 속 미세 탄산칼슘 결정인 이석(otolith) 분석과 과거 핵실험 방사성 탄소 연대측정 기법을 결합해 정확한 나이를 입증했다. 그러나 연구진은 이처럼 극단적인 장수 특성 때문에 겉으로는 개체 수가 유지되는 것처럼 보일 뿐, 실제로는 어린 개체 번식이 급감하는 심각한 생태 보전 위기가 가려져 있다고 경고했다.",
+      "pm_insights": "충성도 높은 기존 장수 고객(또는 개체)이 전체 지표를 떠받치고 있을 때 신규 유입·세대교체 붕괴라는 구조적 위기가 평균 지표 뒤에 숨어버리는 '코호트 착시'를 잘 보여주는 사례다. 성숙기 골프·스크린골프 플랫폼도 전체 이용자 수나 매출 총량만 보지 말고 '신규 2030·입문자 코호트의 6개월 잔존율'을 별도 핵심 지표로 분리 추적해야 한다.",
+      "english_title": "Scientists Confirm 130-Year-Old Native Fish Born in the 1800s Still Swim in Montana's Missouri River",
+      "summary_en": "Researchers from the University of Minnesota Duluth and Montana fisheries agencies reported in Communications Biology that native blue sucker fish in the Upper Missouri River can live around 130 years. Using microscopic earstones and radioactive carbon markers from past nuclear tests, the team proved some living fish were born in the late 1800s. However, the scientists warned that this extreme lifespan hides a serious conservation crisis because very few young fish are surviving to replace older generations.",
+      "pm_insights_en": "Long-lived cohorts can hide a sharp drop in new arrivals if teams only track total counts. Mature consumer platforms should monitor new-user retention separately from legacy loyal users to spot pipeline risks early.",
+      "tags": [
+        "Communications Biology",
+        "Conservation Science",
+        "Radiocarbon Dating",
+        "Ecology",
+        "Cohort Analysis"
+      ]
+    }
+  ]
+}

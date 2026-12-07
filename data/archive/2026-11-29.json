@@ -1,0 +1,293 @@
+{
+  "updated_at": "2026-11-29T08:08:00+09:00",
+  "executive_summary": "거시경제에서는 미국 무역대표부(USTR)가 한국·중국·EU·일본 등 14개 교역국을 겨냥한 무역법 301조 과잉생산 관세를 제안했고, 미국 3분기 GDP가 연율 4.3%로 대폭 상향된 데다 한국은행까지 기준금리를 3.25%로 0.25%포인트 인상하면서 한미 양국의 긴축·통상 압력이 동시에 커졌습니다. AI 분야에서는 미 연방통신위원회(FCC)가 스페이스X의 궤도 AI 데이터센터 위성 최대 100만 기 배치를 조건부 승인했고, 엔비디아는 미국의 대중 원격 컴퓨팅 규제 강화에 맞춰 동남아 4개국 AI 서버 출하를 일시 중단했으며, 오픈AI는 챗(Chat)과 워크(Work) 요금제 사용량을 통합해 헤비 유저의 한도 체감을 키웠습니다. 골프 비즈니스·테크에서는 BC 파트너스 크레딧이 브라이슨 디섐보 등이 소속된 스포츠 에이전시 GSE 월드와이드의 경영권을 인수했고, 파산 절차 중인 LIV 골프 채권단은 200만 달러 변제안에 반발해 챕터7 강제 청산을 경고했으며, 출범 시즌을 맞은 여성 실내 테크 리그 WTGL과 TGL의 상업적 지속 가능성이 업계 화두로 떠올랐습니다. 과학 분야에서는 유럽우주국(ESA) 헤라 탐사선이 소행성 디모르포스의 경기장 크기 충돌 분화구 근접 사진을 공개했고, 제임스 웹 우주망원경이 130억 년 전 원시 은하를 포착했으며, 지구 기온이 사상 처음으로 6일 연속 산업화 이전보다 2℃ 이상 높게 기록됐습니다.",
+  "executive_summary_en": "In global trade and macro news, the U.S. proposed new tariffs on 14 trading partners including South Korea and China, while strong 4.3% U.S. Q3 growth and a Bank of Korea rate hike to 3.25% signaled tighter money on both sides of the Pacific. In AI, U.S. regulators approved SpaceX's plan for up to one million space-based data center satellites, Nvidia paused AI server shipments to four Southeast Asian countries, and OpenAI combined Chat and Work usage caps. In golf business and tech, BC Partners Credit bought a controlling stake in talent agency GSE Worldwide, LIV Golf creditors threatened forced liquidation over a $2 million payout offer, and analysts debated the long-term business case for indoor simulator leagues TGL and WTGL. In science, Europe's Hera probe sent back close-up photos of a stadium-sized asteroid crater, the James Webb telescope found a nearly untouched galaxy from 13 billion years ago, and Earth stayed more than 2 degrees Celsius above pre-industrial levels for six straight days.",
+  "articles": [
+    {
+      "id": "2026-11-29-macro-01",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 10,
+      "published_date": "2026-11-25",
+      "source_name": "USTR",
+      "source_url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+      "original_title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "korean_title": "미국 무역대표부, 한국·중국 등 14개국 제조 과잉생산 301조 관세 제안… 한국 기본 15%·최대 25% 경고",
+      "summary": "미국 무역대표부(USTR)가 11월 25일 한국, 중국, EU, 일본, 대만 등 14개 주요 교역국의 제조업 구조적 과잉생산에 대해 무역법 301조 판정과 신규 관세 조치를 제안했습니다. USTR은 한국·일본·EU·대만·스위스에 최대 15% 관세를 제시하되 한국과의 협의가 불충분할 경우 최대 25%까지 올릴 수 있다고 경고했고, 중국에는 기존 관세에 20% 과잉생산 관세를 추가하는 방안을 내놨습니다. 제안안은 2027년 1월 5일까지 공개 의견을 접수한 뒤 1월 25일 워싱턴 공청회를 거쳐 내년 초 최종 확정될 예정입니다.",
+      "pm_insights": "한국산·아시아산 하드웨어와 센서·광학 부품을 북미 시장에 수출하는 골프 시뮬레이터·런치 모니터 기업은 15~25% 관세 시나리오를 원가 구조에 즉시 반영해야 합니다. 내년 1월 공청회와 최종 발효 전까지 북미 재고 선적 일정, 부품 원산지 다변화, 그리고 관세 영향을 덜 받는 소프트웨어 구독 매출 비중 확대 전략을 서둘러 점검할 시점입니다.",
+      "english_title": "U.S. Trade Office Proposes New Manufacturing Tariffs on 14 Partners Including South Korea",
+      "summary_en": "On November 25, the Office of the U.S. Trade Representative (USTR) proposed new tariffs on 14 trading partners, including South Korea, China, the EU, Japan, and Taiwan. The move follows Section 301 reviews (a U.S. trade law tool used against unfair trade practices) into excess factory output in key sectors. USTR proposed tariffs of up to 15% for South Korea, Japan, and the EU, warned South Korea's rate could reach 25% if talks fail, and added a 20% tariff on China. Public comments close on January 5, 2027, with hearings starting January 25.",
+      "pm_insights_en": "Golf simulator and launch monitor companies shipping Asian-made hardware to the U.S. must prepare for 15% to 25% import duties. Product teams should review U.S. inventory timing, supply chain origins, and software subscriptions that are not hit by hardware tariffs.",
+      "tags": [
+        "USTR",
+        "Tariffs",
+        "Section 301",
+        "US-Korea Trade",
+        "Supply Chain"
+      ]
+    },
+    {
+      "id": "2026-11-29-macro-02",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 10,
+      "published_date": "2026-11-26",
+      "source_name": "Bank of Korea",
+      "source_url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?nttId=11067086&menuNo=400423&relate=Y&depth=400423&programType=newsDataEng",
+      "original_title": "Monetary Policy Decision (November 26, 2026)",
+      "korean_title": "한국은행, 기준금리 3.25%로 0.25%p 인상… AI 반도체 호황에 2026·2027년 성장률 전망 3.9%·4.1%로 대폭 상향",
+      "summary": "한국은행 금융통화위원회가 11월 26일 올해 마지막 통화정책방향 회의에서 기준금리를 연 3.00%에서 3.25%로 0.25%포인트 인상했습니다. 7·8월 연속 인상 후 10월 동결을 거쳐 석 달 만에 긴축을 재개한 것으로 2024년 10월 이후 최고 수준이며, 금통위원 7명 중 5명이 인상에 찬성하고 2명이 동결 소수의견을 냈습니다. 한은은 AI 인프라·반도체 수출 호조를 반영해 2026년과 2027년 경제성장률 전망치를 각각 3.9%(기존 3.3%)와 4.1%(기존 2.9%)로 크게 올려 잡으면서도 2%대 후반의 끈적한 물가와 금융안정 리스크를 경계했습니다.",
+      "pm_insights": "반도체·AI 수출 호황으로 한국 거시 성장률은 강하지만, 기준금리가 3.25%까지 다시 올라 국내 소상공인·스크린골프 가맹점주의 대출 이자 부담은 커집니다. 국내 B2B 영업과 상품 기획에서는 신규 창업자 대상 금융·리스 제휴 조건을 보강하는 한편, 고성장 IT·반도체 직장인 수요를 겨냥한 법인·동호회 프리미엄 패키지를 강화할 필요가 있습니다.",
+      "english_title": "Bank of Korea Raises Key Interest Rate to 3.25% as Chip Boom Lifts Growth Outlook",
+      "summary_en": "On November 26, the Bank of Korea raised its main interest rate by 0.25 percentage points from 3.00% to 3.25%, its highest level since October 2024. Five of seven board members voted for the hike, restarting rate increases after a pause in October. Driven by booming AI chip exports, the central bank sharply raised its South Korea growth forecasts to 3.9% for 2026 and 4.1% for 2027. Officials also warned that inflation remains stubbornly above their 2% goal.",
+      "pm_insights_en": "Higher South Korean interest rates raise loan costs for local indoor golf store owners even as chip exports boost the wider economy. Domestic teams should strengthen equipment financing deals while targeting high-income tech workers with corporate golf leagues.",
+      "tags": [
+        "Bank of Korea",
+        "Interest Rates",
+        "South Korea Economy",
+        "Semiconductors",
+        "Inflation"
+      ]
+    },
+    {
+      "id": "2026-11-29-macro-03",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-11-25",
+      "source_name": "Axios",
+      "source_url": "https://www.axios.com/2026/11/25/economy-gdp-inflation-ai",
+      "original_title": "U.S. economy grew at rapid 4.3% pace in third quarter, new estimate shows",
+      "korean_title": "미국 3분기 GDP 성장률 연율 4.3%로 대폭 상향… 근원 PCE 3.3%와 맞물려 12월 연준 금리 인상 기정사실화",
+      "summary": "미국 상무부 경제분석국(BEA)이 11월 25일 발표한 3분기 국내총생산(GDP) 수정치가 연율 4.3%로 속보치(3.4%)보다 0.9%포인트나 대폭 상향됐다고 악시오스가 보도했습니다. 2분기(2.2%)에서 성장세가 크게 가팔라진 배경에는 탄탄한 소비 지출과 소프트웨어·AI 인프라 등 지식재산권 분야의 강한 기업 투자가 자리했습니다. 같은 날 공개된 10월 근원 개인소비지출(PCE) 물가상승률도 전년 대비 3.3%로 높아지면서 시장은 12월 8~9일 FOMC에서의 0.25%포인트 금리 인상 가능성을 사실상 기정사실로 반영하기 시작했습니다.",
+      "pm_insights": "미국 소비와 기업 투자는 매우 뜨겁지만 인플레이션과 12월 금리 인상 압력이 동시에 커지면서 북미 시장은 '강한 수요'와 '높은 차입 비용'이 공존하는 국면에 들어섰습니다. 미국 홈 시뮬레이터 고객에게는 강력한 소비 여력을 겨냥한 프리미엄 번들을, 상업용 매장 사업자에게는 금리 부담을 분산하는 장기 할부·구독형 계약을 이원화해 제시해야 합니다.",
+      "english_title": "U.S. Economy Grew at Fast 4.3% Pace in Third Quarter, Pushing Fed Hike Bets Higher",
+      "summary_en": "Axios reported on November 25 that the U.S. economy grew at an annual rate of 4.3% in the third quarter, up sharply from the first estimate of 3.4% and 2.2% in the second quarter. Strong consumer spending and heavy business investment in software and AI drove the surprise jump. At the same time, core PCE inflation (the Federal Reserve's main price gauge) rose to 3.3% from a year earlier. Together, the hot numbers pushed markets to expect a Fed rate hike in December.",
+      "pm_insights_en": "North America now combines strong consumer demand with rising borrowing costs. Golf tech teams should pitch high-end bundles to U.S. home buyers while offering flexible payment or rental plans to commercial venues facing pricier loans.",
+      "tags": [
+        "US GDP",
+        "Federal Reserve",
+        "Core PCE",
+        "Inflation",
+        "US Economy"
+      ]
+    },
+    {
+      "id": "2026-11-29-ai-01",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-11-25",
+      "source_name": "FCC",
+      "source_url": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-0",
+      "original_title": "FCC Authorizes 1 Million Satellites for Data Centers in Space",
+      "korean_title": "미 FCC, 스페이스X 궤도 AI 데이터센터 위성 최대 100만 기 조건부 승인… 전력·냉각 한계 돌파 시도",
+      "summary": "미국 연방통신위원회(FCC)가 11월 25일 스페이스X의 궤도 데이터센터 네트워크 '스타마인드(Starmind)'를 위해 저궤도(고도 약 500~1,000km)에 최대 100만 기의 컴퓨팅 위성을 배치·운영할 수 있도록 조건부 승인했습니다. 스페이스X는 우주 공간의 상시 태양광 발전으로 지상 데이터센터의 전력·부지 병목을 우회하고, AI 연산 결과를 고속 레이저 통신과 스타링크 망으로 지상에 전송한다는 구상입니다. 브렌던 카 FCC 위원장은 미국의 AI 컴퓨팅 리더십을 여는 역사적 결정이라고 평가했으나, 아마존·비아샛 등 경쟁사와 미국천문학회(AAS)는 우주 쓰레기와 천문 관측 방해를 이유로 강하게 반발했습니다.",
+      "pm_insights": "규제 당국이 최대 100만 기 규모의 우주 AI 데이터센터까지 승인할 만큼 지상 전력·냉각 병목이 AI 산업의 최우선 구조적 제약으로 떠올랐습니다. AI 기반 영상·스윙 분석 서비스를 기획하는 PM 입장에서는 클라우드 GPU 연산 단가와 전력비 변동성이 장기 변수인 만큼, 로컬 엣지(단말기 내장) 추론 비중을 높이는 하이브리드 아키텍처가 핵심 원가 방어 수단이 됩니다.",
+      "english_title": "U.S. Regulators Approve SpaceX Plan for Up to One Million Space Data Center Satellites",
+      "summary_en": "On November 25, the Federal Communications Commission (FCC) gave SpaceX conditional approval to launch up to one million satellites for an orbital AI data center network called Starmind. SpaceX plans to run AI computing in low-Earth orbit using constant solar power and send results back via laser links and Starlink. FCC Chair Brendan Carr called the move a milestone for U.S. computing leadership. Rivals such as Amazon and Viasat, along with astronomers, protested over space junk and sky pollution.",
+      "pm_insights_en": "Approving space-based data centers shows how severe ground power and cooling limits have become for AI growth. Product teams building AI video or sensor apps should run more models directly on local devices to protect themselves from rising cloud compute costs.",
+      "tags": [
+        "SpaceX",
+        "FCC",
+        "AI Infrastructure",
+        "Data Centers",
+        "Satellites"
+      ]
+    },
+    {
+      "id": "2026-11-29-ai-02",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-11-26",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "original_title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "korean_title": "엔비디아, 말레이시아·싱가포르 등 동남아 4개국 AI 서버 출하 일시 중단… 대중 원격 접속 규제 대응",
+      "summary": "엔비디아가 델(Dell), 슈퍼마이크로(Supermicro) 등 주요 서버 제조 파트너들에게 말레이시아·싱가포르·태국·인도네시아 등 동남아 4개국으로 향하는 첨단 AI 칩 탑재 서버 출하를 일시 중단하라고 지시했다고 테크크런치가 11월 26일 보도했습니다. 이번 조치는 중국 기업들이 동남아 데이터센터를 통해 미국산 첨단 GPU를 원격 임차해 쓰는 우회 경로를 차단하려는 미국 상무부의 수출 통제 강화에 대응한 것입니다. 고객 확인(KYC) 및 재수출 통제 준수 방안을 검토하는 동안 동남아 지역의 대규모 데이터센터 발주와 서버 인도 일정이 무기한 보류 상태에 놓였습니다.",
+      "pm_insights": "미국의 AI 반도체 수출 통제가 물리적 선적을 넘어 해외 클라우드 원격 접속과 동남아 허브까지 확대되면서, 아시아 태평양 지역에서 AI 클라우드·GPU 인프라를 운영하는 기업들의 리드타임과 컴플라이언스 비용이 급증하고 있습니다. 글로벌 스포츠 테크·시뮬레이터 서비스를 동남아·아시아로 확장할 때는 리전별 GPU 가용성과 고객 신원 검증 요건을 사전에 확인해야 배포 지연을 피할 수 있습니다.",
+      "english_title": "Nvidia Pauses AI Server Shipments to Four Southeast Asian Countries Over U.S. Rules",
+      "summary_en": "TechCrunch reported on November 26 that Nvidia told partners such as Dell and Supermicro to pause shipments of advanced AI servers to Malaysia, Singapore, Thailand, and Indonesia. The freeze follows stricter U.S. export rules aimed at stopping Chinese firms from renting banned U.S. AI chips remotely through Southeast Asian data centers. Billions of dollars in regional data center orders are now on hold while suppliers review new customer checks and compliance rules.",
+      "pm_insights_en": "Tighter U.S. chip controls in Southeast Asia can slow down regional cloud growth and delay high-end hardware deliveries. Tech product teams expanding across Asia should check local GPU supply and compliance rules early before setting launch dates.",
+      "tags": [
+        "Nvidia",
+        "Export Controls",
+        "Southeast Asia",
+        "AI Chips",
+        "Data Centers"
+      ]
+    },
+    {
+      "id": "2026-11-29-golf-01",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-11-25",
+      "source_name": "PR Newswire",
+      "source_url": "https://www.prnewswire.com/news-releases/gse-worldwide-expands-strategic-partnership-with-bc-partners-credit-302949978.html",
+      "original_title": "GSE Worldwide Expands Strategic Partnership with BC Partners Credit",
+      "korean_title": "BC 파트너스 크레딧, 브라이슨 디섐보 소속사 'GSE 월드와이드' 경영권 인수… LIV 구조조정 철수 직후 탤런트 시장 베팅",
+      "summary": "글로벌 대체투자 운용사 BC 파트너스의 크레딧 부문(BC Partners Credit)이 11월 25일 스포츠·엔터테인먼트 에이전시 GSE 월드와이드(GSE Worldwide)의 과반 지분(경영권)을 인수한다고 발표했습니다. GSE는 브라이슨 디섐보, 샘 번스 등 톱 골프 선수와 테니스·NFL·NBA·대학 스포츠(NIL) 선수 매니지먼트 및 이벤트 사업을 운영하고 있으며, 이번 거래로 2018년 투자자 게이트모어 캐피털(Gatemore Capital)은 지분을 전량 회수했습니다. 특히 BC 파트너스가 앞서 LIV 골프 구제금융 협상에서 발을 뺀 직후 선수 매니지먼트·체험형 이벤트 플랫폼에 성장 자본을 투입했다는 점에서 골프 자본의 이동 방향을 뚜렷하게 보여줍니다.",
+      "pm_insights": "사모펀드 자본이 적자 투어 직접 운영에서 물러나는 대신 스타 선수 IP, 크리에이터·대학 선수(NIL), 체험형 이벤트를 묶은 에이전시 플랫폼으로 이동하고 있습니다. 골프 시뮬레이터·런치 모니터 브랜드도 단일 선수 광고 계약보다 GSE 같은 대형 에이전시와 손잡고 선수 콘텐츠·팬 체험 이벤트·가상 토너먼트를 결합한 통합 마케팅 계약을 설계할 때 ROI를 크게 높일 수 있습니다.",
+      "english_title": "BC Partners Credit Buys Majority Stake in Golf and Sports Agency GSE Worldwide",
+      "summary_en": "On November 25, BC Partners Credit announced it acquired a majority controlling stake in sports and entertainment agency GSE Worldwide from Gatemore Capital Management. GSE represents top golfers such as Bryson DeChambeau and Sam Burns, along with tennis, NFL, NBA, and college athletes, and runs live events. BC Partners Credit had been GSE's lender and preferred investor since 2024 and now plans to fund new acquisitions and organic growth. The deal comes shortly after BC Partners stepped away from talks to rescue LIV Golf.",
+      "pm_insights_en": "Private equity money in golf is moving away from costly tour battles toward talent agencies and live fan event platforms. Simulator and golf tech brands can get stronger returns by partnering with major agencies on athlete content, virtual challenges, and live events.",
+      "tags": [
+        "BC Partners",
+        "GSE Worldwide",
+        "Golf Business",
+        "M&A",
+        "Bryson DeChambeau"
+      ]
+    },
+    {
+      "id": "2026-11-29-golf-02",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-11-24",
+      "source_name": "Front Office Sports",
+      "source_url": "https://frontofficesports.com/article/liv-golf-creditors-threaten-chapter-7-liquidation-over-2m-offer/",
+      "original_title": "LIV Golf Creditors Threaten Chapter 7 Liquidation Over $2M Offer",
+      "korean_title": "파산 절차 LIV 골프 채권단 '200만 달러 변제안 수용 불가… 12월 4일까지 증액 없으면 챕터7 강제 청산 추진'",
+      "summary": "뉴저지 연방법원에서 챕터11 파산 절차를 밟고 있는 LIV 골프의 무담보 채권단 위원회가 200만 달러 규모의 변제안에 강하게 반발하며 챕터7 강제 청산 전환을 경고했다고 프론트오피스스포츠(Front Office Sports)가 11월 24일 보도했습니다. 채권단은 전체 청구 규모가 10억 달러를 넘을 수 있는 상황에서 200만 달러 배정은 사실상 무변제에 가깝고 경영진과 최대 주주인 사우디 국부펀드(PIF)만 보호하는 구조라고 비판했습니다. 법원이 수정 청산 계획안을 조건부 승인한 가운데, 채권단은 12월 4일까지 PIF의 실질적 현금 추가 투입 합의가 이뤄지지 않으면 법원 선임 관재인이 자산을 처분하는 챕터7 전환을 청구하겠다고 못 박았습니다.",
+      "pm_insights": "LIV 골프의 청산 절차 진입으로 지난 수년간 프로 골프계를 양분했던 거품성 스폰서십·중계권 경쟁이 막을 내리고, PGA 투어·LPGA·실내 테크 리그(TGL/WTGL) 중심으로 상업 질서가 재편되고 있습니다. 골프 테크 B2B 팀은 투어·이벤트 파트너십 계약 시 상대방의 현금흐름 안정성과 보증 조항을 철저히 검증하는 한편, PGA·실내 엔터테인먼트 골프 생태계로 마케팅 예산을 집중하는 전략이 안전합니다.",
+      "english_title": "LIV Golf Creditors Threaten Forced Liquidation Over $2 Million Payout Plan",
+      "summary_en": "Front Office Sports reported on November 24 that LIV Golf's unsecured creditors committee threatened to push the league's Chapter 11 bankruptcy into Chapter 7 liquidation (a forced court-run asset sale). Creditors objected to a wind-down plan offering just $2 million total against claims that could exceed $1 billion, arguing it mainly protects league leaders and Saudi Arabia's Public Investment Fund (PIF). Although U.S. Bankruptcy Judge Michael Kaplan gave conditional approval to the disclosure plan, creditors set a December 4 deadline for PIF to add much more cash.",
+      "pm_insights_en": "LIV Golf's breakup is ending years of inflated pro golf spending and shifting sponsor budgets back toward the PGA Tour and indoor tech leagues. Golf tech teams should carefully check partner finances in long-term deals and focus budgets on stable tours and venues.",
+      "tags": [
+        "LIV Golf",
+        "Bankruptcy",
+        "Golf Business",
+        "PIF",
+        "PGA Tour"
+      ]
+    },
+    {
+      "id": "2026-11-29-golf-03",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-11-25",
+      "source_name": "MyGolfSpy",
+      "source_url": "https://mygolfspy.com/mgs-debates/mgs-debates-buying-or-selling-tgl/",
+      "original_title": "MGS Debates: Buying Or Selling TGL?",
+      "korean_title": "마이골프스파이, TGL·WTGL 사업성 정면 토론… '한국 스크린골프처럼 대세 될까, TV 한계에 부딪힐까'",
+      "summary": "골프 전문 매체 마이골프스파이(MyGolfSpy)가 11월 25일 12월 27일 개막하는 TGL 시즌 3(ESPN 다년 연장 계약)와 출범 시즌을 치르는 여성 리그 WTGL의 상업적 지속 가능성을 놓고 사내 찬반 토론을 공개했습니다. 공개된 시청률에 따르면 TGL은 시즌 1 평균 49만 8,000명, 시즌 2 평균 48만 8,000명을 기록했고 플레이오프 4경기는 평균 61만 8,000명, 타이거 우즈가 출전한 우승 결정전은 98만 9,000명까지 치솟았으며, WTGL은 첫 경기 9만 7,000명(최고 13만 8,000명), 화요일 경기 11만 8,000명으로 출발했습니다. 아르준 초드리 사장은 한국 스크린골프 문화의 성공을 근거로 오프코스 골퍼 증가가 리그 성장으로 이어질 것이라며 '매수(Buying)'를 택한 반면, 션 페어홀름 선임 에디터는 야외 투어 대비 TV 몰입도 지속에 의문을 제기하며 '매도(Selling)' 입장을 밝혔습니다.",
+      "pm_insights": "미국 골프 업계 리더가 한국 스크린골프 생태계를 실내 테크 리그 성공의 핵심 근거로 지목한 반면, 시청률을 끌어올린 결정적 요인은 '타이거 우즈·플레이오프 같은 고긴장 승부'였음이 수치로 확인됐습니다. 시뮬레이터 플랫폼 PM은 단순 시청자 유입에만 기대지 말고, 중계 속 홀과 샷 데이터를 일반 골퍼의 실내 플레이·온라인 토너먼트와 연결해 '보는 재미'를 '직접 치는 습관'으로 전환하는 제품 고리를 설계해야 합니다.",
+      "english_title": "MyGolfSpy Debates Whether Indoor Golf Leagues TGL and WTGL Can Last",
+      "summary_en": "On November 25, MyGolfSpy published a debate on the business future of indoor simulator leagues TGL and WTGL ahead of TGL's third season starting December 27 on ESPN. The piece shared TV ratings showing TGL averaged 498,000 viewers in season one and 488,000 in season two, with playoffs averaging 618,000 and a Tiger Woods finale hitting 989,000, while WTGL opened with 97,000 and 118,000 viewers. MyGolfSpy President Arjun Chowdri backed the leagues, pointing to South Korea's huge screen-golf culture, while senior editor Sean Fairholm doubted the TV product can hold regular fans long term.",
+      "pm_insights_en": "U.S. golf leaders see South Korea's screen-golf culture as proof that indoor golf can grow, but TV ratings still jump most during high-stakes matches. Simulator teams should connect live broadcasts directly to playable online tournaments so viewers become regular indoor players.",
+      "tags": [
+        "TGL",
+        "WTGL",
+        "Golf Business",
+        "TV Ratings",
+        "Golf Simulator"
+      ]
+    },
+    {
+      "id": "2026-11-29-ai-03",
+      "category": "AI Agents & LLM",
+      "importance_score": 8,
+      "published_date": "2026-11-25",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "original_title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "korean_title": "오픈AI, 챗GPT '챗·워크' 사용량 통합… 12월 확대 앞두고 파워 유저 한도 조기 소진 우려",
+      "summary": "오픈AI가 챗GPT의 일반 대화(Chat), 업무용 워크(Work), 코딩 도구 코덱스(Codex)의 별도 사용량 풀을 단일 토큰 한도로 통합하는 개편을 시작했다고 테크크런치가 11월 25일 보도했습니다. 오픈AI는 대부분 일반 이용자에게는 영향이 없겠지만 추론 모델과 에이전트 작업을 집중적으로 돌리는 소수 헤비 유저는 이전보다 더 빨리 사용 한도에 도달할 수 있다고 인정했으며, 기본 인스턴트(Instant) 모델만 무제한으로 예외 적용합니다. 일부 프로(Pro) 구독자 대상 초기 테스트를 거쳐 12월 중 플러스·프로·비즈니스 요금제로 확대 적용될 예정입니다.",
+      "pm_insights": "에이전트와 장문 추론 모델의 토큰 소모가 급증하면서 선도 AI 기업들도 정액 구독 내 '통합 사용량 캡(metering)'으로 수익성을 방어하는 단계에 들어섰습니다. AI 캐디·음성 코칭·스윙 리포트 기능을 구독형 골프 앱에 탑재할 때도 무제한 호출 대신 경량 모델 기본 제공 + 고비용 추론 기능 크레딧 분리 구조를 미리 설계해야 원가 폭증을 막을 수 있습니다.",
+      "english_title": "OpenAI Warns Heavy ChatGPT Users May Hit Limits Sooner After Merging Chat and Work",
+      "summary_en": "TechCrunch reported on November 25 that OpenAI is combining its separate Chat, Work, and Codex usage pools into one shared token limit. OpenAI said most everyday users will not notice a change, but heavy power users running reasoning models and AI agents may hit their caps faster. Basic Instant model chats will stay unlimited even after a user hits the shared cap. After an initial test with Pro subscribers, OpenAI plans to expand the unified system to Plus, Pro, and Business plans in December.",
+      "pm_insights_en": "Heavy AI agent tasks burn lots of compute, pushing even top AI labs toward strict shared usage caps. Product teams adding AI coaching or report features to sports apps should run routine replies on cheap fast models and meter heavy reasoning tasks separately.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "AI Agents",
+        "Pricing",
+        "Usage Limits"
+      ]
+    },
+    {
+      "id": "2026-11-29-golf-04",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-11-24",
+      "source_name": "LPGA",
+      "source_url": "https://www.lpga.com/news/2026/boston-earns-first-victory-in-atlantas-wtgl-debut",
+      "original_title": "Boston Earns First Victory in Atlanta's WTGL Debut",
+      "korean_title": "보스턴 커먼, 애틀랜타 드라이브 8-3 완파하며 WTGL 첫 승… 윤이나 155마일 리그 최고 볼스피드·클러치 해머샷 작렬",
+      "summary": "플로리다 팜비치가든스 소파이 센터에서 열린 여성 실내 테크 골프 리그 WTGL 출범 시즌 경기에서 보스턴 커먼 골프(셀린 부티에·윤이나·로티 워드)가 데뷔전을 치른 애틀랜타 드라이브 GC(찰리 헐·안드레아 리·나탈리야 구세바)를 8-3으로 제압하고 첫 승을 거뒀다고 LPGA가 11월 24일 전했습니다. WTGL 데뷔전에 나선 한국 선수 윤이나는 8번 홀에서 시속 155마일의 리그 최고 볼스피드를 기록한 데 이어, 파3 14번 가상 홀 '온 더 록스(On the Rocks)'에서 해머가 걸린 3점짜리 승부처에 피칭웨지 티샷을 홀 1피트 안쪽에 붙여 승리를 확정지었습니다. 현장에는 애틀랜타 구단주 아서 블랭크와 PGA 투어 스타 저스틴 토머스·빌리 호셸이 참석해 여성 실내 리그의 흥행 열기를 더했습니다.",
+      "pm_insights": "실시간 155마일 볼스피드 기록 경신과 '해머(배점 승부수)'가 걸린 가상 파3 니어핀 샷이 WTGL 데뷔전의 최고 명장면을 만들며, 데이터 시각화와 게임 규칙이 여성 프로 골프 팬덤을 실내 아레나로 끌어들이는 동력이 되고 있습니다. 시뮬레이터 제품에서도 여성·아마추어 이용자가 자신의 볼스피드 최고 기록을 경신하거나 가상 파3 니어핀 배팅 미션을 즐길 수 있는 소셜 챌린지를 전면 배치하면 신규 여성 골퍼 유입에 효과적입니다.",
+      "english_title": "Boston Common Beats Atlanta 8-3 in WTGL as Ina Yoon Sets 155 mph Ball Speed Mark",
+      "summary_en": "The LPGA reported on November 24 that Boston Common Golf defeated Atlanta Drive GC 8-3 at the SoFi Center in Florida to earn its first win in the inaugural WTGL indoor golf league. Making her debut for Boston alongside Celine Boutier and Lottie Woad, South Korean star Ina Yoon set a league record with a 155 mph ball speed on hole 8. She then sealed the win on the virtual par-3 14th hole, On the Rocks, sticking her tee shot within one foot for three Hammer points as team owner Arthur Blank and PGA stars watched.",
+      "pm_insights_en": "Live ball-speed records and high-stakes virtual par-3 shots are creating viral moments for women's indoor golf. Simulator apps can attract more women and casual players by highlighting personal ball-speed records and quick par-3 closest-to-the-pin social challenges.",
+      "tags": [
+        "WTGL",
+        "LPGA",
+        "Ina Yoon",
+        "Indoor Golf",
+        "Sports Tech"
+      ]
+    },
+    {
+      "id": "2026-11-29-sci-01",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-11-25",
+      "source_name": "ESA",
+      "source_url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+      "original_title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
+      "korean_title": "유럽우주국 헤라 탐사선, DART 충돌 소행성 '디모르포스' 근접 사진 첫 공개… 경기장 크기 분화구에 통째 변형",
+      "summary": "유럽우주국(ESA)이 11월 25일 소행성 탐사선 '헤라(Hera)'가 지난 11월 7일 29km 거리에서 촬영한 소행성 디모르포스(Dimorphos)의 첫 근접 관측 이미지와 초기 분석 결과를 공식 공개했습니다. 2022년 9월 나사(NASA)의 DART 우주선 고의 충돌 실험 이후 4년 만에 현장을 정밀 조사한 결과, 지름 151m 소행성의 한쪽 면 전체가 평평하게 깎여 나갈 정도로 거대한 경기장 크기 분화구가 형성된 것으로 드러났습니다. 또한 충돌 여파로 디모르포스가 불규칙하게 회전(텀블링)하고 있으며 주변 궤도에 튕겨 나온 수백 개의 미터급 바위 파편이 떠돌고 있어, 향후 행성 방어용 소행성 궤도 변경 시뮬레이션 모델의 핵심 실측 데이터가 될 전망입니다.",
+      "pm_insights": "충돌 실험 4년 뒤 현장 실측을 통해 기존 이론 시뮬레이션의 오차를 바로잡는 과정은 물리 엔진과 정밀 센서 산업에도 시사하는 바가 큽니다. 고속 충격·반발 역학을 다루는 시뮬레이터나 디지털 트윈 제품 역시 초기 물리 모델에 안주하지 않고 실제 필드 계측 데이터를 지속 환류해 시뮬레이션 정확도를 보정하는 폐루프 검증 체계가 경쟁력의 핵심입니다.",
+      "english_title": "Europe's Hera Probe Sends First Close-Up Photos of Stadium-Sized Asteroid Crater",
+      "summary_en": "On November 25, the European Space Agency (ESA) released the first close-up photos of asteroid Dimorphos taken by its Hera spacecraft from 29 kilometers away. Hera is studying the aftermath of NASA's 2022 DART mission, which intentionally crashed into the 151-meter space rock to test planetary defense. The photos show a massive, stadium-sized crater that flattened an entire side of the asteroid. The crash also left Dimorphos tumbling wildly and kicked hundreds of meter-sized boulders into orbit around it.",
+      "pm_insights_en": "Visiting the crash site years later lets scientists correct their physics models with real measurements. Teams building physics engines or digital twins should also feed real-world sensor data back into their simulations to close the gap between theory and reality.",
+      "tags": [
+        "ESA",
+        "Hera",
+        "DART",
+        "Planetary Defense",
+        "Space"
+      ]
+    },
+    {
+      "id": "2026-11-29-sci-02",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-11-26",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+      "original_title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+      "korean_title": "제임스 웹 망원경, 130억 년 전 '원시 은하' LAP1-B 포착… 우주 최초 별의 화학적 지문 확인",
+      "summary": "일본 가나자와대학교 나카지마 기미히코 부교수 등이 이끈 국제 연구진이 제임스 웹 우주망원경(JWST)으로 약 130억 년 전(빅뱅 후 약 8억 년 시점)의 극초기 원시 은하 'LAP1-B'를 관측해 국제 학술지 《네이처(Nature)》에 발표했다고 사이언스데일리가 11월 26일 보도했습니다. 연구진은 거대 은하단(MACS J0416)이 빛을 약 100배 확대하는 중력렌즈 효과와 30시간 이상의 적외선 분광 관측(NIRSpec)을 결합해, 이 은하의 산소 함량이 태양의 약 240분의 1(0.42%)에 불과한 극도로 순수한 원시 조성을 지녔음을 확인했습니다. 이번 발견은 우주 최초 세대 별들의 흔적을 직접 엿볼 수 있을 뿐 아니라 우리은하 주변 초희미 왜소은하의 기원을 잇는 결정적 연결고리로 평가됩니다.",
+      "pm_insights": "단일 센서로는 포착할 수 없는 극미세 신호를 자연 현상(중력렌즈 100배 증폭)과 장시간 누적 분광 측정의 결합으로 읽어낸 사례입니다. 광학·적외선 센서 기반 제품을 개발하는 팀도 하드웨어 해상도 경쟁에만 매달리지 않고 다중 프레임 누적·신호 증폭 알고리즘을 결합해 저조도나 극한 환경에서의 측정 한계를 넓히는 접근을 참고할 만합니다.",
+      "english_title": "James Webb Telescope Finds Nearly Untouched Galaxy From 13 Billion Years Ago",
+      "summary_en": "ScienceDaily reported on November 26 that an international team led by Kanazawa University's Kimihiko Nakajima published a study in Nature on a tiny early galaxy called LAP1-B. Seen as it existed 13 billion years ago, just 800 million years after the Big Bang, the galaxy has only about 1/240th as much oxygen as our Sun. To spot the faint object, scientists used over 30 hours of James Webb infrared data plus gravitational lensing (a natural effect where a closer galaxy cluster magnifies distant light by about 100 times). The find links the universe's first stars to faint ancient galaxies near our Milky Way.",
+      "pm_insights_en": "Combining long sensor exposure with a natural magnification boost let astronomers detect signals far below normal hardware limits. Optical and sensor engineering teams can apply similar software stacking and signal-boosting methods to improve accuracy in tough conditions.",
+      "tags": [
+        "James Webb",
+        "Nature",
+        "Astronomy",
+        "Early Universe",
+        "Kanazawa University"
+      ]
+    },
+    {
+      "id": "2026-11-29-sci-03",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-11-25",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/environment/2026/nov/25/world-six-consecutive-days-2c-above-preindustrial-levels-first-time",
+      "original_title": "World has six consecutive days 2C above preindustrial levels for first time",
+      "korean_title": "지구 평균 기온, 사상 첫 '6일 연속 산업화 이전 대비 +2℃ 초과'… 일간 최고 +2.24℃ 기록 경신",
+      "summary": "유럽연합 코페르니쿠스 기후변화서비스(C3S) 관측 결과, 지구가 사상 처음으로 6일 연속 산업화 이전(1850~1900년) 기준선보다 2℃ 이상 높은 지표 기온을 기록했다고 가디언이 11월 25일 보도했습니다. 특히 11월 23일 일간 지구 평균 기온 편차는 +2.24℃까지 치솟아 2023년 11월 세워진 종전 최고치(+2.05℃)를 크게 넘어섰습니다. 코페르니쿠스의 사만다 버지스 부국장과 기후학자 지크 하우스파더는 단기 일간 기록이 파리협정 장기 목표 붕괴를 뜻하지는 않지만, 화석연료 온난화와 강력한 엘니뇨가 결합해 지구 가열 속도가 빨라지고 있다는 경고 신호라고 지적했습니다.",
+      "pm_insights": "이상 고온과 극한 기상 현상이 잦아질수록 야외 스포츠·골프장의 계절성 변동과 잔디·수자원 유지 비용이 구조적으로 커집니다. 반면 냉난방이 완비된 도심형 실내 스크린골프와 날씨에 구애받지 않는 하이브리드 연습 시설은 기후 리스크를 피하려는 골퍼와 운영자 모두에게 중장기 수혜 모델로 부각될 가능성이 높습니다.",
+      "english_title": "Earth Stays More Than 2 Degrees Above Pre-Industrial Heat for Six Straight Days",
+      "summary_en": "The Guardian reported on November 25 that data from the EU's Copernicus Climate Change Service showed Earth stayed more than 2 degrees Celsius above pre-industrial levels (1850 to 1900) for six straight days for the first time. On November 23, the daily average peaked at 2.24 degrees Celsius above baseline, beating the prior record of 2.05 degrees set in November 2023. Scientists said the short streak does not break the long-term Paris climate goal yet, but it signals faster warming driven by fossil fuels and a strong El Nino.",
+      "pm_insights_en": "More extreme heat waves raise water, turf, and weather disruption costs for outdoor golf courses. Climate-controlled indoor golf venues and year-round simulator hubs stand to gain steady demand as players look for reliable, weather-proof places to play.",
+      "tags": [
+        "Climate Change",
+        "Copernicus",
+        "Global Warming",
+        "El Nino",
+        "Earth Science"
+      ]
+    }
+  ]
+}

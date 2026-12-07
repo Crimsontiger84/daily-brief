@@ -1334,6 +1334,163 @@ html.dark .cover-art-frame img {
   line-height: 1.65;
 }
 
+.footer-crosslink {
+  margin: 10px 0 0;
+  font-size: 12.5px;
+}
+
+.footer-crosslink a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-crosslink a:hover {
+  color: var(--accent);
+}
+
+/* ==========================================================================
+   1-B. Issue Archive Bar & Past Edition Banner
+   ========================================================================== */
+.archive-bar {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.archive-bar-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+}
+
+.archive-bar-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.archive-nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  flex: 1 1 auto;
+  justify-content: flex-end;
+}
+
+.archive-nav-btn {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  border-radius: 3px;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.archive-nav-btn:hover:not(:disabled) {
+  border-color: var(--border-strong);
+  background: var(--bg-subtle);
+}
+
+.archive-nav-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.archive-date-select {
+  min-width: 0;
+  max-width: 100%;
+  flex: 0 1 210px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.archive-past-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  padding: 10px 14px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+  border-left: 4px solid var(--accent);
+  border-radius: 3px;
+}
+
+.archive-past-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.archive-past-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 2px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.archive-past-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.archive-return-btn {
+  padding: 5px 11px;
+  border: 1px solid var(--accent);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 3px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.archive-return-btn:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+@media (max-width: 520px) {
+  .archive-nav-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .archive-date-select {
+    flex: 1 1 auto;
+  }
+}
+
 .footer-right {
   display: flex;
   flex-direction: column;
@@ -1355,6 +1512,7 @@ html.dark .cover-art-frame img {
     color: #000000 !important;
   }
   #filter-bar,
+  #archive-bar,
   #scrap-filter-bar,
   .masthead-controls,
   #back-to-briefing-btn,

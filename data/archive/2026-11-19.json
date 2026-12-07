@@ -1,0 +1,271 @@
+{
+  "updated_at": "2026-11-19T22:58:00+09:00",
+  "executive_summary": "AI 분야에서는 앤트로픽이 공모가 주당 83달러로 813억 달러를 조달하며 기업가치 약 1조 5,000억 달러 규모의 사상 최대 나스닥 상장에 나섰고, 마이크로소프트는 이그나이트 2026에서 자율 에이전트 업무 플랫폼을 공개한 반면 미국 주요 은행들은 외부 AI 에이전트 해킹 피해 책임을 고객에게 전가하는 약관 개정에 착수했습니다. 거시경제에서는 미 연준 10월 FOMC 의사록이 추가 금리 인상 가능성과 불투명한 AI 부채 리스크를 동시에 경고한 가운데, 트럼프 대통령이 선전 APEC 정상회의에서 시진핑·푸틴과 통상·AI·지정학을 논의하는 이례적 정상 회동에 나섰으며 IMF는 AI 반도체 수출 호황을 반영해 한국의 올해 성장률 전망치를 3.9%로 상향했습니다. 골프 비즈니스·테크 업계에서는 LIV 골프의 파산 정리 이후 브라이슨 디섐보가 2027년 DP 월드 투어 합류를 결정하며 프로골프 판도가 재편되는 가운데, 무인 실내골프 프랜차이즈 어나더 나인의 A9OS 공개, 스카이트랙과 슈퍼태그의 구독형 연동, 글렌이글스의 gWest 인수 등 사업 확장이 활발합니다. 과학·연구 분야에서는 NASA 보이저 1호가 데이터 송신 장애 분석 속에서도 지구로부터 1광일(약 259억 km) 거리에 도달하는 역사적 이정표를 세웠고, 한국 바이오 기업 아리바이오가 개발한 경구용 치매 치료제 AR1001이 글로벌 임상 3상 단독요법군에서 초기 알츠하이머 진행 속도를 31% 늦추는 성과를 발표했습니다.",
+  "executive_summary_en": "In AI news, Anthropic set its IPO price at $83 per share to raise a record $81.3 billion, while Microsoft unveiled 24/7 work agents and major U.S. banks shifted AI hack risks onto customers. In the economy, Federal Reserve notes pointed to more U.S. rate hikes and warned about hidden AI debt. Meanwhile, Trump landed in Shenzhen for APEC talks with Xi and Putin on trade and AI, and the IMF raised South Korea's 2026 growth forecast to 3.9%. In golf business, Bryson DeChambeau joined the European tour after LIV Golf's wind-down, Another Nine launched staff-free club software, SkyTrak added grip sensors, and Gleneagles bought the gWest estate. In science, NASA's Voyager 1 reached one light-day from Earth, and a daily pill called AR1001 slowed early Alzheimer's decline by 31% in a global phase-three trial.",
+  "articles": [
+    {
+      "id": "2026-11-19-ai-01",
+      "category": "AI Agents & LLM",
+      "importance_score": 10,
+      "published_date": "2026-11-18",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+      "original_title": "Anthropic prices IPO at $83, above range; trades Thursday as ANT",
+      "korean_title": "앤트로픽, 공모가 83달러로 813억 달러 조달… 1.5조 달러 사상 최대 나스닥 상장 돌입",
+      "summary": "클로드(Claude) 개발사 앤트로픽이 희망 범위(70~78달러)를 웃도는 주당 83달러에 9억 8,000만 주를 배정하며 813억 달러를 조달해 스페이스X 기록을 넘어서는 역대 최대 기업공개(IPO)에 나섰습니다. 엔비디아 등이 참여한 260억 달러 규모 사모 배정까지 포함한 완전희석 기업가치는 약 1조 5,000억 달러에 달하며, 상장 종목 코드는 나스닥 'ANT'입니다. 빅테크 자회사가 아닌 순수 프론티어 AI 연구소가 공익법인(PBC) 구조로 처음 증시에 입성하면서, 막대한 데이터센터·칩 투자 대비 AI 수익성을 검증하는 월가의 분수령으로 주목받고 있습니다.",
+      "pm_insights": "핵심 AI 모델 공급사가 1.5조 달러 규모 상장사로 전환됨에 따라 분기별 매출·마진 압박이 API 단가와 엔터프라이즈 요금제 정책에 직접 반영될 가능성이 커졌습니다. 자사 골프 시뮬레이터의 AI 코칭·음성 캐디 기능은 특정 모델에 종속되지 않도록 멀티모델 라우팅과 프롬프트 캐싱을 유지해 원가 변동 리스크를 방어해야 합니다.",
+      "english_title": "Anthropic Prices Record $81.3 Billion IPO at $83 Per Share",
+      "summary_en": "AI company Anthropic priced its IPO (first public stock sale) at $83 per share, above its $70 to $78 goal. The maker of Claude sold 980 million shares to raise $81.3 billion, setting a new stock market record. Including a $26 billion private deal with partners like Nvidia, the company is valued near $1.5 trillion. As the first pure AI model maker to go public, Anthropic is a major test of investor demand for AI.",
+      "pm_insights_en": "Now that Anthropic is a public company, investors will push it hard to grow profits. We should keep our golf simulator AI features flexible across multiple model providers so future API price changes do not hurt our margins.",
+      "tags": [
+        "Anthropic",
+        "IPO",
+        "Nasdaq",
+        "Claude",
+        "AI Valuation"
+      ]
+    },
+    {
+      "id": "2026-11-19-macro-01",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 10,
+      "published_date": "2026-11-18",
+      "source_name": "Federal Reserve",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+      "original_title": "Minutes of the Federal Open Market Committee, October 27–28, 2026",
+      "korean_title": "미 연준 10월 FOMC 의사록 공개… 추가 금리 인상 시사 속 '불투명한 AI 부채' 이례적 경고",
+      "summary": "미국 연방준비제도(Fed)가 11월 18일 공개한 10월 27~28일 FOMC 의사록에 따르면, 기준금리 3.75~4.00% 동결 결정 당시에도 위원 대다수가 관세 여파와 AI 인프라 투자 급증으로 인한 물가 압력을 우려하며 추가 금리 인상 가능성을 열어두었습니다. 회의에서는 인플레이션이 쉽게 꺾이지 않을 경우 12월 회의에서 금리 인상이 적절할 수 있다는 매파적 의견이 우세했습니다. 특히 연준은 AI 기업들의 장부 외 리스 약정과 복잡한 자금 조달 구조가 금융 시스템 리스크를 키울 수 있다고 이례적으로 지적했습니다.",
+      "pm_insights": "미국의 추가 금리 인상 전망과 AI 인프라 투자에 대한 금융권 경계감이 맞물리며 북미 실내골프 매장 창업자와 홈 시뮬레이터 구매자의 자금 조달 부담이 커질 전망입니다. 고가 일시불 판매 비중을 낮추고 초기 부담을 줄인 장비 리스·구독 결합 금융 상품을 강화하는 한편, 자사 AI 투자도 유료 전환 효과가 검증된 기능에 집중해야 합니다.",
+      "english_title": "Fed Meeting Notes Point to More Rate Hikes and Warn of AI Debt Risks",
+      "summary_en": "Federal Reserve notes from its October 27–28 meeting show most officials expect another U.S. interest rate hike soon. The central bank held rates at 3.75% to 4.00% in October, but sticky inflation kept policymakers worried. Officials pointed to past tariffs and heavy AI data center spending as drivers of rising prices. They also warned that complex AI leases and hidden debt could shake the financial system if profits disappoint.",
+      "pm_insights_en": "Higher U.S. interest rates make business loans more expensive for indoor golf owners and home buyers. We should offer flexible monthly hardware payment plans and focus our AI budget on features that clearly grow paid subscriptions.",
+      "tags": [
+        "Federal Reserve",
+        "FOMC Minutes",
+        "Interest Rates",
+        "AI Debt",
+        "US Inflation"
+      ]
+    },
+    {
+      "id": "2026-11-19-golf-01",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-11-18",
+      "source_name": "PR Newswire",
+      "source_url": "https://www.prnewswire.com/news-releases/another-nine-unveils-a9os-the-technology-behind-its-staff-free-247-indoor-golf-302944161.html",
+      "original_title": "Another Nine Unveils A9OS, the Technology Behind Its Staff-Free 24/7 Indoor Golf",
+      "korean_title": "무인 실내골프 프랜차이즈 어나더 나인, 16개 주 80여 가맹 구역 확장 속 매장 운영체제 'A9OS' 공개",
+      "summary": "미국 신시내티 기반의 24시간 무인 실내골프 프랜차이즈 '어나더 나인(Another Nine)'이 미국 16개 주 80개 이상 가맹 구역으로 사업을 확장하며 자체 통합 운영체제 'A9OS'를 공개했습니다. A9OS는 온라인 예약·결제, 무인 도어 출입 제어, 프라이빗 타석 시뮬레이터 제어, 매장 보안 카메라 모니터링 및 원격 고객 지원을 하나의 소프트웨어 허브로 묶어 현장 직원 없이 매장을 운영할 수 있게 합니다. 회사 측은 프론트 인건비와 식음료 주방 부담을 제거해 가맹점주의 투자 회수와 다점포 운영 효율을 극대화하는 핵심 경쟁력이라고 강조했습니다.",
+      "pm_insights": "북미 상업용 실내골프 프랜차이즈 사업의 승부처가 단순 런치 모니터 정확도를 넘어 '인건비 제로 24시간 무인 매장 운영 OS'로 빠르게 이동하고 있습니다. 자사 상업용 시뮬레이터 패키지에도 스마트 도어록·결제·타석 전원 제어·원격 CS 콘솔을 기본 연동한 턴키 운영 플랫폼을 제공해야 북미 프랜차이즈 수주 경쟁력을 높일 수 있습니다.",
+      "english_title": "Indoor Golf Chain Another Nine Unveils A9OS Software for 24/7 Staff-Free Clubs",
+      "summary_en": "U.S. indoor golf franchise Another Nine unveiled A9OS, its custom software for running 24/7 golf clubs with no on-site staff. The single platform connects online bookings, digital payments, keyless door entry, simulators, cameras, and remote customer help. The Cincinnati-based brand is growing fast and has already awarded more than 80 franchise territories across 16 states. By cutting front-desk and kitchen costs, the system makes indoor golf clubs simpler and cheaper for owners to operate.",
+      "pm_insights_en": "U.S. indoor golf owners want lower labor costs and smooth 24/7 automation, not just accurate ball tracking. We should bundle keyless door access, automated booking, and remote tech support into our commercial simulator software to win more franchise deals.",
+      "tags": [
+        "Another Nine",
+        "A9OS",
+        "Indoor Golf Franchise",
+        "Unmanned Golf",
+        "Golf Business"
+      ]
+    },
+    {
+      "id": "2026-11-19-golf-02",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-11-17",
+      "source_name": "ESPN",
+      "source_url": "https://www.espn.com/golf/story/_/id/50510068/bryson-dechambeau-join-european-tour-2027-liv-demise",
+      "original_title": "Bryson DeChambeau to join European tour for 2027 season after demise of LIV Golf",
+      "korean_title": "LIV 골프 파산 정리 속 브라이슨 디섐보, 2027년 DP 월드 투어 합류… 글로벌 프로골프 재편 가속",
+      "summary": "사우디 국부펀드 지원 중단과 파산 법원 정리 절차로 LIV 골프가 해체 수순을 밟으면서, 메이저 2승 챔피언 브라이슨 디섐보가 2027시즌 유럽 투어(DP 월드 투어) 정회원 합류를 공식화했습니다. 최근 5년 내 메이저 우승(2024년 US오픈) 자격을 갖춘 디섐보는 최상위 출전권인 카테고리 1 지위를 받아 원하는 대회를 자유롭게 선택해 출전할 수 있습니다. PGA 투어가 전 LIV 선수들에 대한 기존 1년 출전 정지 규정 재검토를 논의 중인 가운데, 세르히오 가르시아·이언 폴터·존 람·티럴 해턴 등 주요 스타들도 유럽 무대로 집결하며 글로벌 투어 중계·스폰서 지형이 급변하고 있습니다.",
+      "pm_insights": "LIV 골프 해체로 수백만 명의 유튜브 구독자를 보유한 디섐보 같은 핵심 스타들이 DP 월드 투어와 기존 투어 체계로 복귀하면서 글로벌 골프 팬덤과 방송·콘텐츠 투자 구도가 다시 통합되고 있습니다. 크리에이터형 스타의 데이터 기반 플레이에 관심이 높은 젊은 골퍼층을 겨냥해 시뮬레이터 장타 챌린지, DP 월드 투어 주요 코스 추가, 인플루언서 연계 온라인 토너먼트 마케팅을 강화할 적기입니다.",
+      "english_title": "Bryson DeChambeau Joins European Tour for 2027 After LIV Golf Shuts Down",
+      "summary_en": "Two-time major winner Bryson DeChambeau has joined the European tour (DP World Tour) for the 2027 season after LIV Golf decided to shut down in bankruptcy court. Because he won the 2024 U.S. Open, he earns top priority status and can play in any event he chooses. With a one-year PGA Tour ban still under review for former LIV players, stars like Jon Rahm, Sergio Garcia, and Tyrrell Hatton are also turning to Europe. PGA Tour CEO Brian Rolapp said the board is reviewing how former LIV golfers might return.",
+      "pm_insights_en": "LIV Golf's collapse is bringing top stars back into established golf tours and reshaping TV and sponsor deals. Because DeChambeau has a huge young online audience, we can build long-drive modes, European tour courses, and creator-led simulator contests to attract new players.",
+      "tags": [
+        "Bryson DeChambeau",
+        "LIV Golf",
+        "DP World Tour",
+        "PGA Tour",
+        "Golf Business"
+      ]
+    },
+    {
+      "id": "2026-11-19-golf-03",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-11-18",
+      "source_name": "Golf Business News",
+      "source_url": "https://www.golfbusinessnews.com/news/new-products/skytrak-and-supertags-combine-to-offer-enhanced-data/",
+      "original_title": "SkyTrak and SuperTags combine to offer enhanced data",
+      "korean_title": "스카이트랙, 클럽 그립 센서 '슈퍼태그'와 연동… 하드웨어 교체 없이 유료 구독으로 11개 스윙 지표 확장",
+      "summary": "글로벌 런치 모니터 브랜드 스카이트랙(SkyTrak)이 스카이캐디의 그립 장착형 클럽 센서 '슈퍼태그(SuperTags)'를 연동해 기존 볼 비행 데이터에 11개 정밀 스윙 지표를 결합하는 업데이트를 발표했습니다. 이용자는 스카이트랙 연습장(Range) 모드와 스카이캐디 모바일 앱에서 어택 앵글, 샤프트 린, 샤프트 각도, 백스윙 길이 등 스윙 전 과정의 수치와 애니메이션을 확인할 수 있습니다. 모든 기존 스카이트랙 기기에서 본체 교체 없이 소프트웨어 v6.2 이상과 스카이골프 360 프로 플러스 유료 멤버십, 블루투스 연동만으로 기능을 쓸 수 있어 구독 업셀링 모델로 주목받고 있습니다.",
+      "pm_insights": "고가 본체를 새로 사지 않고도 저가 클럽 센서와 유료 멤버십을 결합해 11개 스윙 지표를 추가하는 방식은 기존 설치 기기의 락인과 가입자당 평균 매출(ARPU)을 동시에 끌어올리는 효과적인 수익화 전략입니다. 자사 보급·중급 런치 모니터에서도 외부 클럽·웨어러블 센서 블루투스 연동을 열고 고급 스윙 분석을 상위 구독 플랜 혜택으로 묶는 로드맵을 검토해야 합니다.",
+      "english_title": "SkyTrak Connects With SuperTags Club Sensors to Add 11 Swing Metrics",
+      "summary_en": "Launch monitor brand SkyTrak has linked its software with SkyCaddie SuperTags, small sensors that fit onto golf club grips. The update adds 11 new swing metrics to SkyTrak's Range mode, including angle of attack, shaft lean, shaft angle, and backswing length. Golfers can also view clear swing animations inside the SkyCaddie Mobile app. Owners of any existing SkyTrak model can unlock this upgrade using software version 6.2 and a paid SkyGolf Pro Plus membership.",
+      "pm_insights_en": "SkyTrak is growing software subscription revenue by letting current hardware owners add club-sensor data instead of buying a new device. We should open Bluetooth club-sensor support on our launch monitors and link advanced swing metrics to our paid membership plan.",
+      "tags": [
+        "SkyTrak",
+        "SuperTags",
+        "Launch Monitor",
+        "Swing Sensors",
+        "Subscription"
+      ]
+    },
+    {
+      "id": "2026-11-19-ai-02",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-11-17",
+      "source_name": "Microsoft Official Blog",
+      "source_url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
+      "original_title": "Ignite 2026: Building the frontier ecosystem",
+      "korean_title": "MS 이그나이트 2026 개막… 24시간 자율 업무 에이전트 '오토파일럿'·기업 지식 허브 '워크 IQ' 공개",
+      "summary": "사티아 나델라 마이크로소프트 CEO가 연례 콘퍼런스 '이그나이트 2026' 기조연설에서 코파일럿을 대화·협업·코딩·자율 실행을 아우르는 차세대 업무 운영체제로 재편하는 '프론티어 생태계' 전략을 발표했습니다. 핵심 신기능으로는 사람과 AI 에이전트가 한 팀으로 일하는 '코파일럿 워크스페이스', 반복 업무를 24시간 자율 처리하는 '오토파일럿(Autopilot)', 자연어로 보안 규정을 준수하는 사내 앱을 만드는 '코파일럿 코드', 그리고 조직의 문서·회의·이메일 맥락을 통합하는 '워크 IQ(Work IQ)'가 공개됐습니다. MS는 폭스바겐 그룹과 에스티로더 등 글로벌 대기업이 수십만 명 규모로 도입을 확대 중이며 세일즈포스·서비스나우·지멘스·IBM 등과 에이전트 워크플로 연동을 넓히고 있다고 밝혔습니다.",
+      "pm_insights": "단발성 챗봇을 넘어 조직 맥락(Work IQ)을 학습해 24시간 반복 업무를 실행하는 자율 에이전트(Autopilot)가 B2B 소프트웨어의 새 표준으로 자리 잡고 있습니다. 자사 스크린골프 매장 관리 백오피스에도 예약 현황·타석 가동률·기기 장애 로그를 통합 학습해 프로모션 발송과 유지보수 접수를 자동 실행하는 운영 에이전트 도입을 검토할 시점입니다.",
+      "english_title": "Microsoft Unveils 24/7 Autopilot Work Agents and Work IQ at Ignite 2026",
+      "summary_en": "At Microsoft Ignite 2026, CEO Satya Nadella announced major upgrades turning Copilot into an operating system for business work. The release adds Copilot Workspaces for human-and-agent teamwork and Autopilot, an autonomous agent that handles routine jobs 24/7. Microsoft also introduced Copilot Code for building custom business apps with plain language and Work IQ, a shared database that tracks company documents, emails, and meetings. Large firms including Volkswagen Group and Estée Lauder are rolling these tools out to hundreds of thousands of workers.",
+      "pm_insights_en": "Business software is shifting from simple chat assistants to 24/7 agents that learn company data and finish tasks automatically. We can apply this model to our indoor golf store software so an agent tracks bay usage, sends promo offers, and flags machine issues on its own.",
+      "tags": [
+        "Microsoft Ignite",
+        "AI Agents",
+        "Copilot Autopilot",
+        "Work IQ",
+        "Enterprise AI"
+      ]
+    },
+    {
+      "id": "2026-11-19-ai-03",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-11-18",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
+      "original_title": "More banks say customers using AI agents are on their own — even if they get hacked",
+      "korean_title": "씨티·JP모건·BoA 등 미 주요 은행들 \"외부 AI 에이전트 연동 계좌, 해킹당해도 고객 전액 책임\" 약관 개정",
+      "summary": "씨티은행을 비롯해 JP모건 체이스, 뱅크오브아메리카(BoA), PNC, 시티즌스 등 미국 주요 상업은행들이 제3자 AI 에이전트에 계좌 접근 권한을 부여한 고객에게 거래·보안 책임을 전가하는 방향으로 이용약관을 잇달아 개정했습니다. 씨티은행의 새 약관은 사용자가 승인한 외부 AI 도구가 해킹되거나 로그인 정보가 유출돼 무단 결제가 발생하더라도 고객이 승인한 거래로 간주해 전액 책임을 진다고 명시했습니다. 은행권은 외부 AI 에이전트가 비밀번호를 공유받는 관행을 차단하고, 은행이 직접 제공하는 공식 AI 도구나 안전한 인증 API 체계로 유도하려는 강경한 입장을 보이고 있습니다.",
+      "pm_insights": "에이전트 자동 결제 시장이 열리는 동시에 금융권의 보안 책임 장벽이 높아지면서 소비자들이 출처 불명의 자동 결제 연동을 꺼릴 가능성이 커졌습니다. 자사 앱에 AI 타석 예약·자동 결제 에이전트를 도입할 때는 비밀번호 위임 방식을 철저히 배제하고, 공식 토큰화 결제 API와 1회 결제 한도, 생체인증 승인 절차를 필수로 설계해 신뢰를 확보해야 합니다.",
+      "english_title": "Major U.S. Banks Warn Customers Using AI Agents Must Pay for Hack Losses",
+      "summary_en": "Citibank, JPMorgan Chase, Bank of America, PNC, and Citizens are changing their account rules for outside AI agents. Citibank's updated terms say any action taken by a third-party AI tool counts as approved by the customer. Even if hackers break into that AI tool and steal money, the bank will not cover the loss. Banks want to stop risky password sharing and push users toward official bank AI tools or safer APIs.",
+      "pm_insights_en": "Customers will hesitate to let AI agents pay for bookings if banks refuse to protect them from fraud. When we build AI booking and payment tools, we must use official tokenized payment APIs, clear spending limits, and quick user approval steps.",
+      "tags": [
+        "AI Agents",
+        "Banking Security",
+        "Citibank",
+        "JPMorgan",
+        "Agentic Payments"
+      ]
+    },
+    {
+      "id": "2026-11-19-macro-02",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-11-18",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/11/18/trump-xi-putin-apec-shenzhen-china.html",
+      "original_title": "Trump lands in China for historic meeting with Xi, Putin",
+      "korean_title": "트럼프, 선전 APEC서 시진핑·푸틴과 사상 첫 3자 회동 돌입… 통상·AI·지정학 불확실성 고조",
+      "summary": "도널드 트럼프 미국 대통령이 11월 18일 APEC 정상회의가 열리는 중국 선전에 도착해 시진핑 중국 국가주석, 블라디미르 푸틴 러시아 대통령과 잇달아 양자 및 이례적 3자 회동에 나섰습니다. 이번 정상 간 만남에서는 글로벌 무역·관세, 인공지능(AI) 규제와 기술 통제, 핵 군축, 우크라이나 및 중동 정세 등이 핵심 의제로 올랐습니다. 다만 미·중 간 첨단 반도체 통제와 무역 마찰이 이어지는 가운데 시장과 전문가들은 즉각적인 구조적 타결 가능성은 제한적일 것으로 보고 공급망·통상 정책 향방을 예의주시하고 있습니다.",
+      "pm_insights": "미·중·러 정상이 한자리에 모이면서도 반도체 수출 통제와 관세 갈등의 즉각적 해소가 불투명한 환경은 한국 제조 기반 스포츠 테크 기업의 핵심 부품 수급과 북미·중국 수출 관세 변동성을 키웁니다. 런치 모니터용 고속 카메라 센서와 AI 추론 칩셋 공급망에서 중국 의존 부품을 점검하고, 한국·동남아·북미 조립 거점 다변화 계획을 상시 유지해야 합니다.",
+      "english_title": "Trump Arrives in Shenzhen for Historic APEC Meetings With Xi and Putin",
+      "summary_en": "U.S. President Donald Trump landed in Shenzhen, China, on November 18 for the APEC summit and rare talks with Chinese President Xi Jinping and Russian President Vladimir Putin. Their agenda covers global trade, artificial intelligence, nuclear arms, and major conflicts in Ukraine and the Middle East. Even with the historic three-way meeting, analysts expect few immediate breakthroughs on tough trade and technology disputes. Global markets are watching closely for any sign of changes in U.S.-China tariffs and chip limits.",
+      "pm_insights_en": "Ongoing U.S.-China trade and technology disputes create supply chain and import tax risks for hardware makers. We should audit where our camera sensors and computer chips come from and keep flexible assembly options outside China for U.S. simulator shipments.",
+      "tags": [
+        "APEC Summit",
+        "Donald Trump",
+        "Xi Jinping",
+        "Trade Policy",
+        "Geopolitics"
+      ]
+    },
+    {
+      "id": "2026-11-19-sci-01",
+      "category": "Science & Research",
+      "importance_score": 9,
+      "published_date": "2026-11-18",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/",
+      "original_title": "Voyager 1 Engineers Analyze Data Issue, Ready to Confirm Light-day",
+      "korean_title": "NASA 보이저 1호, 인류 최초 '지구에서 1광일' 거리 도달… 48시간 왕복 지연 속 데이터 장애 분석 착수",
+      "summary": "미 항공우주국(NASA)은 1977년 발사된 성간 탐사선 보이저 1호가 11월 19일 인류 인공물 최초로 지구로부터 '1광일(약 161억 마일·259억 km)' 거리에 도달함을 궤도 계산과 반송파 신호로 확인한다고 발표했습니다. 다만 지난 11월 14일 호주 캔버라 심우주네트워크(DSN) 안테나가 반송파 신호는 포착했으나 과학·공학 원격측정 데이터가 끊긴 사실을 발견해 엔지니어들이 탑재 데이터 포맷 컴퓨터의 이상 원인을 분석 중입니다. 지구에서 보낸 전파가 탐사선에 닿고 응답이 돌아오는 데만 48시간이 걸리는 초장거리 환경이어서 NASA는 2023년 유사 장애 해결 경험을 바탕으로 수주 이상 장기 복구 작업에 들어갔습니다.",
+      "pm_insights": "49년 된 초저전력 하드웨어가 통신 지연 48시간의 극한 환경에서도 반송파(헬스체크)와 데이터 계층을 분리 설계한 덕분에 생존 여부 확인과 원격 진단이 가능하다는 점은 미션 크리티컬 IoT·엣지 기기 아키텍처의 교과서적 교훈입니다. 무인 상업용 기기나 클라우드 연동 하드웨어를 설계할 때도 본체 데이터 장애와 무관하게 독립 동작하는 초경량 하트비트·원격 복구 채널을 분리해 두는 설계가 필수적입니다.",
+      "english_title": "NASA's Voyager 1 Reaches One Light-Day From Earth While Engineers Check Data Issue",
+      "summary_en": "NASA confirmed that its Voyager 1 spacecraft will reach one light-day from Earth—about 16.1 billion miles (25.9 billion kilometers)—on November 19, 2026. It is the first human-made object to travel that far into space. On November 14, a NASA antenna in Australia caught the probe's basic radio carrier signal, showing it still points toward Earth, but found no science or engineering data. Because a radio signal takes 24 hours each way (48 hours round trip), NASA engineers say fixing the onboard computer glitch may take weeks.",
+      "pm_insights_en": "Voyager 1 shows the value of separating a basic health-check signal from main data systems in remote hardware. When building connected commercial devices or unattended IoT machines, engineers should keep a simple independent heartbeat channel so teams can spot and fix faults remotely.",
+      "tags": [
+        "NASA",
+        "Voyager 1",
+        "Space Exploration",
+        "Deep Space",
+        "Systems Engineering"
+      ]
+    },
+    {
+      "id": "2026-11-19-macro-03",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 8,
+      "published_date": "2026-11-17",
+      "source_name": "International Monetary Fund",
+      "source_url": "https://www.imf.org/en/News/Articles/2026/11/16/mcs111626-imf-staff-completes-2026-article-iv-mission-to-the-republic-of-korea",
+      "original_title": "IMF Staff Completes 2026 Article IV Mission to the Republic of Korea",
+      "korean_title": "IMF, AI 반도체 수출 호황 반영해 한국 올해 성장률 전망치 3.9%로 대폭 상향… 물가 경계·긴축 권고",
+      "summary": "국제통화기금(IMF) 한국 연례협의단이 11월 3~17일 방한 협의를 마치고 발표한 결과 보고서에서 글로벌 AI 슈퍼사이클과 사상 최대 반도체 수출에 힘입어 한국의 실질 GDP 성장률을 올해 3.9%(전년 1.1%), 내년 3.3%로 전망했습니다. 반면 소비자물가 상승률은 올해 2.7%, 내년 2.3%로 한국은행 목표치(2%)를 웃돌 것으로 내다보며 수요 압력 억제와 반도체 편중 리스크 관리를 위해 통화·재정 정책의 조율된 긴축이 필요하다고 권고했습니다. IMF는 또 기술 수출 호황의 내수 파급이 점진적인 만큼 고령화·지역 격차 해소와 산업 다각화 등 구조 개혁을 병행해야 한다고 강조했습니다.",
+      "pm_insights": "한국 경제가 반도체 호황으로 높은 성장률을 기록하더라도 물가 방어를 위한 긴축 기조가 이어지면 소상공인 스크린골프 매장의 신규 창업 대출 여건은 계속 빠듯할 전망입니다. 국내 B2B 영업은 개인 신규 창업보다 실적 호조를 보이는 IT·반도체 대기업 사내 복지 타석 구축과 기존 매장의 AI 소프트웨어 유료 업그레이드 비중을 높이는 전략이 유리합니다.",
+      "english_title": "IMF Raises South Korea 2026 Growth Forecast to 3.9% and Advises Tighter Policy",
+      "summary_en": "After its annual review in Seoul from November 3 to 17, the International Monetary Fund projected South Korea's economy will grow 3.9% in 2026 and 3.3% in 2027. The IMF credited strong global AI demand and record computer chip exports for the sharp jump from 1.1% growth last year. However, inflation is expected to hit 2.7% in 2026, above the Bank of Korea's 2% target. The IMF advised tighter interest rate and budget policies to cool inflation and manage risks from heavy reliance on chips.",
+      "pm_insights_en": "Tighter Korean interest rate policies could keep loans costly for small indoor golf shop owners at home. We should focus local B2B sales on thriving tech companies building office golf rooms and sell paid software upgrades to existing simulator stores.",
+      "tags": [
+        "IMF",
+        "South Korea GDP",
+        "Semiconductors",
+        "Bank of Korea",
+        "Monetary Tightening"
+      ]
+    },
+    {
+      "id": "2026-11-19-sci-02",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-11-17",
+      "source_name": "GlobeNewswire",
+      "source_url": "https://www.globenewswire.com/news-release/2026/11/17/3404242/0/en/aribio-s-oral-ar1001-meets-primary-efficacy-objective-in-prespecified-monotherapy-population-in-phase-3-polaris-ad-trial.html",
+      "original_title": "AriBio's Oral AR1001 Meets Primary Efficacy Objective in Prespecified Monotherapy Population in Phase 3 POLARIS-AD Trial",
+      "korean_title": "한국 아리바이오 경구용 치매약 'AR1001', 글로벌 임상 3상 단독요법군서 초기 알츠하이머 진행 31% 둔화",
+      "summary": "미국 보스턴에서 열린 제19회 알츠하이머병 임상시험 학회(CTAD)에서 한국 바이오 기업 아리바이오가 1일 1회 복용 경구용 치료제 'AR1001(미로데나필)'의 글로벌 임상 3상(POLARIS-AD) 주요 결과를 발표했습니다. 약 230개 기관 1,535명의 초기 알츠하이머 환자를 대상으로 52주간 진행한 임상에서, 기존 치매약을 병용하지 않은 단독요법군(604명)은 위약 대비 임상치매척도(CDR-SB) 악화가 0.44점 덜해 질병 진행 속도를 31% 늦추며 1차 평가지표를 충족했습니다(p=0.0266). 다만 전체 환자군에서는 통계적 유의성에 도달하지 못해(p=0.4015) 아리바이오는 뇌척수액 바이오마커 결과와 함께 미국 FDA와 후속 논의를 진행할 계획입니다.",
+      "pm_insights": "주사제 중심이던 알츠하이머 치료 시장에서 하루 한 알 먹는 경구용 약물이 초기 단계 환자에서 뚜렷한 효능 신호를 보이면, 향후 조기 진단 바이오마커·디지털 인지 검사·시니어 헬스케어 시장이 빠르게 커질 전망입니다. 헬스케어·웰니스 제품 기획에서는 고령층의 뇌 건강·신체 활동 데이터를 장기 추적하는 디지털 서비스와 제약·임상 파트너십 가능성에 주목할 필요가 있습니다.",
+      "english_title": "AriBio's Daily Oral Pill AR1001 Slows Early Alzheimer's Decline by 31% in Trial",
+      "summary_en": "South Korean biotech firm AriBio shared topline results from its global Phase 3 POLARIS-AD trial at the CTAD conference in Boston. The 52-week study tested once-daily oral pill AR1001 (a PDE5 inhibitor that improves brain blood flow) in 1,535 early Alzheimer's patients across about 230 sites. In the 604-patient group taking AR1001 alone without other dementia drugs, the pill slowed clinical decline by 31 percent compared with a placebo (p = 0.0266). The overall group did not reach clear statistical proof, and AriBio plans to discuss next steps with the U.S. FDA.",
+      "pm_insights_en": "If easy-to-take daily pills prove effective for early Alzheimer's, demand for early screening and brain-health tracking will surge. Tech and wellness product teams should watch opportunities in senior health sensors, digital cognitive tests, and clinical monitoring partnerships.",
+      "tags": [
+        "Alzheimer's Research",
+        "AR1001",
+        "AriBio",
+        "Clinical Trial",
+        "Biotech"
+      ]
+    },
+    {
+      "id": "2026-11-19-golf-04",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-11-16",
+      "source_name": "Golf Business News",
+      "source_url": "https://www.golfbusinessnews.com/news/property/gleneagles-buys-gwest-as-part-of-major-expansion/",
+      "original_title": "Gleneagles buys gWest as part of major expansion",
+      "korean_title": "스코틀랜드 명문 글렌이글스, 17년 잠든 '유령 골프장' gWest 639에이커 전격 인수",
+      "summary": "스코틀랜드의 세계적 골프 리조트 글렌이글스(Gleneagles)가 인접한 639에이커 규모의 'gWest' 부지와 18홀 챔피언십 골프 코스를 전격 인수하며 대규모 사업 확장에 나섰습니다. 유명 코스 설계가 데이비드 맥레이 키드가 2009년 완공한 gWest는 2008년 금융위기 이후 리조트 개발이 중단되며 완벽하게 관리되고도 한 번도 일반에 개장하지 않아 스코틀랜드의 '유령 코스(ghost course)'로 불려 왔습니다. 이번 인수로 글렌이글스는 기존 킹스·퀸스·PGA 센테너리 코스에 더해 네 번째 챔피언십 코스와 호텔·스파·주거 부지 개발 인허가까지 확보하며 프리미엄 골프 관광 자산 가치를 크게 높였습니다.",
+      "pm_insights": "명문 골프 리조트들이 대형 M&A로 유휴 코스와 프리미엄 숙박·레저 자산을 공격적으로 통합하며 고부가가치 체류형 골프 투어 수요를 선점하고 있습니다. 17년간 일반인이 치지 못했던 '유령 코스' gWest처럼 희소성과 화제성이 높은 신규 명문 코스는 정식 개장 전후 라이선스 협업을 통해 시뮬레이터 독점 가상 코스로 발 빠르게 선보일 만한 매력적인 IP입니다.",
+      "english_title": "Scotland's Gleneagles Resort Buys Never-Opened gWest Golf Estate in Major Expansion",
+      "summary_en": "Scotland's famous Gleneagles resort has bought the neighboring 639-acre gWest estate to expand its luxury golf business. Designed by top architect David McLay Kidd and finished in 2009, the 18-hole course earned the nickname Scotland's 'ghost course' because it was fully maintained but never opened to the public after the 2008 financial crisis. The purchase also includes an unfinished clubhouse and building permits for a hotel, spa, and residential homes. Buying the land lets Gleneagles protect its borders and potentially add a fourth championship course to its portfolio.",
+      "pm_insights_en": "Top golf resorts are investing heavily in land and rare courses to capture high-spending golf travelers. A famous, never-before-played course like gWest is also an exciting brand story that simulator makers could explore licensing as an exclusive virtual course.",
+      "tags": [
+        "Gleneagles",
+        "gWest",
+        "Golf Business",
+        "Course Acquisition",
+        "Golf Tourism"
+      ]
+    }
+  ]
+}

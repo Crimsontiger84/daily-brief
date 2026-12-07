@@ -1,0 +1,293 @@
+{
+  "updated_at": "2026-11-21T08:10:00+09:00",
+  "executive_summary": "거시경제에서는 AI 고평가 우려와 연준의 고금리 장기화 경계감이 겹치며 11월 20일 S&P 500 지수가 3.7% 급락해 7거래일 연속 하락과 함께 공식 조정 국면에 진입했고, 나스닥도 5.3% 떨어져 올해 상승분을 모두 반납했습니다. 반면 IMF는 AI 반도체 호황에 힘입어 한국의 2026년 성장률 전망을 3.9%로 상향하면서도 2.7% 물가 압력 억제를 위한 긴축 공조를 주문했고, 영국 소매판매는 비상 식량 비축 수요로 0.7% 깜짝 반등했습니다. AI 분야에서는 앤트로픽이 1.5조 달러 기업가치로 나스닥 상장에 나섰으나 상장 직후 주가가 89달러대까지 밀리며 거품 불안을 잠재우지 못했고, 구글은 맥용 제미나이 '컴퓨터 사용' 에이전트를, 오픈AI는 모델 라우터 사전 승인을 의무화한 새 정책을 시행했습니다. 골프 비즈니스·테크 업계에서는 트루골프가 3분기 매출 29.4% 성장을 기록하고 포어사이트 스포츠가 PGA 튀르키예와 교육·허브 제휴를 맺었으며, 대형 코스 운영사들의 54% 포트폴리오 확장, 타이거 우즈의 3,000만 파운드 북아일랜드 코스 착수, LPGA의 2027년 지상파 중계 확대가 주목받았습니다. 과학·연구 분야에서는 라이스대 연구진이 상온에서 가시광선만으로 이산화탄소를 연료 원료로 바꾸는 촉매를 PNAS에 발표했고, 울런공대 연구진은 네이처 논문으로 지구 지질사 '사라진 10억 년'의 수수께끼를 풀었습니다.",
+  "executive_summary_en": "In the economy, U.S. stocks fell into a market correction on November 20 as AI valuation worries and interest rate fears grew. The S&P 500 dropped 3.7% for a seventh straight daily loss, and the Nasdaq fell 5.3% to erase its gains for the year. Meanwhile, the IMF raised South Korea's 2026 growth outlook to 3.9% due to AI chip exports, and UK retail sales rose 0.7% as shoppers bought emergency supplies. In AI, Anthropic's huge Nasdaq debut failed to calm bubble fears after its shares slid on day two, Google added Mac computer-use agents to Gemini, and OpenAI started requiring approval for third-party model routers. In golf business, TruGolf grew third-quarter revenue by 29.4%, Foresight Sports Europe partnered with PGA Türkiye, multi-course operators showed 54% portfolio growth since 2019, Tiger Woods joined a £30 million Northern Ireland course project, and the LPGA doubled its major weekend TV slots for 2027. In science, Rice University scientists used visible light to turn carbon dioxide into a fuel ingredient, and researchers in Nature explained a missing billion years in Earth's rock history.",
+  "articles": [
+    {
+      "id": "2026-11-21-macro-01",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 10,
+      "published_date": "2026-11-20",
+      "source_name": "CBS News",
+      "source_url": "https://www.cbsnews.com/news/stocks-enter-correction-territory-ai-fears/",
+      "original_title": "Stocks enter correction territory, driven by a deepening tech rout",
+      "korean_title": "미국 증시, 기술주 급락에 공식 조정장 진입… S&P 500 7일 연속 하락·나스닥 5.3% 폭락",
+      "summary": "11월 20일 뉴욕 증시에서 기술주 매도세가 심화하며 S&P 500 지수가 하루 만에 3.7% 급락, 지난 10월 6일 사상 최고치 대비 10% 이상 하락해 공식 조정 국면에 들어섰습니다. S&P 500은 2020년 초 코로나19 팬데믹 이후 최장인 7거래일 연속 하락을 기록했고, 나스닥 종합지수도 5.3% 급락하며 2026년 연간 수익률이 마이너스로 돌아섰습니다. 앤트로픽 상장 이후에도 식지 않은 AI 고평가·투자 회수 우려와 미 연준의 추가 긴축 가능성이 투자 심리를 크게 위축시켰습니다.",
+      "pm_insights": "미국 증시의 기술주 조정과 자본 조달 비용 상승은 북미 B2B 골프 엔터테인먼트 매장과 대형 프랜차이즈의 신규 설비 투자 결정을 보수적으로 만들 가능성이 높습니다. 시뮬레이터 영업 및 제품 기획에서는 고가 신기능보다 투자 회수 기간(ROI)을 명확히 입증하는 타석 가동률·매출 증대 지표와 분할 리스 옵션을 전면에 내세워야 합니다.",
+      "english_title": "U.S. Stocks Fall Into Correction as Tech Sell-Off Deepens",
+      "summary_en": "U.S. stocks fell sharply on November 20, pushing the S&P 500 into a market correction (a drop of 10% or more from a recent peak). The S&P 500 sank 3.7%, extending its seven-day losing streak, which is its longest since early 2020. The tech-heavy Nasdaq fell 5.3%, wiping out all of its gains for 2026. Investors sold heavily due to high AI stock prices, heavy AI spending, and fears of tighter Federal Reserve interest rates.",
+      "pm_insights_en": "A sharp tech sell-off and tighter borrowing conditions often make U.S. commercial golf venues delay big equipment purchases. Our sales team should focus on clear return-on-investment data and flexible lease plans that lower upfront costs for venue owners.",
+      "tags": [
+        "US Stocks",
+        "Market Correction",
+        "S&P 500",
+        "Nasdaq",
+        "Tech Sell-Off"
+      ]
+    },
+    {
+      "id": "2026-11-21-ai-01",
+      "category": "AI Agents & LLM",
+      "importance_score": 10,
+      "published_date": "2026-11-20",
+      "source_name": "CNET",
+      "source_url": "https://www.cnet.com/news-live/anthropic-ipo-live-blog-2026-updates/",
+      "original_title": "Anthropic's $1.5 Trillion IPO Hasn't Eased Anxiety About AI",
+      "korean_title": "앤트로픽 1.5조 달러 IPO에도 가시지 않은 AI 거품 우려… 상장 이튿날 89달러대 급락",
+      "summary": "클로드(Claude) 개발사 앤트로픽이 11월 19일 공모가 83달러, 약 813억 달러 조달 및 1.5조 달러 기업가치로 나스닥에 상장했으나 시장의 AI 거품 우려를 잠재우지 못했습니다. 상장 첫날 111.50달러로 34% 넘게 급등 출발한 주가는 장중 열기가 식어 97.17달러로 마감했고, 이튿날인 20일 오전에는 8% 추가 하락하며 89.78달러까지 밀렸습니다. CNET은 막대한 데이터센터 설비 투자와 수익화 시점에 대한 의구심이 엔비디아 등 반도체·AI 전반의 변동성과 맞물려 투자자 불안을 키우고 있다고 진단했습니다.",
+      "pm_insights": "프론티어 AI 기업들이 상장 이후 수익성 입증 압박을 본격적으로 받게 되면서, 향후 API 단가 인상이나 무료·저가 티어 축소 가능성이 커졌습니다. 골프 시뮬레이터 AI 코칭·음성 어시스턴트 기능은 단일 모델 종속을 피하고 경량 온디바이스 모델과 클라우드 모델을 혼합해 수익성 변동 리스크를 방어해야 합니다.",
+      "english_title": "Anthropic's $1.5 Trillion Stock Debut Fails to Calm AI Bubble Fears",
+      "summary_en": "Anthropic went public on the Nasdaq on November 19 at $83 per share, raising about $81 billion at a $1.5 trillion value. The stock jumped over 34% at the open to $111.50, then cooled to close day one at $97.17. By the morning of November 20, shares dropped another 8% to $89.78. Analysts say investors still worry about huge data center costs, slow profits, and broad swings in AI chip stocks.",
+      "pm_insights_en": "Public market pressure on big AI labs could lead to higher API prices or stricter usage limits soon. Product teams should avoid locking simulator AI coaching features to one vendor and mix smaller local models with cloud models to control costs.",
+      "tags": [
+        "Anthropic",
+        "IPO",
+        "AI Bubble",
+        "Nasdaq",
+        "AI Market"
+      ]
+    },
+    {
+      "id": "2026-11-21-ai-02",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-11-19",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
+      "original_title": "Google gives Gemini the ability to use your Mac for you",
+      "korean_title": "구글, 맥용 제미나이 앱에 '컴퓨터 사용' 에이전트 출시… 백그라운드서 앱·웹 자율 조작",
+      "summary": "구글이 11월 19일 맥OS용 제미나이 데스크톱 앱에 AI가 사용자를 대신해 맥을 직접 조작하는 '컴퓨터 사용(Computer Use)' 기능을 출시했습니다. 제미나이는 사용자 주 화면과 마우스 커서를 방해하지 않고 별도 백그라운드 창에서 클릭·타이핑·파일 정리·양식 입력·슬라이드 제작을 수행하며 채팅창으로 실시간 진행 화면을 보여줍니다. 로그인이나 결제 같은 민감한 단계에서는 자동으로 멈춰 사용자 승인을 요구하며, 미국 내 애플 실리콘 맥의 구글 AI 플러스·프로·울트라 유료 구독자부터 이용할 수 있습니다.",
+      "pm_insights": "사용자의 메인 화면을 점유하지 않고 백그라운드에서 실행되며 민감 작업만 승인받는 UX는 자율 에이전트 대중화의 핵심 패턴입니다. 골프장·스크린 매장 운영 관리 소프트웨어에서도 예약 변경, 타석 배정, 일일 정산 같은 반복 업무를 백그라운드 에이전트가 처리하고 결제·환불만 점주가 승인하는 구조로 적용할 수 있습니다.",
+      "english_title": "Google Adds Mac Control Agent Feature to Gemini Desktop App",
+      "summary_en": "Google launched a 'computer use' feature for its Gemini desktop app on Mac computers on November 19. The AI agent can click, type, sort files, fill out forms, and build slides across local apps and websites. It runs in a separate background window with a live preview, so users can keep using their mouse and keyboard. Gemini pauses to ask approval before sensitive steps like logins or payments, and it is available first to paid U.S. users on Apple Silicon Macs.",
+      "pm_insights_en": "Running AI tasks in the background while pausing for human approval on sensitive steps is a smart design for business tools. Indoor golf venue software could use this pattern to automate booking updates and daily reports while letting managers approve refunds.",
+      "tags": [
+        "Google Gemini",
+        "AI Agents",
+        "Computer Use",
+        "macOS",
+        "Desktop AI"
+      ]
+    },
+    {
+      "id": "2026-11-21-ai-03",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-11-20",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/policies/usage-policies/",
+      "original_title": "Usage policies - OpenAI",
+      "korean_title": "오픈AI 새 이용정책 20일 발효… 오픈라우터 등 제3자 모델 게이트웨이 '사전 승인' 의무화",
+      "summary": "오픈AI의 개정 이용정책(Usage Policies)이 11월 20일 공식 발효되면서 제3자에게 오픈AI 모델 직접 접근을 중개하는 모델 라우터·게이트웨이 플랫폼은 반드시 사전 검토와 승인을 받아야 합니다. 자사 서비스 내부 기능에 오픈AI 모델을 연동하는 일반 앱은 제외되지만, 오픈라우터(OpenRouter)처럼 여러 AI 모델을 한 API로 묶어 재판매하는 중개 서비스가 직접 규제 대상이 됐습니다. 개정 정책은 또한 오픈AI 모델 출력을 경쟁 모델 학습이나 증류(distillation)에 활용하는 행위에 대한 금지 조항도 한층 강화했습니다.",
+      "pm_insights": "멀티 모델 게이트웨이에 대한 빅테크의 통제가 강화되면서, 비승인 서드파티 API 라우터에 의존하는 AI 서비스는 갑작스러운 차단 위험에 노출됐습니다. 제품 내 AI 코칭·고객응대 아키텍처는 자사 내부 라우팅 레이어를 직접 두고 오픈AI·구글·앤트로픽의 공식 엔터프라이즈 API와 직접 계약하는 방식이 안전합니다.",
+      "english_title": "OpenAI Starts Requiring Prior Approval for Third-Party AI Model Routers",
+      "summary_en": "OpenAI put updated Usage Policies into effect on November 20, setting strict new rules for AI gateways and model routers. Any platform whose main service gives outside users direct access to OpenAI models—such as multi-model routers like OpenRouter—must now get OpenAI's review and approval first. Normal apps that only use OpenAI models to power their own features do not need this approval. The new policy also tightens rules against using OpenAI outputs to train competing AI models.",
+      "pm_insights_en": "Relying on unapproved third-party API brokers now carries a high risk of sudden service cutoffs. Engineering and product teams should build their own internal model router and connect directly to official enterprise APIs from each AI provider.",
+      "tags": [
+        "OpenAI",
+        "Usage Policies",
+        "AI Gateways",
+        "OpenRouter",
+        "API Governance"
+      ]
+    },
+    {
+      "id": "2026-11-21-macro-02",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-11-17",
+      "source_name": "IMF",
+      "source_url": "https://www.imf.org/en/news/articles/2026/11/17/pr26367-republic-of-korea-imf-staff-completes-2026-aiv-mission",
+      "original_title": "Republic of Korea: Staff Concluding Statement of the 2026 Article IV Mission",
+      "korean_title": "IMF, 한국 2026년 성장률 전망 3.9%로 대폭 상향… '물가 2.7% 억제 위해 통화·재정 긴축 필요'",
+      "summary": "국제통화기금(IMF) 한국 연례협의단은 11월 17일 발표한 성명에서 한국의 2026년 실질 GDP 성장률 전망을 전년(1.1%) 대비 크게 반등한 3.9%로 제시하고 2027년에도 3.3%의 견조한 성장을 예상했습니다. 글로벌 AI 업사이클에 따른 역대급 반도체 수출과 투자 회복이 성장세를 이끌고 있으나, 2026년 소비자물가 상승률이 평균 2.7%로 한국은행 목표(2%)를 웃돌 것으로 내다봤습니다. IMF는 수요 과열과 물가 압력, 특정 기술 산업 편중 리스크를 관리하기 위해 통화·재정 정책의 신중한 동반 긴축을 권고했습니다.",
+      "pm_insights": "IMF가 한국은행의 금리 인상 및 재정 긴축 필요성을 공개 권고하면서 국내 중소 자영업자와 스크린골프 가맹점주의 자금 조달 금리 부담이 이어질 전망입니다. 국내 시장에서는 신규 출점 물량 확대보다 기존 매장의 무인화·객단가 상승·소프트웨어 구독 전환으로 수익성을 방어하는 전략이 중요합니다.",
+      "english_title": "IMF Raises South Korea 2026 Growth Forecast to 3.9% and Urges Tighter Policy",
+      "summary_en": "In its 2026 Article IV mission statement released on November 17, the International Monetary Fund (IMF) projected South Korea's real GDP growth will jump to 3.9% in 2026, up from 1.1% last year. The IMF expects strong 3.3% growth in 2027, powered by record AI computer chip exports and rebounding business investment. However, consumer inflation is expected to average 2.7% in 2026, staying above the Bank of Korea's 2% target. The IMF advised South Korea to tighten both interest rate and budget policies to cool inflation.",
+      "pm_insights_en": "Higher interest rates in South Korea will keep loan costs high for small indoor golf franchise owners. Rather than relying only on new store openings, domestic product plans should focus on helping current venues cut staff costs and earn more per customer.",
+      "tags": [
+        "IMF",
+        "South Korea Economy",
+        "GDP Forecast",
+        "Bank of Korea",
+        "Inflation"
+      ]
+    },
+    {
+      "id": "2026-11-21-golf-01",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-11-16",
+      "source_name": "GlobeNewswire",
+      "source_url": "https://www.globenewswire.com/news-release/2026/11/16/3404195/0/en/trugolf-reports-top-third-quarter-results.html",
+      "original_title": "TruGolf Reports Top Third Quarter Results",
+      "korean_title": "트루골프 3분기 매출 29.4% 급증한 530만 달러… 시뮬레이터 하드웨어 +58%·E6 구독 +44%",
+      "summary": "나스닥 상장 골프 시뮬레이터 기업 트루골프 홀딩스(TruGolf, NASDAQ: TRUG)가 11월 16일 발표한 2026년 3분기 실적에서 매출 530만 달러를 기록해 전년 동기(410만 달러) 대비 29.4% 성장했습니다. 골프 시뮬레이터 하드웨어 판매가 58.3%, E6 소프트웨어 구독 매출이 43.6% 급증하며 성장을 견인했고, 순손실은 전년 730만 달러에서 210만 달러로 크게 축소됐습니다. 다만 원가 상승과 재고 조정으로 매출총이익률은 68.0%에서 51.3%로 하락했으며, 지난 10월 8일 인수를 마친 디지털 자산·토큰화 기업 폴리매스(Polymath) 실적은 4분기부터 반영됩니다.",
+      "pm_insights": "시뮬레이터 하드웨어 출하 확대와 함께 소프트웨어 구독 매출(E6 +43.6%)이 고성장하는 반면, 하드웨어 원가 부담으로 총이익률이 51%대로 압박받는 구조가 선명히 드러났습니다. 장기 마진을 방어하려면 보급형 하드웨어 보급을 늘리되 코스 라이브러리·온라인 대회·AI 분석을 묶은 고마진 SaaS 구독 비중을 빠르게 끌어올려야 합니다.",
+      "english_title": "TruGolf Third-Quarter Revenue Jumps 29.4% to $5.3 Million on Strong Simulator Sales",
+      "summary_en": "Golf simulator maker TruGolf Holdings reported third-quarter revenue of $5.3 million on November 16, up 29.4% from $4.1 million a year earlier. Sales rose thanks to a 58.3% jump in simulator hardware and a 43.6% gain in E6 software subscriptions. TruGolf narrowed its net loss to $2.1 million from $7.3 million last year, though its gross profit margin fell from 68.0% to 51.3% due to higher product costs. The company will add results from its October acquisition of digital asset firm Polymath starting in the fourth quarter.",
+      "pm_insights_en": "TruGolf's results show strong demand for indoor golf gear, but rising hardware costs can squeeze profit margins quickly. Growing high-margin software subscriptions—such as virtual courses, leagues, and swing analytics—is the best way to protect long-term profits.",
+      "tags": [
+        "TruGolf",
+        "Golf Simulators",
+        "Earnings",
+        "E6 Software",
+        "Golf Business"
+      ]
+    },
+    {
+      "id": "2026-11-21-golf-02",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-11-19",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/training-and-education/foresight-sports-europe-partners-with-pga-turkiye/",
+      "original_title": "Foresight Sports Europe partners with PGA Türkiye",
+      "korean_title": "포어사이트 스포츠 유럽, PGA 튀르키예와 전략 제휴… 프로 교육 과정·지역 테크 허브 구축",
+      "summary": "포어사이트 스포츠 유럽(Foresight Sports Europe)이 11월 19일 PGA 튀르키예와 전략적 파트너십을 체결하고 GCQuad 등 주력 런치 모니터와 시뮬레이터 기술을 현지 프로 골프 교육 과정에 전면 도입한다고 발표했습니다. 이번 계약으로 예비 티칭 프로들은 수련 단계부터 포어사이트의 데이터 분석 및 피팅 장비를 실습하게 되며, PGA 튀르키예는 코치와 업계 관계자가 시뮬레이터 기술을 체험하는 지역 거점 허브 역할을 맡습니다. 포어사이트는 신흥 골프 관광·리조트 시장인 튀르키예에서 차세대 코치 생태계를 선점해 장기적인 장비 도입 기반을 넓힌다는 전략입니다.",
+      "pm_insights": "런치 모니터·시뮬레이터 기업이 개별 매장 영업을 넘어 국가별 PGA 협회의 공식 교육 커리큘럼을 선점하면, 배출된 코치들이 향후 스튜디오 창업 시 자연스럽게 해당 브랜드를 채택하는 강력한 B2B 락인 효과가 발생합니다. 아시아·중동·유럽 신흥 시장 진출 시 현지 PGA·티칭 프로 협회와 아카데미용 시뮬레이터 패키지 제휴를 핵심 GTM 전략으로 추진할 만합니다.",
+      "english_title": "Foresight Sports Europe Partners With PGA Türkiye to Expand Launch Monitor Training",
+      "summary_en": "Foresight Sports Europe announced a partnership with PGA Türkiye on November 19 to bring its launch monitors and simulator tools into national golf coaching programs. Trainee golf professionals will get hands-on training with gear like the GCQuad for swing data analysis and club fitting. PGA Türkiye will also serve as a regional tech hub where coaches and industry buyers can test Foresight simulators in person. The deal helps Foresight grow its brand in Türkiye's expanding golf tourism and coaching market.",
+      "pm_insights_en": "Putting launch monitors inside official PGA coaching schools builds strong long-term brand loyalty because new instructors often buy the same gear for their own studios later. Partnering with regional coaching associations is a smart way to enter fast-growing international golf markets.",
+      "tags": [
+        "Foresight Sports",
+        "GCQuad",
+        "PGA Turkiye",
+        "Launch Monitors",
+        "Golf Business"
+      ]
+    },
+    {
+      "id": "2026-11-21-golf-03",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-11-19",
+      "source_name": "Golf Inc.",
+      "source_url": "https://golfincmagazine.com/most-powerful-people-in-golf-2026/",
+      "original_title": "Most Powerful People in Golf 2026",
+      "korean_title": "골프 대형 운영사 M&A 가속… 50개 이상 코스 보유 기업 포트폴리오 2019년 대비 54% 급증",
+      "summary": "미국 골프 비즈니스 전문지 골프 잉크(Golf Inc.)가 11월 19일 발표한 '2026년 골프계 가장 영향력 있는 인물' 보고서에 따르면, 사모펀드 자본 유입과 연쇄 인수합병으로 대형 골프장 운영사의 시장 지배력이 크게 높아졌습니다. 50개 이상 코스를 운영하는 주요 매니지먼트 기업들의 합산 포트폴리오는 2019년 이후 54% 확장됐으며, 바비 존스 링크스를 인수한 트룬(Troon)의 팀 샨츠 CEO가 1위, KSL 캐피털 파트너스에 인수된 인바이티드(Invited)의 데이비드 필스버리가 2위에 올랐습니다. 켐퍼스포츠(3위)·아르시스 골프(4위)·헤리티지 골프 그룹(5위)이 최상위권을 채웠고, 톱골프 신임 CEO 데이비드 맥킬립스와 AI 수요·데이터 기업 노티파이(Noteefy) 임원이 명단에 포함되며 데이터·엔터테인먼트 비중 확대를 보여줬습니다.",
+      "pm_insights": "미국 골프장 시장이 트룬·인바이티드·아르시스 등 소수 초대형 매니지먼트 그룹 중심으로 빠르게 재편되면서 개별 골프장 단위의 영업보다 본사(HQ) 단위 표준화 계약의 가치가 커졌습니다. 본사 차원에서 수십 개 클럽의 연습장 타석·시뮬레이터 가동률과 매출을 통합 관리할 수 있는 멀티 사이트 대시보드와 엔터프라이즈 API 연동이 필수 경쟁 요소입니다.",
+      "english_title": "Big Golf Course Operators Grow Portfolios by 54% Since 2019 Through Major Deals",
+      "summary_en": "Golf Inc. published its annual Most Powerful People in Golf ranking on November 19, showing rapid consolidation across golf facility management. Large companies running 50 or more golf courses expanded their combined portfolios by 54% since 2019, backed by private equity deals and buyouts. Troon CEO Tim Schantz kept the No. 1 spot after buying Bobby Jones Links, followed by Invited's David Pillsbury at No. 2 after KSL Capital Partners bought the firm. The list also highlighted Topgolf CEO David McKillips and data-platform leaders, showing the growing role of tech and analytics.",
+      "pm_insights_en": "As a handful of giant management firms control more golf courses, winning one headquarters deal can unlock dozens of locations at once. Building multi-site management dashboards and enterprise data integrations will help simulator makers sell to these big operators.",
+      "tags": [
+        "Golf Inc",
+        "Troon",
+        "Golf Management",
+        "Private Equity",
+        "Golf Business"
+      ]
+    },
+    {
+      "id": "2026-11-21-golf-04",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-11-19",
+      "source_name": "Golf Monthly",
+      "source_url": "https://www.golfmonthly.com/news/tiger-woods-to-design-new-northern-ireland-links-course",
+      "original_title": "Tiger Woods To Make History With Northern Ireland's First New Links Course In A Century",
+      "korean_title": "타이거 우즈 TGR 디자인, 북아일랜드에 3,000만 파운드 링크스 코스 건설… 유럽 첫 설계 프로젝트",
+      "summary": "타이거 우즈가 이끄는 코스 설계사 TGR 디자인이 11월 19일 북아일랜드 코즈웨이 코스트에 3,000만 파운드 규모로 조성되는 '벨라레나 골프 링크스(Bellarena Golf Links)' 설계 계약을 공식 발표했습니다. 디 오픈 개최지 로열 포트러시에서 약 20마일 떨어진 이 프로젝트는 북아일랜드에서 100여 년 만에 신설되는 첫 챔피언십 링크스 코스이자 타이거 우즈의 유럽 첫 코스 설계입니다. 현지 럭셔리 호스피탈리티 기업 갈곰 컬렉션과 미국 리조트 개발사 리프 데스티네이션스가 합작해 2027년 착공, 2029년 개장을 목표로 18홀 코스와 드라이빙 레인지·클럽하우스·골프 롯지를 함께 짓습니다.",
+      "pm_insights": "타이거 우즈의 브랜드 파워가 결합된 유럽 럭셔리 신규 리조트 개발은 실제 코스 개장 전부터 글로벌 골프 팬들의 높은 관심을 끌며 시뮬레이터용 가상 코스 콘텐츠 수요로 직결됩니다. 유명 신설 리조트·코스 설계사와 초기에 3D LiDAR 스캔 및 공식 라이선스 제휴를 맺어 개장 전 프리뷰 라운드 콘텐츠를 독점 제공하면 프리미엄 구독자 유입에 효과적입니다.",
+      "english_title": "Tiger Woods to Design £30 Million Links Golf Course in Northern Ireland",
+      "summary_en": "Tiger Woods' course design firm, TGR Design, announced on November 19 that it will design Bellarena Golf Links on Northern Ireland's Causeway Coast. Backed by a £30 million investment from hospitality group Galgorm Collection and U.S. firm Reef Destinations, it is Woods' first course project in Europe. It will also be the first new championship links course built in Northern Ireland in over 100 years, located about 20 miles from Royal Portrush. Builders plan to start work in 2027 and open the course, driving range, clubhouse, and lodges in 2029.",
+      "pm_insights_en": "High-profile resort courses backed by Tiger Woods generate huge excitement years before they open. Simulator makers can partner early with new flagship resorts to scan and release virtual preview courses, giving subscribers an exclusive reason to play indoors.",
+      "tags": [
+        "Tiger Woods",
+        "TGR Design",
+        "Golf Development",
+        "Northern Ireland",
+        "Golf Business"
+      ]
+    },
+    {
+      "id": "2026-11-21-macro-03",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 8,
+      "published_date": "2026-11-20",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/nov/20/rush-stockpile-emergency-supplies-sends-british-retail-sales-soaring",
+      "original_title": "Household rush to stockpile emergency supplies sends British retail sales soaring",
+      "korean_title": "영국 10월 소매판매 0.7% 깜짝 반등… 정부 '72시간 비상 비축' 캠페인에 식료품 사재기 급증",
+      "summary": "영국 통계청(ONS)이 11월 20일 발표한 10월 영국 소매판매량이 전월 대비 0.7% 증가하며 보합세를 점친 시장 예상을 크게 웃돌았습니다. 9월 0.6% 감소에서 반등한 배경에는 이상기후·사이버 장애 등에 대비해 가구당 72시간 치 식량과 식수를 비축하라는 영국 정부의 '비 레디(Be Ready)' 캠페인이 있었습니다. 이에 따라 통조림과 멸균우유 등 생필품 구매가 몰리며 슈퍼마켓 등 식료품점 판매량이 전월 대비 0.8% 늘어 지난 4월 이후 가장 빠른 증가세를 보였습니다.",
+      "pm_insights": "영국 소매 지표의 표면적 반등이 레저·비필수 소비 회복이 아니라 생필품 비상 비축 수요에 따른 착시라는 점을 구분해 읽어야 합니다. 영국·유럽 지역 B2C 홈 시뮬레이터 마케팅에서는 단기 지표 반등에 과도하게 낙관하기보다 실속형 보급 모델과 무이자 할부 프로모션 중심으로 보수적 수요 관리에 나서는 편이 안전합니다.",
+      "english_title": "Emergency Supply Stockpiling Drives Unexpected 0.7% Jump in UK Retail Sales",
+      "summary_en": "Official data from the UK Office for National Statistics on November 20 showed British retail sales volume rose 0.7% in October. The rebound followed a 0.6% drop in September and beat economists' forecasts for flat sales. The surprise rise came after the UK government's 'Be Ready' campaign urged households to keep 72 hours of emergency food and water on hand for severe weather or cyber outages. Food store sales climbed 0.8% month over month, their fastest pace since April, led by tinned food and long-life milk.",
+      "pm_insights_en": "This UK retail rebound reflects emergency grocery buying rather than stronger spending on hobbies or leisure gear. Consumer golf tech brands targeting the UK should stay cautious and lean on affordable entry models or monthly payment plans.",
+      "tags": [
+        "UK Economy",
+        "Retail Sales",
+        "ONS",
+        "Consumer Behavior",
+        "Macro Economy"
+      ]
+    },
+    {
+      "id": "2026-11-21-sci-01",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-11-20",
+      "source_name": "Rice University",
+      "source_url": "https://news.rice.edu/news/2026/rice-breakthrough-research-uses-visible-light-turn-carbon-dioxide-valuable-industrial",
+      "original_title": "Rice breakthrough research uses visible light to turn carbon dioxide into valuable industrial fuel ingredient",
+      "korean_title": "라이스대 연구진, 상온·가시광선만으로 이산화탄소를 산업용 연료 원료로 전환하는 촉매 개발",
+      "summary": "미국 라이스대학교 나오미 할라스·피터 노르들랜더 교수 연구진이 미국국립과학원회보(PNAS)에 발표한 연구에서 초고온 열에너지 없이 상온의 가시광선만으로 이산화탄소(CO2)를 일산화탄소와 산소로 분해하는 촉매 시스템을 입증했습니다. 연구진은 빛을 흡수하는 구리 나노입자에 '산소 스펀지' 역할을 하는 산화세륨과 루테늄 반응 부위를 결합해, 분리된 산소가 일산화탄소와 다시 결합하지 못하도록 결정 구조 안에 가두는 데 성공했습니다. 기존 산업 공정이 700~1,500도의 극한 고온을 필요로 했던 것과 달리 저에너지·모듈형 광반응기로 확장할 수 있어 친환경 연료·화학 제조의 비용 장벽을 낮출 기술로 평가받습니다.",
+      "pm_insights": "고온 대형 설비가 필수였던 탄소 전환 공정이 상온·광촉매 기반의 모듈형 장치로 전환되면 분산형 친환경 연료 생산과 탄소 포집 사업의 경제성이 크게 달라집니다. ESG 규제와 전력·열에너지 비용 압박이 큰 제조·소재·에너지 분야 기술 팀은 향후 광촉매 리액터 상용화와 탄소 크레딧 연계 사업 모델을 주목할 필요가 있습니다.",
+      "english_title": "Rice University Scientists Turn Carbon Dioxide Into Fuel Ingredient Using Visible Light",
+      "summary_en": "Researchers at Rice University announced on November 20 a new catalyst system that splits carbon dioxide into carbon monoxide (a key fuel ingredient) and oxygen using visible light at room temperature. Published in the journal PNAS, the method combines light-absorbing copper nanoparticles, ruthenium sites, and cerium oxide. The cerium oxide acts like an 'oxygen sponge' that traps freed oxygen so it does not recombine with carbon monoxide. Because normal industrial plants need extreme heat of 700 to 1,500 degrees Celsius, this room-temperature design could cut energy costs for clean chemical production.",
+      "pm_insights_en": "Replacing giant high-heat furnaces with smaller light-powered reactors could make carbon recycling much cheaper and easier to scale. Product and strategy teams in energy, manufacturing, and climate tech should track how modular photoreactors lower green fuel costs.",
+      "tags": [
+        "Rice University",
+        "PNAS",
+        "Carbon Capture",
+        "Clean Energy",
+        "Chemistry"
+      ]
+    },
+    {
+      "id": "2026-11-21-golf-05",
+      "category": "Golf & Sports Tech",
+      "importance_score": 7,
+      "published_date": "2026-11-18",
+      "source_name": "Front Office Sports",
+      "source_url": "https://frontofficesports.com/article/lpga-working-with-pga-tour-networks-for-better-tv-windows/",
+      "original_title": "Key to LPGA Growth in 2027: Following the PGA Tour",
+      "korean_title": "LPGA 2027년 성장 승부수는 'PGA 투어 직후 편성'… CBS·NBC 주말 지상파 슬롯 2배 확대",
+      "summary": "크레이그 케슬러 LPGA 커미셔너가 11월 18일 프론트 오피스 스포츠를 통해 2027년 시즌 시청률과 상업적 성장을 끌어올릴 핵심 전략으로 PGA 투어 중계 직후 편성 확대를 제시했습니다. LPGA는 내년 CBS와 NBC에서 PGA 투어 경기 바로 뒤에 이어지는 주말 지상파 중계 슬롯을 최소 8회로 전년 대비 2배 늘렸으며, PGA 투어와 연계된 전체 주말 중계 시간도 50% 확대합니다. PGA 투어의 7억 달러 규모 미디어 계약 구조 안에서 케이블 단독 편성의 한계를 넘고 남성 골프 시청자 유입(리드인 효과)을 극대화해 스폰서십 가치를 높이려는 행보입니다.",
+      "pm_insights": "LPGA가 주말 지상파 노출을 두 배로 늘리며 여성 골프 팬덤과 시청 접점이 확대되는 흐름은, 여성 실내 골프 리그(WTGL) 출범과 맞물려 여성 골퍼층의 기술·콘텐츠 소비 확대로 이어질 가능성이 큽니다. 시뮬레이터 서비스에서도 여성 골퍼 맞춤형 티 박스 설정, LPGA 인기 코스·선수 챌린지 이벤트, 소셜 그룹 플레이 UX를 선제적으로 강화할 기회입니다.",
+      "english_title": "LPGA Doubles Major Weekend TV Slots for 2027 by Following PGA Tour Broadcasts",
+      "summary_en": "LPGA Commissioner Craig Kessler shared a new TV growth plan for 2027 on November 18, focused on airing LPGA events right after PGA Tour broadcasts. For next season, the LPGA secured at least eight weekend slots on major networks CBS and NBC directly following men's golf coverage—double the number from this year. Overall weekend coverage linked to PGA Tour windows will grow by 50%. By keeping viewers tuned in after PGA events, the LPGA aims to reach far more fans than cable-only broadcasts allow.",
+      "pm_insights_en": "Greater network TV reach for women's golf, alongside new indoor leagues like WTGL, should bring more women into off-course and simulator golf. Product teams can capture this growth with tailored tee setups, LPGA-themed virtual challenges, and social group play modes.",
+      "tags": [
+        "LPGA",
+        "PGA Tour",
+        "Sports Media",
+        "Broadcast Rights",
+        "Golf Business"
+      ]
+    },
+    {
+      "id": "2026-11-21-sci-02",
+      "category": "Science & Research",
+      "importance_score": 7,
+      "published_date": "2026-11-18",
+      "source_name": "ScienceDaily",
+      "source_url": "http://www.sciencedaily.com/releases/2026/11/261116023403.htm",
+      "original_title": "More than a billion years of Earth's history vanished. Scientists may finally know why",
+      "korean_title": "지구 지질사 '사라진 10억 년' 수수께끼 풀리나… 네이처 논문, 맨틀 대류에 의한 대륙 침식 규명",
+      "summary": "호주 울런공대학교 연구진이 국제학술지 네이처(Nature)에 발표한 연구에서 그랜드 캐니언 등 전 세계 지층에서 최대 10억 년 이상의 암석 기록이 사라진 '대부정합(Great Unconformity)' 현상의 원인을 제시했습니다. 연구진이 대규모 컴퓨터 시뮬레이션으로 지구 내부 운동을 재현한 결과, 맨틀 속 뜨거운 암석의 느린 대류가 수억 년에 걸쳐 대륙 전체를 서서히 들어 올렸다가 가라앉히면서 대규모 침식을 유발한 것으로 나타났습니다. 이번 연구는 빙하기나 단일 지각 변동만으로는 설명되지 않던 지구 표층의 거대 공백을 지구 심부 동역학 모델로 통합 설명했다는 의의가 있습니다.",
+      "pm_insights": "관측 데이터가 영구히 유실된 영역을 고해상도 물리 시뮬레이션 모델로 복원·검증하는 연구 방식은 지구과학을 넘어 산업용 디지털 트윈과 예측 모델링 전반으로 확산되고 있습니다. 희소 데이터나 결측 구간이 잦은 물리·환경·센서 기반 제품에서도 단순 통계 보간을 넘어 물리 법칙 기반 시뮬레이션 모델을 결합하면 예측 정확도를 크게 높일 수 있습니다.",
+      "english_title": "Nature Study Explains Why Over a Billion Years of Earth's Rock History Vanished",
+      "summary_en": "Researchers from the University of Wollongong published a study in the journal Nature explaining the 'Great Unconformity'—a mysterious gap of over a billion years missing from Earth's rock layers in places like the Grand Canyon. Using large computer simulations, the team showed that slow heat-driven movements of hot rock deep inside Earth's mantle gently lifted and lowered whole continents over hundreds of millions of years. That steady lifting exposed ancient rock to heavy erosion, erasing huge chapters of geological history.",
+      "pm_insights_en": "Using physics-based computer simulations to explain gaps in physical records mirrors the rise of digital twins across engineering and data science. Teams building sensor or modeling software can improve accuracy by combining real-world readings with physics simulations when data is incomplete.",
+      "tags": [
+        "Nature",
+        "Geology",
+        "Earth Science",
+        "University of Wollongong",
+        "Simulation"
+      ]
+    }
+  ]
+}

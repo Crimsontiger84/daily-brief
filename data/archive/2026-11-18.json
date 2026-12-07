@@ -1,0 +1,227 @@
+{
+  "updated_at": "2026-11-18T19:05:00+09:00",
+  "executive_summary": "AI 에이전트 및 LLM 분야에서는 오픈AI가 전문 업무용 'GPT-6.2 아스트라(Astra)'와 일상 에이전트용 'GPT-6.2 솔(Sol)'을 출시하며 토큰 단가를 20% 인하했고, 구글은 전화 예약과 결제를 대신 처리하는 '제미나이 태스크(Gemini Tasks)'를 한국·미국 등 6개국에 무료로 공개하며 생활 밀착형 에이전트 경쟁에 불을 지폈습니다. 골프 및 스포츠 테크 업계에서는 TGL·WTGL을 운영하는 투모로우 스포츠(TMRW Sports) CTO가 미셸 위 웨스트의 웨지샷 백스핀 논란에 대해 시뮬레이터 데이터는 정확했다고 정면 반박했으며, 미국 내 코스 골프 인구가 역대 최고치인 3,080만 명을 돌파해 티타임 부족에 따른 실내 골프 수요 확대가 기대됩니다. 거시경제에서는 알베르토 무살렘 세인트루이스 연은 총재가 내년 봄까지 여러 차례의 추가 금리 인상이 필요하다고 경고하고 엔비디아가 중국향 H200 칩 판매를 전면 중단한 가운데, 한국은 AI 반도체 호황에 힘입어 사상 최초 연간 수출 1조 달러 달성을 눈앞에 두고 있습니다.",
+  "executive_summary_en": "In AI news, OpenAI launched its new GPT-6.2 Astra and Sol models and cut token prices by 20%. At the same time, Google made its Gemini Tasks agent free in six countries so users can book appointments and make payments automatically. In golf tech, TGL's tech chief defended the accuracy of the league's simulator after pro golfer Michelle Wie West questioned a wedge shot reading. Also, a record 30.8 million Americans played golf on a course this year, making tee times harder to book and boosting interest in indoor golf. In the economy, St. Louis Fed President Alberto Musalem warned that several U.S. interest rate hikes are needed by spring, while strong AI chip sales pushed South Korea close to a record $1 trillion in yearly exports.",
+  "articles": [
+    {
+      "id": "2026-11-18-ai-01",
+      "category": "AI Agents & LLM",
+      "importance_score": 10,
+      "published_date": "2026-11-17",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "original_title": "Introducing GPT-6.2 Astra and Sol",
+      "korean_title": "오픈AI, 차세대 주력 모델 'GPT-6.2 아스트라·솔' 전격 출시… 멀티스텝 에이전트 성능 높이고 API 가격 20% 인하",
+      "summary": "오픈AI가 고난도 전문 업무·코딩·과학 연구에 특화된 플래그십 모델 'GPT-6.2 아스트라(Astra)'와 일상 업무 및 고빈도 에이전트 워크플로에 최적화된 경량 모델 'GPT-6.2 솔(Sol)'을 출시했습니다. GPT-6.2 아스트라는 다단계 실무 벤치마크인 '에이전츠 라스트 이그잼(Agents' Last Exam)'에서 이전 세대 대비 5.2점 높은 최고점을 기록하고 장기 프로젝트 평가(GDPval v2)에서 출력 토큰 사용량을 22% 줄였습니다. 표준 API 가격은 백만 입력 토큰당 8달러, 출력 토큰당 40달러로 기존 대비 20% 인하되었으며, 캐시 입력은 60% 낮춘 0.40달러로 책정되었습니다.",
+      "pm_insights": "프론티어 모델의 다단계 에이전트 정확도가 크게 향상되면서도 토큰당 비용과 출력 토큰 소모량이 동시에 줄어들어 상용 서비스의 AI 운영 원가(COGS) 부담이 한층 낮아졌습니다. 시뮬레이터 내 실시간 보이스 캐디와 일반 상담에는 저비용 'GPT-6.2 솔'을, 정밀 스윙 생체역학 리포트 생성과 매장 매출 분석 에이전트에는 'GPT-6.2 아스트라'를 혼합 배치하는 모델 라우팅 설계를 즉시 검토해야 합니다.",
+      "english_title": "OpenAI Launches GPT-6.2 Astra and Sol Models With Lower Prices for AI Agents",
+      "summary_en": "OpenAI released two new AI models called GPT-6.2 Astra and GPT-6.2 Sol. Astra handles hard jobs like software coding and science research, while Sol runs everyday tasks and fast AI agents. On the Agents' Last Exam test, Astra beat the older GPT-6 model by 5.2 points and used 22% fewer output words on long projects. OpenAI also cut Astra's standard API price by 20% to $8 per million input tokens and $40 per million output tokens.",
+      "pm_insights_en": "Top AI models are now smarter at multi-step tasks and cost much less to run. We should use the cheaper Sol model for live voice caddies and save the powerful Astra model for deep swing reports and store data analysis.",
+      "tags": [
+        "OpenAI",
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
+        "AI Agents",
+        "API Pricing"
+      ]
+    },
+    {
+      "id": "2026-11-18-golf-01",
+      "category": "Golf & Sports Tech",
+      "importance_score": 10,
+      "published_date": "2026-11-17",
+      "source_name": "Front Office Sports",
+      "source_url": "https://frontofficesports.com/tgl-exec-calls-criticism-of-simulator-technology-invalid/",
+      "original_title": "TGL Exec Calls Criticism of Simulator Technology 'Invalid'",
+      "korean_title": "TGL 기술총괄(CTO), 여자 스크린골프 리그 WTGL 개막전 미셸 위 웨스트 샷 판독 논란에 \"시뮬레이터 데이터는 정확\" 반박",
+      "summary": "TGL 및 여자 리그 WTGL의 모회사 투모로우 스포츠(TMRW Sports)의 앤드루 매컬리 최고기술책임자(CTO)가 최근 불거진 시뮬레이터 샷 추적 정확도 비판을 '근거 없는 주장'이라며 일축했습니다. 앞서 지난 11월 8일 소파이 센터에서 열린 WTGL 개막전에서 미셸 위 웨스트가 98야드 웨지샷 직후 공이 강하게 백스핀을 먹자 \"스핀이 많이 걸린 샷이 아니었다\"며 의문을 제기해 소셜미디어에서 시뮬레이터 신뢰성 논란이 일었습니다. 매컬리 CTO는 경기 후 엔지니어들이 미셸 위 웨스트와 함께 런치 데이터를 전수 감사한 결과 모든 추적 데이터가 정확했으며, 잔디 구장에서 실내 시뮬레이터로 전환할 때 선수들이 겪는 자연스러운 적응 과정이라고 설명했습니다.",
+      "pm_insights": "투어 프로 선수의 사소한 체감 괴리 발언 하나가 대중에게 '시뮬레이터 웨지 스핀은 부정확하다'는 선입견을 확산시킬 수 있음을 보여주는 대표적 사례입니다. 상업용 및 홈 시뮬레이터 UI에서 숏게임·웨지샷 직후 단순 결과 화면만 보여줄 것이 아니라, 볼의 딤플 회전수·발사각·마찰 조건이 왜 해당 런과 백스핀을 만들었는지 카메라 슬로모션과 물리 지표를 즉시 오버레이해 주는 '데이터 투명성 카드'를 제공해야 유저 신뢰를 지킬 수 있습니다.",
+      "english_title": "TGL Tech Chief Defends Simulator Accuracy After Michelle Wie West Shot Debate",
+      "summary_en": "TMRW Sports Chief Technology Officer Andrew Macaulay said recent online complaints about TGL and WTGL simulator technology are not valid. During the first WTGL match on November 8, golf star Michelle Wie West questioned why her 98-yard wedge shot spun sharply backward on the virtual green. Macaulay said league engineers checked all launch monitor numbers with Wie West after the match and confirmed the tracking data was completely accurate. Wie West also noted that indoor simulator golf has a natural learning curve compared to outdoor grass golf.",
+      "pm_insights_en": "When players feel a virtual shot does not match their expectations, they quickly blame the simulator. Our simulator screen should clearly show slow-motion impact replays and spin numbers right after wedge shots so players trust the ball flight.",
+      "tags": [
+        "TGL",
+        "WTGL",
+        "TMRW Sports",
+        "Michelle Wie West",
+        "Golf Simulator Accuracy"
+      ]
+    },
+    {
+      "id": "2026-11-18-ai-02",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-11-17",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
+      "original_title": "Google expands access to Gemini Tasks, which can help with calls, purchases",
+      "korean_title": "구글, 매장 전화 예약·결제 대행하는 자율 에이전트 '제미나이 태스크' 한국·미국 등 6개국 무료 확대",
+      "summary": "구글이 기존 '제미나이 스파크'로 테스트하던 개인용 자율 AI 에이전트를 '제미나이 태스크(Gemini Tasks)'로 개편하고 한국, 미국, 일본, 캐나다, 호주, 인도 등 6개국 성인 사용자에게 무료 배포하기 시작했습니다. '제미나이 4 하이드로젠(Hydrogen)' 모델로 구동되는 이 서비스는 앱 내 토글을 '채팅'에서 '태스크'로 전환하면 작동하며, 매장에 직접 전화를 걸어 예약을 잡거나 사용자가 설정한 한도 내에서 구글 페이(에이전트 결제 프로토콜)로 결제를 완료하는 등 다단계 비서 업무를 대행합니다. 다만 실제 매장 전화 발신 및 자동 결제 등 일부 고급 기능은 미국 사용자에게 우선 제공됩니다.",
+      "pm_insights": "수억 명의 스마트폰 사용자가 무료 AI 에이전트에게 '스크린골프장 빈 타석 전화해서 예약하고 결제해 줘'라고 명령하는 에이전트 상거래(Agentic Commerce) 시대가 본격 개막했습니다. 자사 시뮬레이터 예약 앱과 매장 전화 시스템이 구글 제미나이 태스크의 음성 예약 통화 및 에이전트 결제 프로토콜(Agent Payments Protocol) 요청을 매끄럽게 수신·처리할 수 있도록 매장 예약 API와 AI 음성 응대 연동을 서둘러야 합니다.",
+      "english_title": "Google Rolls Out Free Gemini Tasks Agent to Handle Phone Calls and Purchases",
+      "summary_en": "Google expanded its personal AI agent, now called Gemini Tasks, for free to adult users in the U.S., South Korea, Japan, Canada, Australia, and India. Powered by the Gemini 4 Hydrogen model, the tool lets users switch from simple chatting to automated multi-step work. Gemini Tasks can call local businesses to book appointments, log into websites with user permission, and buy items using Google Pay within set spending limits. Advanced features like automated phone calls and payments are launching first in the U.S.",
+      "pm_insights_en": "Millions of consumers now have a free Google AI agent that can call stores to book times and pay automatically. We should update our simulator booking systems so AI assistants like Gemini Tasks can easily check open bays, book sessions, and process payments.",
+      "tags": [
+        "Google",
+        "Gemini Tasks",
+        "Gemini 4 Hydrogen",
+        "Agentic Commerce",
+        "Google Pay"
+      ]
+    },
+    {
+      "id": "2026-11-18-ai-03",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-11-17",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
+      "original_title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
+      "korean_title": "앤트로픽 상장(IPO) 증권신고서 공개… 아마존 14.7%·구글 13.7% 등 양대 클라우드 기업이 지분 28.4% 보유",
+      "summary": "나스닥 상장(티커 ANT)을 앞둔 AI 기업 앤트로픽(Anthropic)의 공시 자료에 따르면, 기업공개(IPO)와 동시 사모 발행 이후 아마존과 구글이 합산 28.4%(약 30%)의 지분을 보유하게 됩니다. 아마존은 보유 전환사채 중 일부만 전환해 14.7% 지분을 확보하며(전량 전환 시 23.8%에 달하나 지분 상한 유지), 구글은 전환사채 전환과 100억 달러 규모 사모 참여를 통해 13.7%를 보유합니다. 두 빅테크 기업 모두 의결권이 없는 특수 주식(Class N) 형태로 지분을 보유해 앤트로픽 공동창업자들과 이사회가 경영 의결권을 유지하게 됩니다.",
+      "pm_insights": "앤트로픽이 상장 이후에도 아마존(AWS)과 구글(GCP) 양대 클라우드 진영의 핵심 전략 파트너 지위를 굳히면서, 클로드(Claude) 모델은 특정 클라우드에 종속되지 않는 멀티클라우드 표준 엔터프라이즈 LLM으로 자리매김했습니다. 글로벌 시뮬레이터 클라우드 인프라(AWS·GCP)를 운영할 때 클로드와 GPT 모델을 병행 활용할 수 있도록 추상화된 게이트웨이 아키텍처를 유지하면 가격 협상력과 서비스 안정성을 모두 확보할 수 있습니다.",
+      "english_title": "Amazon and Google Will Own Nearly 30% of Anthropic After Its Upcoming IPO",
+      "summary_en": "New public filings show that cloud giants Amazon and Google will together own 28.4% of AI company Anthropic after its Nasdaq stock market launch. Amazon is converting part of its loans into a 14.7% stake, while Google will hold 13.7% after investing billions more in a private stock sale. Both companies will hold special non-voting shares, allowing Anthropic's founders to keep control over company decisions. At the same time, Amazon and Google remain Anthropic's main cloud computing partners and biggest investors.",
+      "pm_insights_en": "Because both Amazon and Google hold huge stakes in Anthropic, Claude models will stay deeply built into both AWS and Google Cloud. By designing our cloud software to work smoothly across multiple AI providers, we can avoid vendor lock-in and keep cloud costs low.",
+      "tags": [
+        "Anthropic",
+        "IPO",
+        "Amazon",
+        "Google",
+        "Cloud AI"
+      ]
+    },
+    {
+      "id": "2026-11-18-golf-02",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-11-17",
+      "source_name": "Golf Digest",
+      "source_url": "https://www.golfdigest.com/story/still-having-trouble-getting-tee-times-at-the-local-course-even-on-weekdays",
+      "original_title": "Still having trouble getting tee times at the local course even on weekdays?",
+      "korean_title": "미국 골프장 코스 라운드 인구 3,080만 명으로 사상 최고치 경신… 골프장 수는 2,000곳 이상 줄어 평일 티타임 대란",
+      "summary": "미국골프재단(NGF)의 최신 집계 결과 2026년 미국 내 실제 골프 코스(Green-grass) 라운드 인구가 3,080만 명을 기록하며 타이거 우즈 전성기였던 2003년의 종전 최고 기록(3,060만 명)을 23년 만에 갈아치웠습니다. 미국 코스 골퍼 수는 전년 대비 170만 명 늘어났고 팬데믹 이전인 2019년과 비교하면 650만 명(27%)이나 급증했습니다. 반면 미국 내 골프장 수는 2003년 정점 대비 2,000곳 이상 감소한 상태여서, 주말뿐 아니라 평일에도 지역 골프장 티타임을 예약하기가 극도로 어려운 구조적 공급 부족 현상이 심화되고 있습니다.",
+      "pm_insights": "미국 내 야외 골프 인구가 역대 최다인 3,080만 명에 달한 반면 실제 골프장 수는 2,000곳 이상 줄어든 '티타임 병목 현상'은 미국 실내 시뮬레이터 및 홈 런치 모니터 시장의 가장 확실한 성장 동력입니다. 북미 마케팅과 제품 포지셔닝에서 '부킹 전쟁 없이 평일 저녁 1시간 만에 즐기는 유명 코스 라운드'를 핵심 가치로 내세우고, 야외 골프장 클럽하우스 내 유휴 공간에 시뮬레이터 타석을 설치하는 하이브리드 B2B 영업을 강화해야 합니다.",
+      "english_title": "Record 30.8 Million Americans Played Golf Courses in 2026, Creating a Tee Time Shortage",
+      "summary_en": "New data from the National Golf Foundation shows a record 30.8 million Americans played golf on a real course in 2026, beating the old record of 30.6 million set in 2003. On-course golf participation grew by 1.7 million players over the past year and is up 27% since 2019. However, the U.S. now has over 2,000 fewer golf courses than it did in 2003. This huge gap between player demand and course supply makes booking a tee time tough even on weekdays.",
+      "pm_insights_en": "When 30.8 million golfers compete for fewer outdoor tee times, millions of players look for indoor alternatives. We should market our simulators and home launch monitors as the easiest way to play top courses anytime without fighting for tee times.",
+      "tags": [
+        "National Golf Foundation",
+        "Golf Participation",
+        "Tee Time Shortage",
+        "Indoor Golf Demand",
+        "Golf Digest"
+      ]
+    },
+    {
+      "id": "2026-11-18-macro-01",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-11-17",
+      "source_name": "Federal Reserve Bank of St. Louis",
+      "source_url": "https://www.stlouisfed.org/from-the-president/speeches-and-remarks/2026/remarks-on-the-us-economy-and-monetary-policy",
+      "original_title": "Remarks on the U.S. Economy and Monetary Policy",
+      "korean_title": "무살렘 세인트루이스 연은 총재 \"현재 금리는 여전히 완화적… 내년 봄까지 여러 차례 추가 금리 인상 필요\"",
+      "summary": "알베르토 무살렘 세인트루이스 연방준비은행 총재가 11월 17일 아르헨티나 중앙은행 콘퍼런스 기조연설에서 미국의 물가상승률이 3%를 웃돌며 연준 목표치(2%)를 크게 상회하고 있어 내년 봄까지 여러 차례의 추가 금리 인상이 필요하다고 밝혔습니다. 무살렘 총재는 현재 3.75~4.00% 수준인 기준금리가 물가를 반영한 실질 정책금리 기준으로는 1.0~1.5% 하단에 머물러 있어 경기를 억제하기보다 오히려 완화적인 역할을 하고 있다고 진단했습니다. 그는 AI 인프라 및 데이터센터 투자 등 강력한 수요 압력 속에서 인플레이션을 적시에 잡으려면 내년 봄까지 실질 정책금리를 2.0~2.5% 수준으로 약 1%포인트 더 끌어올려야 한다고 강조했습니다.",
+      "pm_insights": "연준 인사들이 연이어 실질금리 1%포인트 추가 인상(0.25%p씩 최대 4회 인상 수준) 필요성을 언급하면서 2027년 상반기까지 미국의 고금리 환경이 한층 강화될 전망입니다. 고가 홈 시뮬레이터 패키지와 상업용 매장 장비 판매 시 고금리 할부 저항을 낮추기 위해 하드웨어 초기 구매가를 낮추고 소프트웨어·코스 구독 비중을 높이는 'HaaS(Hardware-as-a-Service) 렌탈·구독 결합 모델'을 북미 주력 요금제로 확대해야 합니다.",
+      "english_title": "St. Louis Fed President Alberto Musalem Says Several U.S. Rate Hikes Are Needed by Spring",
+      "summary_en": "St. Louis Federal Reserve President Alberto Musalem warned in a speech on November 17 that U.S. inflation remains too high above the Fed's 2% goal. He said the current interest rate range of 3.75% to 4.00% is still too low to cool down strong economic demand driven by heavy AI data center spending. Musalem argued that the inflation-adjusted policy rate needs to rise by about 1 percentage point to reach 2% to 2.5% by spring 2027. This means the Fed will likely need several quarter-point interest rate hikes over the coming months.",
+      "pm_insights_en": "Several more U.S. interest rate hikes by spring will make loans for expensive golf equipment much costlier for buyers. We should offer lower upfront hardware prices paired with monthly software subscriptions so U.S. customers can afford simulators without taking out high-interest loans.",
+      "tags": [
+        "Alberto Musalem",
+        "St. Louis Fed",
+        "Interest Rate Hikes",
+        "US Inflation",
+        "Monetary Policy"
+      ]
+    },
+    {
+      "id": "2026-11-18-macro-02",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-11-17",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/",
+      "original_title": "Nvidia is abandoning China after Jensen Huang's ouster",
+      "korean_title": "엔비디아, 젠슨 황 사임 직후 중국향 H200 AI 칩 판매 전면 중단 선언… 미 수출통제 우회로 및 25% 관세 합의 폐기",
+      "summary": "엔비디아의 임시 CEO를 맡은 콜레트 크레스 최고재무책임자(CFO)가 2027 회계연도 3분기 실적 발표에서 중국 시장에 대한 H200 AI 가속기 판매와 출하를 전면 중단한다고 발표했습니다. 이는 앞서 사임한 젠슨 황 전 CEO가 트럼프 행정부와 합의했던 '미국 경유 및 25% 관세 납부 조건부 중국 수출' 방식을 완전히 폐기하는 결정으로, 해외 데이터센터를 통한 중국 고객의 미국산 첨단 칩 원격 접속까지 차단한 미국의 신규 수출통제 강화 조치에 따른 것입니다. 직전 분기 중국향 H200 매출은 약 24억 달러 규모였으나, 크레스 임시 CEO는 차세대 '베라 루빈(Vera Rubin)' 아키텍처에 대한 글로벌 대기 수요가 막대해 전체 실적 성장세에는 영향이 없다고 밝혔습니다.",
+      "pm_insights": "미국의 대중국 AI 반도체 수출 통제가 물리적 칩 수출뿐 아니라 해외 데이터센터 원격 연산 접속까지 차단하는 수준으로 강화되면서 글로벌 AI 클라우드 인프라의 블록화가 가속화되고 있습니다. 아시아 및 글로벌 시장에서 AI 스윙 분석 클라우드를 운영할 때 미국산 GPU 클라우드 리전 규제 리스크를 점검하고, 고성능 클라우드 추론 대신 시뮬레이터 로컬 PC의 NPU·GPU에서 직접 구동되는 온디바이스(On-device) 비전 AI 비중을 높여야 합니다.",
+      "english_title": "Nvidia Halts All H200 AI Chip Sales to China Following New U.S. Export Rules",
+      "summary_en": "Nvidia interim CEO Colette Kress announced during the company's third-quarter earnings call that Nvidia is stopping all sales of its H200 AI chips to China. The move ends an earlier deal made by former CEO Jensen Huang and President Donald Trump that allowed Chinese sales if shipments passed through the U.S. with a 25% tariff. The policy shift follows strict new U.S. export rules that block foreign data centers from giving Chinese customers remote access to advanced American AI chips. Even though China H200 sales brought in $2.4 billion last quarter, Kress said huge global demand for next-generation chips will keep Nvidia's revenue strong.",
+      "pm_insights_en": "Strict U.S. rules on AI chips and cloud access are splitting global tech supply chains. To avoid cloud service limits in overseas markets, we should run more of our AI swing vision models directly on local simulator computers instead of relying only on remote cloud servers.",
+      "tags": [
+        "Nvidia",
+        "Colette Kress",
+        "US Export Controls",
+        "H200 Chips",
+        "Semiconductor Trade"
+      ]
+    },
+    {
+      "id": "2026-11-18-ai-04",
+      "category": "AI Agents & LLM",
+      "importance_score": 8,
+      "published_date": "2026-11-17",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
+      "original_title": "Model ML raises $250M to automate investment banking grunt work",
+      "korean_title": "금융·컨설팅 실무 자동화 AI 에이전트 스타트업 '모델 ML', 기업가치 15억 달러에 2억 5,000만 달러 시리즈 B 투자 유치",
+      "summary": "영국 런던 기반의 핀테크 AI 스타트업 모델 ML(Model ML)이 제너럴 애틀랜틱과 QED 인베스터스 공동 주도로 2억 5,000만 달러 규모의 시리즈 B 투자를 유치하며 기업가치 15억 달러(유니콘)를 인정받았습니다. 누적 투자금 3억 5,000만 달러를 확보한 모델 ML은 투자은행(IB)과 경영 컨설팅 기업의 재무 모델링, 투자 제안서(피치덱) 작성, 실사 보고서 초안 작성 등 반복적인 문서·데이터 실무를 자동화하는 AI 에이전트를 공급합니다. 특히 별도의 외부 창이 아니라 현업 실무자가 매일 쓰는 엑셀(Excel)과 파워포인트 내부에 직접 통합되어 작동하는 것이 빠른 엔터프라이즈 확산의 비결로 꼽힙니다.",
+      "pm_insights": "기업용 AI 에이전트 시장에서 가장 큰 투자를 끌어내는 모델은 새로운 인터페이스를 강요하지 않고 기존 실무 도구(엑셀·PPT) 안에서 반복 작업을 완결해 주는 워크플로 밀착형 에이전트입니다. 골프 아카데미 프로와 피팅 스튜디오 매니저를 위한 B2B 솔루션을 설계할 때도, 레슨 프로가 별도 작업 없이도 기존 시뮬레이터 화면에서 회원별 월간 교정 리포트와 연습 처방전이 자동 생성·발송되도록 업무 자동화 에이전트를 내장해야 합니다.",
+      "english_title": "AI Startup Model ML Raises $250 Million at $1.5 Billion Value to Automate Finance Work",
+      "summary_en": "London-based AI startup Model ML raised $250 million in Series B funding led by General Atlantic and QED Investors, reaching a $1.5 billion valuation. The company builds AI agents that automate repetitive work for investment bankers and business consultants, bringing its total funding to $350 million. Model ML's agents work directly inside Microsoft Excel and PowerPoint to build financial models, prepare slide decks, and write research reports automatically.",
+      "pm_insights_en": "Business users love AI agents that work right inside their everyday software and eliminate boring paperwork. For golf coaches and store managers using our simulators, we should build AI tools that automatically create and send student lesson reports without extra typing.",
+      "tags": [
+        "Model ML",
+        "Enterprise AI Agents",
+        "Series B",
+        "Fintech AI",
+        "Workflow Automation"
+      ]
+    },
+    {
+      "id": "2026-11-18-golf-03",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-11-17",
+      "source_name": "MyGolfSpy",
+      "source_url": "https://mygolfspy.com/news-opinion/titleist-gts-hybrids-are-already-on-tour-heres-what-we-know/",
+      "original_title": "Titleist GTS Hybrids Are Already On Tour: Here's What We Know",
+      "korean_title": "타이틀리스트, 차세대 'GTS 하이브리드' 3종(GTS 1·2·3) PGA·LPGA 투어에 전격 투입… 힐·토우 무게추로 정밀 피팅 강화",
+      "summary": "타이틀리스트가 미국골프협회(USGA) 공인 클럽 리스트 등재 직후 PGA 투어 RSM 클래식과 LPGA 투어 CME 그룹 투어 챔피언십 현장에 차세대 'GTS 하이브리드' 라인업(GTS 1, GTS 2, GTS 3)을 동시 투입했습니다. 신제품은 고탄도 대형 헤드인 GTS 1, 18~27도의 폭넓은 로프트와 교환식 힐·토우 솔(바닥) 무게추를 갖춘 GTS 2, 그리고 가장 콤팩트한 헤드에 힐·토우 무게추를 적용한 상급자용 GTS 3의 3가지 모델로 구성됩니다. 타이틀리스트는 2026년 시즌 PGA 투어 내 하이브리드 사용률 48%로 2위 브랜드의 두 배가 넘는 압도적 1위를 기록한 바 있습니다.",
+      "pm_insights": "투어 사용률 48%에 달하는 타이틀리스트가 차세대 하이브리드 전 라인업에 세분화된 헤드 형상과 힐·토우 무게추 조정 기능을 도입하면서 롱게임 클럽 피팅의 중요성이 한층 커졌습니다. 런치 모니터의 클럽 피팅 및 롱게임 갭핑(Gapping) 분석 소프트웨어에서 하이브리드 무게추 위치 변화에 따른 좌우 구질 편차와 착탄각(Descent Angle) 변화를 정밀 비교해 주는 피팅 프리셋을 발 빠르게 업데이트해야 합니다.",
+      "english_title": "Titleist Debuts Three New GTS Hybrid Club Models on the PGA and LPGA Tours",
+      "summary_en": "Titleist rolled out its new GTS1, GTS2, and GTS3 hybrid clubs to pro players at the PGA Tour's RSM Classic and the LPGA's CME Group Tour Championship. The GTS1 offers the largest clubhead for high launch, the GTS2 covers wide lofts from 18 to 27 degrees with movable heel and toe weights, and the compact GTS3 targets skilled ball strikers. Titleist noted that its hybrids accounted for 48% of all hybrids used on the PGA Tour in 2026, more than double the next closest brand.",
+      "pm_insights_en": "As major club makers add movable heel and toe weights to hybrid clubs, golfers need better data to dial in their long-game shots. We should update our launch monitor fitting software so club fitters can easily compare how weight changes affect ball flight and landing angles.",
+      "tags": [
+        "Titleist",
+        "GTS Hybrids",
+        "Club Fitting",
+        "PGA Tour",
+        "MyGolfSpy"
+      ]
+    },
+    {
+      "id": "2026-11-18-macro-03",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 8,
+      "published_date": "2026-11-17",
+      "source_name": "The Korea Herald",
+      "source_url": "https://www.koreaherald.com/view.php?ud=20261117050508",
+      "original_title": "Korea set to achieve $1 tril. export milestone for 1st time",
+      "korean_title": "한국, AI 반도체 호황 힘입어 사상 최초 '연간 수출 1조 달러' 달성 초읽기… 세계 4번째 기록",
+      "summary": "한국의 올해 누적 수출액이 지난 11월 10일 기준 9,600억 달러를 돌파하며 이번 주 후반(11월 19~20일경) 사상 처음으로 연간 수출 1조 달러 고지를 넘어설 것으로 전망됩니다. 이로써 한국은 1995년 수출 1,000억 달러 달성 이후 31년 만에 미국, 중국, 독일에 이어 세계에서 네 번째로 연간 수출 1조 달러를 달성한 국가가 됩니다. 이번 기록은 글로벌 AI 슈퍼사이클에 따른 고대역폭메모리(HBM) 및 서버용 D램 등 반도체 수출 급증(전체 수출의 약 43%)이 주도했으나, 반도체 편중 심화와 대기업·중소기업 간 양극화, 대미 무역흑자 확대에 따른 통상 압박 우려도 함께 제기되고 있습니다.",
+      "pm_insights": "한국이 사상 첫 수출 1조 달러를 달성하며 거시 지표상 호황을 누리고 있으나 수출의 43%가 반도체에 집중되어 내수 체감 경기와의 괴리가 여전히 큽니다. 따라서 국내 스크린골프 시장은 단순 매장 수 확장보다 고급화·대형화 및 IT·수출 대기업 법인 수요 공략에 집중하고, K-테크 브랜드 위상이 높아진 기회를 활용해 북미·유럽 등 글로벌 B2C 런치 모니터 직판 수출 비중을 공격적으로 늘려야 합니다.",
+      "english_title": "South Korea Nears Historic $1 Trillion Annual Export Milestone Driven by AI Chips",
+      "summary_en": "South Korea is set to pass $1 trillion in yearly exports for the first time in history this week, after passing $960 billion on November 10. This makes South Korea only the fourth country in the world to reach $1 trillion in annual exports, joining the United States, China, and Germany. Booming global demand for AI memory chips and server parts drove the surge, with semiconductors making up about 43% of all Korean exports. However, economists warn that heavy reliance on computer chips leaves smaller local businesses behind and could bring new U.S. trade pressure.",
+      "pm_insights_en": "While AI chip exports are booming in South Korea, everyday local consumer spending remains uneven. We should tap into rich export companies for corporate golf sales at home while aggressively expanding our own launch monitor exports to the U.S. and Europe.",
+      "tags": [
+        "South Korea Exports",
+        "1 Trillion Milestone",
+        "AI Semiconductors",
+        "Trade Balance",
+        "Korea Economy"
+      ]
+    }
+  ]
+}

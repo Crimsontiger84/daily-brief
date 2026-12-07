@@ -7,6 +7,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>데일리 브리프 — 모닝 에디션</title>
   <meta name="description" content="골프·스포츠 테크, AI 에이전트, 한·미 거시경제, 과학·연구 매일 아침 편집부 브리핑" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="데일리 브리프" />
+  <meta property="og:title" content="데일리 브리프 — 모닝 에디션" />
+  <meta property="og:description" content="골프·스포츠 테크, AI 에이전트, 한·미 거시경제, 과학·연구 매일 아침 편집부 브리핑" />
+  <meta property="og:url" content="https://crimsontiger84.github.io/daily-brief/" />
+  <meta property="og:image" content="https://crimsontiger84.github.io/daily-brief/assets/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="alternate" type="application/rss+xml" title="데일리 브리프 RSS" href="./rss.xml" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23D9381E'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%23FFF'%3ED%3C/text%3E%3C/svg%3E" />
 
   <meta name="color-scheme" content="light dark" />
@@ -78,6 +89,25 @@
         </div>
       </div>
     </header>
+
+    <!-- 1-B. 지난 호 아카이브 날짜 선택 바 -->
+    <section id="archive-bar" class="archive-bar hidden" aria-label="지난 호 아카이브">
+      <div class="archive-bar-row">
+        <span id="archive-bar-label" class="archive-bar-label">호수 아카이브</span>
+        <div class="archive-nav-controls">
+          <button id="archive-prev-btn" type="button" class="archive-nav-btn" aria-label="이전 호 보기">‹ 이전</button>
+          <select id="archive-date-select" class="archive-date-select tabular-nums" aria-label="호수 날짜 선택"></select>
+          <button id="archive-next-btn" type="button" class="archive-nav-btn" aria-label="다음 호 보기">다음 ›</button>
+        </div>
+      </div>
+      <div id="archive-past-banner" class="archive-past-banner hidden" role="status" aria-live="polite">
+        <div class="archive-past-info">
+          <span id="archive-past-pill" class="archive-past-pill">지난 호</span>
+          <span id="archive-past-text" class="archive-past-text tabular-nums"></span>
+        </div>
+        <button id="archive-return-today-btn" type="button" class="archive-return-btn">오늘 브리핑 보기 →</button>
+      </div>
+    </section>
 
     <!-- 2. 카테고리 섹션 바 & 정렬·검색 (비고정, SPEC 5.5) -->
     <nav id="filter-bar" class="editorial-nav" aria-label="기사 필터 및 검색">
@@ -290,6 +320,9 @@
         <p id="footer-disclaimer-title" class="footer-disclaimer-title">출처 고지: 요약은 AI 생성, 원문 확인 필요</p>
         <p id="footer-disclaimer-body" class="footer-disclaimer-body">
           본 브리핑의 요약과 PM 시사점은 빠른 파악을 돕기 위해 AI로 작성되었습니다. 의사결정 시 반드시 각 기사의 원문 링크를 통해 정확한 사실과 수치를 확인하시기 바랍니다.
+        </p>
+        <p class="footer-crosslink">
+          <a id="footer-sister-link" href="https://crimsontiger84.github.io/golf-monthly-2026/" target="_blank" rel="noopener noreferrer">자매 웹진: 페어웨이 2026 (골프 월간·TGL) ↗</a>
         </p>
       </div>
       <div class="footer-right tabular-nums">
