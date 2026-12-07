@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-07T07:36:00+09:00",
-  "total_issues": 19,
+  "updated_at": "2026-12-08T07:34:00+09:00",
+  "total_issues": 20,
   "issues": [
+    {
+      "date": "2026-12-08",
+      "updated_at": "2026-12-08T07:34:00+09:00",
+      "article_count": 13,
+      "top_title": "엔비디아·MS·오픈AI·노션, AI 에이전트 '상호운용 컨텍스트' 표준 연대 선언",
+      "top_title_en": "Nvidia, Microsoft, OpenAI, and Notion Pledge Shared Context Standards for AI Agents"
+    },
     {
       "date": "2026-12-07",
       "updated_at": "2026-12-07T07:36:00+09:00",
