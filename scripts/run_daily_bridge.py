@@ -91,7 +91,7 @@ SPEC.md 1장 B의 일일 갱신이다. 웹 검색으로 오늘의 최신 글로�
 - 각 카테고리에서 그날 가장 화제가 된 뉴스, 미국·영국 매체 위주. 영어 필드(executive_summary_en, english_title, summary_en, pm_insights_en)는 쉬운 영어로.
 - korean_title, summary, pm_insights, executive_summary는 한국어. updated_at은 지금 시각(KST, ISO 8601).
 - 모든 source_url은 직접 열어 확인한 기사 페이지 주소를 그대로 복사한다. 제목으로 주소를 추측하지 말고, vertexaisearch·grounding-api-redirect 주소는 쓰지 않는다.
-- 다 쓰면 `{REPO_REL}` 폴더에서 `python scripts\\validate_and_deploy.py --check`를 실행하고, FAIL이면 지적된 문제를 모두 고쳐 PASS가 나올 때까지 반복한다.
+- 다 쓰면 `{REPO_REL}` 폴더에서 `python scripts\\validate_and_deploy.py --check --no-links`로 스키마를 확인하고, FAIL이면 지적된 문제를 모두 고쳐 PASS가 나올 때까지 반복한다(원문 링크 실접속 검증은 완료 후 브리지가 1회 수행한다).
 - 금지: news.json 외 파일 수정, git 명령, `--check` 없이 validate_and_deploy.py 실행(배포는 본부장 몫)."""
 
 REPAIR = """작업 폴더는 `{repo}` 이다. `{repo}/data/news.json`이 검증을 통과하도록 고쳐라. 먼저 SPEC.md와 schema.json을 읽어라.
@@ -99,7 +99,7 @@ REPAIR = """작업 폴더는 `{repo}` 이다. `{repo}/data/news.json`이 검증�
 {problems}
 - 열리지 않는 source_url은 웹 검색으로 같은 사건의 실제 기사를 찾아 그 페이지 주소를 그대로 넣고 source_name, original_title, published_date도 맞춘다. 실제 기사가 없으면 같은 카테고리의 다른 실제 최신 기사로 바꾸되 id는 유지한다.
 - 주소를 추측하지 말고, vertexaisearch·grounding-api-redirect 주소는 쓰지 않는다. 오류 해결에 필요한 부분만 고친다.
-- 다 고치면 `python scripts\\validate_and_deploy.py --check`가 PASS 될 때까지 반복한다. news.json 외 파일 수정·git 명령 금지."""
+- 다 고치면 `python scripts\\validate_and_deploy.py --check --no-links`가 PASS 될 때까지 반복한다(원문 링크 실접속 검증은 브리지가 1회 수행). news.json 외 파일 수정·git 명령 금지."""
 
 
 def delegate(kind, body, wait_min):
@@ -187,7 +187,7 @@ def main():
         say("check-only: 배포 생략")
         office("01_director", "DONE", "데일리 브리프 검증 완료(배포 생략)")
         return 0
-    code, out, _ = validate("--no-links")
+    code, out, _ = validate("--deploy-only")
     if code != 0:
         say(f"배포 실패:\n{out.strip()[-500:]}")
         office("06_qa_publisher", "REJECTED", "데일리 브리프 배포 실패", out.strip()[-300:])

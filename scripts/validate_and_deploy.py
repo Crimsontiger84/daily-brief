@@ -198,7 +198,7 @@ def probe_url(url):
 
 
 def check_links(news, errors, warnings):
-    """source_url 을 검사하고 검색 리다이렉트를 최종 URL 로 바꾼다. 바뀐 기사 수를 돌려준다."""
+    """source_url 을 중복 없이 1회씩 검사하고 검색 리다이렉트를 최종 URL 로 바꾼다. 바뀐 기사 수를 돌려준다."""
     articles = news.get("articles")
     if not isinstance(articles, list):
         return 0
@@ -207,12 +207,15 @@ def check_links(news, errors, warnings):
         for index, article in enumerate(articles)
         if isinstance(article, dict) and isinstance(article.get("source_url"), str)
     ]
+    unique_urls = list(dict.fromkeys(article["source_url"] for _, article in targets))
     with ThreadPoolExecutor(max_workers=LINK_WORKERS) as pool:
-        results = list(pool.map(lambda t: probe_url(t[1]["source_url"]), targets))
+        unique_results = dict(zip(unique_urls, pool.map(probe_url, unique_urls)))
+    print(f"[INFO] 원문 링크 검사 완료: 고유 {len(unique_urls)}건 (기사 {len(targets)}건, 1회 실행)")
 
     rewritten = 0
-    for (index, article), (status, final_url, detail) in zip(targets, results):
+    for index, article in targets:
         url = article["source_url"]
+        status, final_url, detail = unique_results[url]
         label = f"$.articles[{index}].source_url ({article.get('id', '?')})"
         if is_search_redirect(url):
             if status == "broken" or is_search_redirect(final_url):
@@ -288,6 +291,10 @@ def main():
 
     check_only = "--check" in sys.argv[1:]
     skip_links = "--no-links" in sys.argv[1:]
+    deploy_only = "--deploy-only" in sys.argv[1:]
+    if deploy_only:
+        deploy()
+        return
     schema = load_json(SCHEMA_PATH, "schema.json")
     news = load_json(NEWS_PATH, "news.json")
 

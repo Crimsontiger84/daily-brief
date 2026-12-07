@@ -6,11 +6,12 @@
    ========================================================================== */
 
 :root {
+  color-scheme: light;
   --bg: #ffffff;
   --bg-subtle: #f5f4f0;
   --bg-muted: #eceae4;
   --surface: #ffffff;
-  --border: #e4e2dc;
+  --border: #8f8c84;
   --border-strong: #141413;
 
   --ink: #141413;
@@ -26,7 +27,7 @@
   --cat-golf-bg: #eef4ef;
   --cat-ai: #2451d6;
   --cat-ai-bg: #eef2fc;
-  --cat-macro: #c24b1a;
+  --cat-macro: #ae3e10;
   --cat-macro-bg: #fbf1ec;
   --cat-sci: #7c2d8c;
   --cat-sci-bg: #f6eff8;
@@ -38,11 +39,12 @@
 }
 
 html.dark {
+  color-scheme: dark;
   --bg: #121211;
   --bg-subtle: #1b1b19;
   --bg-muted: #252522;
   --surface: #181816;
-  --border: #2e2d29;
+  --border: #727068;
   --border-strong: #f2f1ed;
 
   --ink: #f4f3ef;
