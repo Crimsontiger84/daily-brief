@@ -5,8 +5,12 @@
     python scripts\\validate_and_deploy.py              # 검증 + 링크 검사 + git add/commit/push
     python scripts\\validate_and_deploy.py --check      # 검증 + 링크 검사만 (배포 안 함)
     python scripts\\validate_and_deploy.py --no-links   # 링크 검사 생략 (오프라인용)
+    python scripts\\validate_and_deploy.py --no-cache   # 24시간 403/429 쿨다운 캐시 무시
 
 링크 검사: 각 기사의 source_url 에 실제 HTTP 요청을 보낸다.
+  - 데일리 브리프 기사 source_url 은 예외(항상 매번 확인) 대상이므로 2xx/3xx 캐시로 건너뛰지 않는다.
+  - 기존과 동일한 URL 의 봇 차단 403/429 는 logs/url_cache.json 기준 24시간 쿨다운(하루 1회만 요청)한다.
+  - 실패(404/410/5xx/연결 실패)는 캐시하지 않는다.
   - 구글 검색 리다이렉트(grounding-api-redirect) 주소는 최종 도착 URL 로 바꿔 news.json 에 저장한다.
   - 404/410, 없는 도메인, 연결 실패, 리다이렉트 해석 실패는 FAIL.
   - 401/403/429/5xx/시간 초과는 봇 차단일 수 있어 경고만 한다 (브라우저에서는 열리는 경우가 많다).
@@ -22,6 +26,8 @@ import socket
 import ssl
 import subprocess
 import sys
+import threading
+import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -30,6 +36,9 @@ from datetime import date, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEWS_PATH = os.path.join(ROOT, "data", "news.json")
 SCHEMA_PATH = os.path.join(ROOT, "schema.json")
+CACHE_PATH = os.path.join(ROOT, "logs", "url_cache.json")
+OK_TTL_SECONDS = 7 * 24 * 3600
+COOLDOWN_TTL_SECONDS = 24 * 3600
 COMMIT_MESSAGE = "chore: daily market briefing update"
 MIN_PER_CATEGORY = 2  # SPEC.md 2.2: 카테고리당 최소 기사 수
 # SPEC.md 5.6: 골프 사업 비중을 늘리기 위해 카테고리별 최소치를 따로 둔다.
@@ -167,8 +176,64 @@ def is_search_redirect(url):
     return "grounding-api-redirect" in url or "vertexaisearch.cloud.google.com" in url
 
 
+def load_url_cache():
+    if not os.path.isfile(CACHE_PATH):
+        return {}
+    try:
+        with open(CACHE_PATH, "r", encoding="utf-8") as handle:
+            data = json.load(handle)
+        entries = data.get("entries", {}) if isinstance(data, dict) else {}
+        return entries if isinstance(entries, dict) else {}
+    except Exception:
+        return {}
+
+
+def save_url_cache(entries):
+    now = time.time()
+    pruned = {}
+    for u, entry in entries.items():
+        if not isinstance(entry, dict):
+            continue
+        st = entry.get("status")
+        ts = entry.get("checked_at")
+        if not isinstance(st, int) or not isinstance(ts, (int, float)):
+            continue
+        age = now - float(ts)
+        if 200 <= st < 400 and age < OK_TTL_SECONDS:
+            pruned[u] = entry
+        elif st in (403, 429) and age < COOLDOWN_TTL_SECONDS:
+            pruned[u] = entry
+    os.makedirs(os.path.dirname(CACHE_PATH), exist_ok=True)
+    with open(CACHE_PATH, "w", encoding="utf-8", newline="\n") as handle:
+        json.dump({"version": 1, "entries": pruned}, handle, ensure_ascii=False, indent=2)
+        handle.write("\n")
+
+
+def load_prev_news_urls():
+    """HEAD 커밋의 data/news.json 에 있던 source_url 집합(신규·변경 URL 감지용)."""
+    try:
+        res = subprocess.run(
+            ["git", "show", "HEAD:data/news.json"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+        if res.returncode != 0:
+            return set()
+        doc = json.loads(res.stdout)
+        return {
+            art["source_url"]
+            for art in doc.get("articles", [])
+            if isinstance(art, dict) and isinstance(art.get("source_url"), str)
+        }
+    except Exception:
+        return set()
+
+
 def probe_url(url):
-    """실제 요청을 보내 (판정, 최종 URL, 상세) 를 돌려준다. 판정: ok | broken | unverified.
+    """실제 요청을 보내 (판정, 최종 URL, 상세, HTTP코드) 를 돌려준다. 판정: ok | broken | unverified.
 
     리다이렉트는 따라가며, 최종 URL 은 마지막으로 도착한 주소다.
     HEAD 를 거부하는 사이트가 많아 GET 으로 확인한다.
@@ -176,29 +241,34 @@ def probe_url(url):
     request = urllib.request.Request(url, headers=LINK_HEADERS, method="GET")
     try:
         with urllib.request.urlopen(request, timeout=LINK_TIMEOUT) as response:
-            return "ok", response.geturl(), f"HTTP {response.status}"
+            return "ok", response.geturl(), f"HTTP {response.status}", int(response.status)
     except urllib.error.HTTPError as exc:
         final_url = exc.geturl() or url
         if exc.code in BROKEN_STATUS:
-            return "broken", final_url, f"HTTP {exc.code}"
-        return "unverified", final_url, f"HTTP {exc.code}"
+            return "broken", final_url, f"HTTP {exc.code}", int(exc.code)
+        return "unverified", final_url, f"HTTP {exc.code}", int(exc.code)
     except urllib.error.URLError as exc:
         if isinstance(exc.reason, (socket.timeout, TimeoutError)):
-            return "unverified", url, "timeout"
+            return "unverified", url, "timeout", None
         if isinstance(exc.reason, socket.gaierror):
-            return "broken", url, "domain not found"
+            return "broken", url, "domain not found", None
         if isinstance(exc.reason, ssl.SSLError):
             # 이 PC의 인증서 저장소 문제일 수 있어 링크 자체가 깨졌다고 보지 않는다.
-            return "unverified", url, f"SSL check failed: {exc.reason.__class__.__name__}"
-        return "broken", url, f"connection failed: {exc.reason}"
+            return "unverified", url, f"SSL check failed: {exc.reason.__class__.__name__}", None
+        return "broken", url, f"connection failed: {exc.reason}", None
     except (socket.timeout, TimeoutError):
-        return "unverified", url, "timeout"
+        return "unverified", url, "timeout", None
     except Exception as exc:  # noqa: BLE001 - 어떤 오류든 결과에 남긴다
-        return "broken", url, f"error: {exc}"
+        return "broken", url, f"error: {exc}", None
 
 
-def check_links(news, errors, warnings):
-    """source_url 을 중복 없이 1회씩 검사하고 검색 리다이렉트를 최종 URL 로 바꾼다. 바뀐 기사 수를 돌려준다."""
+def check_links(news, errors, warnings, no_cache=False):
+    """source_url 을 중복 없이 1회씩 검사하고 검색 리다이렉트를 최종 URL 로 바꾼다. 바뀐 기사 수를 돌려준다.
+
+    - 데일리 브리프 source_url 은 예외 대상이므로 2xx/3xx 는 매번 실제 요청한다(7일 캐시로 생략 안 함).
+    - 기존과 같은 URL 의 403/429 봇 차단만 24시간 쿨다운(--no-cache 또는 신규·변경 URL 제외).
+    - 실패(404/410/5xx/연결 오류)는 캐시하지 않는다.
+    """
     articles = news.get("articles")
     if not isinstance(articles, list):
         return 0
@@ -208,9 +278,44 @@ def check_links(news, errors, warnings):
         if isinstance(article, dict) and isinstance(article.get("source_url"), str)
     ]
     unique_urls = list(dict.fromkeys(article["source_url"] for _, article in targets))
+    cache = load_url_cache()
+    cache_lock = threading.Lock()
+    prev_urls = load_prev_news_urls()
+    stats = {"live": 0, "cooldown_403": 0}
+
+    def check_one(url):
+        is_new = bool(prev_urls) and (url not in prev_urls)
+        if not no_cache and not is_new and not is_search_redirect(url):
+            with cache_lock:
+                entry = cache.get(url)
+            if isinstance(entry, dict):
+                st = entry.get("status")
+                ts = entry.get("checked_at")
+                if st in (403, 429) and isinstance(ts, (int, float)) and 0 <= (time.time() - float(ts)) < COOLDOWN_TTL_SECONDS:
+                    with cache_lock:
+                        stats["cooldown_403"] += 1
+                    return "unverified", entry.get("final_url") or url, f"HTTP {st} (24h cooldown)"
+
+        status, final_url, detail, code = probe_url(url)
+        with cache_lock:
+            stats["live"] += 1
+            if isinstance(code, int) and (200 <= code < 400 or code in (403, 429)):
+                cache[url] = {
+                    "status": code,
+                    "final_url": final_url or url,
+                    "checked_at": round(time.time(), 1),
+                }
+            else:
+                cache.pop(url, None)
+        return status, final_url, detail
+
     with ThreadPoolExecutor(max_workers=LINK_WORKERS) as pool:
-        unique_results = dict(zip(unique_urls, pool.map(probe_url, unique_urls)))
-    print(f"[INFO] 원문 링크 검사 완료: 고유 {len(unique_urls)}건 (기사 {len(targets)}건, 1회 실행)")
+        unique_results = dict(zip(unique_urls, pool.map(check_one, unique_urls)))
+    save_url_cache(cache)
+    print(
+        f"[INFO] 원문 링크 검사 완료: 고유 {len(unique_urls)}건 "
+        f"(실제 요청 {stats['live']}건, 403/429 쿨다운 {stats['cooldown_403']}건, 기사 {len(targets)}건)"
+    )
 
     rewritten = 0
     for index, article in targets:
@@ -291,6 +396,7 @@ def main():
 
     check_only = "--check" in sys.argv[1:]
     skip_links = "--no-links" in sys.argv[1:]
+    no_cache = "--no-cache" in sys.argv[1:]
     deploy_only = "--deploy-only" in sys.argv[1:]
     if deploy_only:
         deploy()
@@ -303,7 +409,7 @@ def main():
     if skip_links:
         print("[INFO] --no-links: 원문 링크 검사를 건너뜁니다.")
     else:
-        if check_links(news, errors, warnings):
+        if check_links(news, errors, warnings, no_cache=no_cache):
             save_news(news)
             print("[OK] 리다이렉트 주소를 원문 URL 로 바꿔 news.json 에 저장했습니다.")
     validate(news, schema, "$", errors)
