@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-08T07:34:00+09:00",
-  "total_issues": 20,
+  "updated_at": "2026-12-09T08:45:00+09:00",
+  "total_issues": 21,
   "issues": [
+    {
+      "date": "2026-12-09",
+      "updated_at": "2026-12-09T08:45:00+09:00",
+      "article_count": 12,
+      "top_title": "연준 12월 인상 확실시…응답자 3분의 2는 '봄까지 한 번 더'",
+      "top_title_en": "Fed expected to raise rates this week, and maybe again by spring"
+    },
     {
       "date": "2026-12-08",
       "updated_at": "2026-12-08T07:34:00+09:00",
