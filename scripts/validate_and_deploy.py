@@ -465,6 +465,33 @@ def deploy():
         if res.stdout.strip():
             print(res.stdout.strip())
 
+    sw_path = os.path.join(ROOT, "sw.js")
+    if os.path.isfile(sw_path):
+        build_stamp = datetime.now().strftime("%Y%m%d-%H%M")
+        with open(sw_path, "r", encoding="utf-8") as handle:
+            sw_txt = handle.read()
+        sw_txt = re.sub(r"(const BUILD = ')[^']*(';)", rf"\g<1>{build_stamp}\2", sw_txt)
+        with open(sw_path, "w", encoding="utf-8", newline="\n") as handle:
+            handle.write(sw_txt)
+
+    smoke_script = os.path.join(ROOT, "scripts", "smoke.py")
+    if os.path.isfile(smoke_script) and "--no-smoke" not in sys.argv[1:]:
+        smoke_res = subprocess.run(
+            [sys.executable, smoke_script],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+        if smoke_res.stdout.strip():
+            print(smoke_res.stdout.strip())
+        if smoke_res.returncode != 0:
+            if smoke_res.stderr.strip():
+                print(smoke_res.stderr.strip())
+            print("[ERROR] 스모크 테스트 실패 — 배포를 중단합니다.")
+            sys.exit(1)
+
     git("add", ".")
     if git("diff", "--cached", "--quiet", check=False).returncode == 0:
         print("[INFO] 변경 사항이 없어 커밋을 건너뜁니다.")
