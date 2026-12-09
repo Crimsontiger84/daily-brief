@@ -1,0 +1,259 @@
+{
+  "updated_at": "2026-12-10T07:35:00+09:00",
+  "executive_summary": "미국 연준이 도널드 트럼프 대통령의 금리 인하 압박에도 기준금리를 0.25%p 인상해 4.00~4.25%로 끌어올리며 2025년 10월 이후 최고 수준을 기록했습니다. 시장은 목요일 발표될 11월 미국 소비자물가지수(CPI)에서 2027년 추가 인상 폭을 가늠하고 있으며, 한국 코스피도 연준 결정을 앞두고 5,300선이 무너졌습니다. AI 업계에서는 구글이 경쟁사 모델(앤트로픽·오픈AI)까지 품는 기업용 제미나이 에이전트와 서브에이전트 '미니즈(Minis)'를 공개했고, 에이전트 전용 검색 스타트업 엑사(Exa)가 기업가치 70억 달러로 5억 달러를 조달했습니다. 골프 비즈니스에서는 사모펀드 클리어레이크의 트룬 골프 20억 달러 인수 추진과 2026 디 오픈의 3억 5,700만 파운드 경제효과가 주목받았습니다.",
+  "executive_summary_en": "The US Federal Reserve raised its benchmark interest rate by 0.25 points to 4.00%–4.25%, its highest level since October 2025, despite pressure from President Trump to cut rates. Investors now watch Thursday's November US CPI report for clues on 2027 rate hikes, while South Korea's KOSPI fell below 5,300 ahead of the decision. In AI, Google launched its enterprise Gemini agent with support for rival Anthropic models and new 'Minis' subagents, while agent-search startup Exa raised $500 million at a $7 billion valuation. In golf business, Clearlake Capital moved to buy Troon Golf for $2 billion, and The 154th Open reported £357 million in economic benefit.",
+  "articles": [
+    {
+      "id": "2026-12-10-macro-01",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 10,
+      "published_date": "2026-12-09",
+      "source_name": "CBS News",
+      "source_url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "original_title": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
+      "korean_title": "미 연준, 트럼프 인하 압박에도 금리 0.25%p 만장일치 인상…4.00~4.25%",
+      "summary": "미국 연방준비제도(Fed)가 12월 FOMC 회의에서 기준금리를 0.25%p 인상해 연 4.00~4.25%로 결정했습니다. 2025년 10월 이후 가장 높은 수준이며 위원 만장일치로 통과됐습니다. FOMC는 미국 경제 활동이 견조하지만 물가가 여전히 높은 수준에 머물러 있어 2% 목표 복귀를 위해 인상이 필요하다고 밝혔습니다. 이번 결정은 트럼프 대통령이 연준 위원들에게 직접 서한을 보내 금리 인하를 요구한 직후에 나왔습니다.",
+      "pm_insights": "미국 기준금리가 다시 4%대로 올라서면서 글로벌 고금리 기조가 2027년까지 이어질 가능성이 커졌습니다. 북미·한국 시장의 B2B 장비 리스 조건과 신규 매장 금융 비용 시나리오를 고금리 기준으로 재점검해야 합니다.",
+      "english_title": "Fed raises rates by 0.25 points to 4.00%–4.25% despite Trump pressure",
+      "summary_en": "The US Federal Reserve raised its benchmark interest rate by 0.25 percentage points on Wednesday. The unanimous vote lifts the federal funds rate to a range of 4.00% to 4.25%, the highest level since October 2025. The Fed said US economic growth stays strong, but inflation remains above its 2% goal. The hike came right after President Trump wrote directly to Fed officials urging them to cut rates.",
+      "pm_insights_en": "With US rates back above 4%, borrowing costs will likely stay high into 2027. Teams should review equipment lease terms and store expansion budgets in the US and Korea under higher financing costs.",
+      "tags": [
+        "연준",
+        "FOMC",
+        "금리 인상",
+        "미국 경제"
+      ]
+    },
+    {
+      "id": "2026-12-10-golf-01",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-12-09",
+      "source_name": "MyGolfSpy",
+      "source_url": "https://mygolfspy.com/news-opinion/clearlake-buys-troon-golf-for-2-billion-golfs-pe-merry-go-round-keeps-spinning/",
+      "original_title": "Clearlake Buys Troon Golf for $2 Billion, Golf's PE Merry-Go-Round Keeps Spinning",
+      "korean_title": "사모펀드 클리어레이크, 세계 최대 골프장 운영사 트룬 골프 20억 달러에 인수 추진",
+      "summary": "월스트리트저널(WSJ) 보도에 따르면 미국 사모펀드 클리어레이크 캐피털(Clearlake Capital)이 글로벌 골프장 위탁 운영사 트룬 골프(Troon Golf)를 약 20억 달러 규모에 인수합니다. 테일러메이드의 28억 5,000만 달러 매각 보도가 나온 지 하루 만에 또다시 수십억 달러대 골프 사모펀드 거래가 이어졌습니다. 양측의 공식 발표는 아직 나오지 않았으나, 골프 산업 자산에 대한 대형 사모펀드 자금 유입이 계속되고 있음을 보여줍니다.",
+      "pm_insights": "트룬 같은 초대형 코스 운영사가 새 사모펀드 산하로 넘어가면 수익성 극대화를 위한 테크·운영 효율화 투자가 가속화됩니다. 코스 관리·예약·연습장 트래킹 솔루션의 B2B 엔터프라이즈 영업 기회로 주목할 시점입니다.",
+      "english_title": "Clearlake Capital moves to buy Troon Golf in $2 billion deal",
+      "summary_en": "Private equity firm Clearlake Capital is buying Troon Golf in a deal valued at about $2 billion, according to The Wall Street Journal. The news comes just one day after reports of a $2.85 billion sale of TaylorMade. Neither Troon nor Clearlake has made an official statement yet. Together, the two deals show that private equity firms are still pouring billions into major golf businesses.",
+      "pm_insights_en": "When a giant course operator changes private equity owners, management usually pushes harder for revenue growth and efficiency. That creates a timely opening for B2B golf tech, booking, and range solutions.",
+      "tags": [
+        "트룬 골프",
+        "사모펀드",
+        "골프 M&A",
+        "골프 비즈니스"
+      ]
+    },
+    {
+      "id": "2026-12-10-ai-01",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-09",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+      "original_title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+      "korean_title": "구글, 기업용 제미나이 에이전트에 앤트로픽·오픈AI 모델 개방…서브에이전트 '미니즈' 출시",
+      "summary": "구글이 전 세계 기업 고객을 대상으로 제미나이(Gemini) 비즈니스 에이전트를 공식 배포하며 경쟁사인 앤트로픽 모델을 기본 지원하고, 추후 오픈AI 모델도 연동할 계획이라고 밝혔습니다. 동시에 고객 브리핑 준비나 경비 정산 같은 반복 실무를 전담하는 특화 서브에이전트 '미니즈(Minis)'를 공개했습니다. 개인용과 팀용 미니즈 프리뷰는 오늘부터 10일간 순차 제공되며, 팀 미니즈에는 별도 기업 계정 권한이 부여됩니다.",
+      "pm_insights": "기업용 AI 플랫폼 경쟁이 단일 모델 성능에서 '멀티 모델 호환성과 실무 서브에이전트 오케스트레이션'으로 옮겨가고 있습니다. 사내·고객용 에이전트 설계 시 특정 LLM 종속을 피하고 역할별 소형 서브에이전트 구조를 표준으로 삼는 것이 유리합니다.",
+      "english_title": "Google opens enterprise Gemini agent to rival models and launches 'Minis'",
+      "summary_en": "Google started rolling out its enterprise Gemini agent to businesses worldwide on Wednesday. The platform already supports rival Anthropic models and will add OpenAI models later. Google also introduced 'Minis,' which are specialized AI subagents built for support tasks like client briefings and expense logging. Preview access for personal and team Minis rolls out over the next 10 days.",
+      "pm_insights_en": "Enterprise AI is shifting from single-model chatbots to multi-model platforms with focused subagents. Product teams should avoid locking into one LLM and design small, task-specific agents instead.",
+      "tags": [
+        "구글 제미나이",
+        "AI 에이전트",
+        "멀티 모델",
+        "엔터프라이즈 AI"
+      ]
+    },
+    {
+      "id": "2026-12-10-macro-02",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 8,
+      "published_date": "2026-12-09",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.morningstar.com/news/marketwatch/20261209152/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know",
+      "original_title": "These inflation numbers will be key to the Fed's interest-rate hikes in 2027. Here's what to know.",
+      "korean_title": "연준 인상 직후 시선은 11월 미국 CPI로…2027년 추가 인상 횟수 가른다",
+      "summary": "연준이 수요일 금리를 올린 가운데, 금융시장은 목요일 발표되는 11월 미국 소비자물가지수(CPI)에 촉각을 곤두세우고 있습니다. 마켓워치는 최근 국제 유가 하락으로 헤드라인 물가가 다소 낮아질 수 있지만, 기저 인플레이션 압력이 여전히 뿌리 깊어 물가 문제가 단기간에 해소되지 않을 것이라고 분석했습니다. 투자자들은 이번 CPI 세부 항목을 통해 2027년 연준이 금리를 몇 차례 더 올릴지 가늠할 전망입니다.",
+      "pm_insights": "유가 변동이 헤드라인 CPI를 잠시 눌러도 서비스·근원 물가가 꺾이지 않으면 연준의 매파적 기조는 유지됩니다. 내년도 미국 소비재 가격 정책과 프로모션 계획은 소비자 실질 구매력 둔화를 전제로 설계해야 합니다.",
+      "english_title": "November US CPI report will shape how many times the Fed hikes in 2027",
+      "summary_en": "Even after the Fed raised interest rates on Wednesday, investors are focusing closely on Thursday's November Consumer Price Index report. Lower oil prices could pull down the headline inflation number. However, deeper price pressures remain stubborn across the US economy. Markets will study the CPI details to estimate how many more rate hikes the Fed may deliver in 2027.",
+      "pm_insights_en": "Cheaper oil alone will not end the Fed's tight policy if core prices stay sticky. Teams planning US pricing and promotions for 2027 should account for cautious consumer spending.",
+      "tags": [
+        "미국 CPI",
+        "인플레이션",
+        "연준",
+        "2027 금리"
+      ]
+    },
+    {
+      "id": "2026-12-10-ai-02",
+      "category": "AI Agents & LLM",
+      "importance_score": 8,
+      "published_date": "2026-12-09",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "original_title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "korean_title": "AI 에이전트 전용 검색 스타트업 엑사(Exa), 기업가치 70억 달러에 5억 달러 투자 유치",
+      "summary": "AI 모델과 에이전트용 웹 검색 인프라를 개발하는 엑사 랩스(Exa Labs)가 기업가치 70억 달러를 인정받으며 5억 달러 규모의 시리즈 D 투자를 유치했습니다. 불과 7개월 전 안드레센 호로위츠 주도로 22억 달러 가치에 2억 5,000만 달러를 조달한 데 비해 기업가치가 3배 이상 뛰었습니다. 투자사 멘로 벤처스에 따르면 엑사는 최근 3년간 매년 10배 이상 성장해 최근 연간반복매출(ARR) 1억 달러를 돌파했습니다.",
+      "pm_insights": "에이전트가 실시간 외부 정보를 정확히 읽는 '에이전트용 검색(RAG·웹 인덱싱)' 계층이 독립된 초대형 인프라 시장으로 자리 잡았습니다. 자체 리서치·고객지원 에이전트 구축 시 범용 검색 대신 에이전트 전용 검색 API 도입을 검토할 만합니다.",
+      "english_title": "AI agent search startup Exa raises $500M at $7B valuation",
+      "summary_en": "Exa Labs, a startup that builds web search tools for AI models and agents, raised a $500 million Series D round at a $7 billion valuation on Wednesday. That is more than triple its $2.2 billion valuation from just seven months ago. Backer Menlo Ventures said Exa has grown over 10x each year for the last three years and recently passed $100 million in annual recurring revenue.",
+      "pm_insights_en": "Search infrastructure built specifically for AI agents is becoming a major software layer. Teams building research or support agents should evaluate dedicated agent-search APIs for better accuracy.",
+      "tags": [
+        "Exa",
+        "AI 검색",
+        "AI 에이전트",
+        "투자 유치"
+      ]
+    },
+    {
+      "id": "2026-12-10-golf-02",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-12-09",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/sponsorship-and-events/2026-open-championship-generates-357m-in-economic-benefit/",
+      "original_title": "2026 Open Championship generates £357m in economic benefit",
+      "korean_title": "2026 로열 버크데일 디 오픈, 역대 최다 30만 6천 관중·경제효과 3억 5,700만 파운드",
+      "summary": "R&A가 의뢰한 독립 연구 결과에 따르면 로열 버크데일에서 열린 제154회 디 오픈(The Open)이 총 3억 5,700만 파운드의 경제적 파급효과를 창출했습니다. 대회는 역대 최다인 30만 6,000명의 관중을 기록했으며, 셰필드 할람대 스포츠산업연구센터 분석상 잉글랜드 경제에 직접 유입된 신규 자금만 1억 1,200만 파운드에 달했습니다. 유고브 스포츠(YouGov Sport)는 TV·디지털 글로벌 중계에 따른 관광 마케팅 가치를 2억 4,500만 파운드로 추산했습니다.",
+      "pm_insights": "메이저 대회의 현장 관중과 디지털 중계 가치가 동반 상승하며 골프 이벤트의 상업적 위상이 더욱 공고해지고 있습니다. 대회 기간 전후로 글로벌 팬 트래픽이 집중되는 시기에 맞춘 콘텐츠·프로모션 집행 효과가 검증됐습니다.",
+      "english_title": "2026 Open Championship at Royal Birkdale delivers £357M economic boost",
+      "summary_en": "The 154th Open at Royal Birkdale generated £357 million in total economic benefit, according to independent studies for The R&A. The tournament set a record attendance of 306,000 fans. Sheffield Hallam University found £112 million in direct new spending for England, while YouGov Sport valued global TV and digital destination exposure at £245 million.",
+      "pm_insights_en": "Major golf championships continue to grow both on-site attendance and global digital reach. Brands can capture peak fan attention by timing campaigns and content around major tournament weeks.",
+      "tags": [
+        "디 오픈",
+        "R&A",
+        "골프 비즈니스",
+        "경제효과"
+      ]
+    },
+    {
+      "id": "2026-12-10-macro-03",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 7,
+      "published_date": "2026-12-09",
+      "source_name": "BusinessKorea",
+      "source_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283280",
+      "original_title": "[Opening Market] KOSPI Falls Below 5,300 Ahead of Fed Decision",
+      "korean_title": "코스피, 미 연준 금리 결정 앞두고 5,300선 하회…반도체주 매도·환율 불안 겹쳐",
+      "summary": "12월 9일 한국거래소에서 코스피는 전 거래일 종가(5,328.41)보다 87.10포인트(1.63%) 내린 5,241.31로 출발하며 5,300선을 내줬습니다. 간밤 뉴욕증시 3대 지수가 동반 상승했음에도, 연준의 올해 마지막 금리 결정을 앞둔 경계감과 글로벌 AI 기업 실적 불확실성이 겹치며 대형 반도체주를 중심으로 매도세가 이어졌습니다. 서울 외환시장에서도 원·달러 환율이 동반 상승하며 증시와 외환시장의 변동성이 커졌습니다.",
+      "pm_insights": "미국 통화정책과 글로벌 AI 실적 경계감이 한국 반도체주와 원·달러 환율에 즉각 연동되고 있습니다. 달러 결제 비중이 높은 하드웨어 부품·클라우드 비용은 환율 변동성을 감안한 예산 버퍼를 확보해야 합니다.",
+      "english_title": "KOSPI drops below 5,300 ahead of Fed rate decision as chip stocks slide",
+      "summary_en": "South Korea's benchmark KOSPI opened 1.63% lower at 5,241.31 on December 9, falling back below the 5,300 mark. Even though major US stock indexes rose overnight, investors sold large Korean semiconductor stocks ahead of the Fed rate decision and amid AI earnings concerns. The won-dollar exchange rate also climbed in Seoul, showing pressure across both stocks and currency.",
+      "pm_insights_en": "US rate moves and AI sentiment quickly hit Korean equities and the won. Teams paying for imported hardware parts or dollar-billed cloud services should keep a currency buffer in their budgets.",
+      "tags": [
+        "코스피",
+        "원달러 환율",
+        "한국 증시",
+        "반도체"
+      ]
+    },
+    {
+      "id": "2026-12-10-ai-03",
+      "category": "AI Agents & LLM",
+      "importance_score": 7,
+      "published_date": "2026-12-09",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "original_title": "Claude's new explore page will let you find artifacts created by your colleagues",
+      "korean_title": "앤트로픽, 동료가 만든 클로드 아티팩트 공유·재사용하는 '익스플로어' 페이지 출시",
+      "summary": "앤트로픽이 사내 동료들이 만든 클로드 아티팩트(Artifacts)를 한곳에서 검색하고 재사용할 수 있는 '클로드 익스플로어(Claude Explore)' 페이지를 출시했습니다. 부서 간 중복 작업을 줄이고 팀 내에서 검증된 미니 앱·대시보드·문서 템플릿을 빠르게 공유하는 것이 목적입니다. 과거 오픈AI의 커스텀 GPT 마켓플레이스와 유사하지만, 개인용이 아닌 실제 팀 협업 워크플로 내 재사용성에 초점을 맞췄습니다.",
+      "pm_insights": "생성형 AI의 기업 내 정착 핵심은 개인 생산성을 '팀 자산 공유'로 연결하는 데 있습니다. 사내 AI 툴·프롬프트·대시보드도 개인 폴더에 두지 말고 조직 공용 라이브러리로 관리해야 도입 ROI가 높아집니다.",
+      "english_title": "Anthropic launches Claude Explore page to share team-built Artifacts",
+      "summary_en": "Anthropic launched a new Claude Explore page on Wednesday that lets users find and reuse Artifacts created by their colleagues. The feature aims to cut duplicate work across teams by making internal mini-apps and tools easy to discover. Unlike earlier public bot stores, Claude Explore focuses on practical sharing inside workplace teams.",
+      "pm_insights_en": "Workplace AI delivers much higher value when individual outputs become shared team assets. Product and ops teams should maintain a shared internal library for proven AI prompts and mini-tools.",
+      "tags": [
+        "앤트로픽",
+        "클로드",
+        "아티팩트",
+        "협업 툴"
+      ]
+    },
+    {
+      "id": "2026-12-10-golf-03",
+      "category": "Golf & Sports Tech",
+      "importance_score": 7,
+      "published_date": "2026-12-09",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/practice-range-and-teaching/trafford-golf-centre-completes-expansion/",
+      "original_title": "Trafford Golf Centre completes range upgrade and expansion",
+      "korean_title": "영국 트래퍼드 골프센터, 84타석 3층 프리미엄 레인지 증축 완료…탑트레이서·포사이트 결합",
+      "summary": "연간 2,300만 개 이상의 골프볼이 타구되는 영국 맨체스터 트래퍼드 골프센터가 2026년 1월 착공한 대규모 증축·리모델링을 완료했습니다. 총 84타석 규모로 재탄생한 이 시설은 3개 층에 걸친 사전 예약제 '프리미엄 라운지 베이' 15개와 포사이트(Foresight) 시뮬레이터·배틀 다트를 갖춘 프라이빗 룸 2곳을 신설했습니다. 전 타석에 탑트레이서(Toptracer) 볼 트래킹과 파워티(Power Tee) 자동 티업 시스템을 적용해 골프·그룹 엔터테인먼트·기업 행사를 아우릅니다.",
+      "pm_insights": "실외 대형 연습장이 일반 타석에 더해 사전 예약형 프리미엄 라운지와 실내 시뮬레이터 프라이빗 룸을 결합하는 '하이브리드 골프테인먼트' 모델이 영국에서도 표준화되고 있습니다. 객단가를 높이는 공간 티어링 전략의 좋은 사례입니다.",
+      "english_title": "Trafford Golf Centre completes 84-bay three-tier range expansion",
+      "summary_en": "Trafford Golf Centre in Manchester has finished its major upgrade, creating an 84-bay venue for golf, group entertainment, and corporate events. The centre handles over 23 million golf balls each year. The final phase adds 15 bookable Premium Lounge Bays across three tiers and two private rooms with Foresight golf simulators. All bays feature Toptracer ball tracking and Power Tee auto-teeing.",
+      "pm_insights_en": "Major driving ranges are blending open bays with bookable luxury lounges and private simulator rooms. Tiered space design is proving to be an effective way to raise revenue per visitor.",
+      "tags": [
+        "트래퍼드 골프센터",
+        "탑트레이서",
+        "포사이트",
+        "골프테인먼트"
+      ]
+    },
+    {
+      "id": "2026-12-10-golf-04",
+      "category": "Golf & Sports Tech",
+      "importance_score": 7,
+      "published_date": "2026-12-09",
+      "source_name": "Sky Sports",
+      "source_url": "https://www.skysports.com/golf/news/13621771/wtgl-charley-hulls-atlanta-drive-produce-11-2-win-over-new-york-golf-club-to-reach-play-offs",
+      "original_title": "WTGL: Charley Hull's Atlanta Drive produce 11-2 win over New York Golf Club to reach play-offs",
+      "korean_title": "WTGL 애틀랜타 드라이브, 뉴욕 골프클럽에 11-2 대승…플레이오프 진출 확정",
+      "summary": "찰리 헐(Charley Hull)이 활약한 애틀랜타 드라이브 GC가 실내 스크린·아레나 리그 WTGL 경기에서 뉴욕 골프클럽을 11-2로 대파하고 플레이오프 진출을 확정했습니다. 기술 기반 아레나 골프 리그가 남자부 TGL에 이어 여자부 WTGL까지 정규 시즌 막판 순위 경쟁에 돌입하며 글로벌 스포츠 방송사의 주요 편성 콘텐츠로 자리 잡고 있습니다.",
+      "pm_insights": "WTGL이 플레이오프 국면에 진입하면서 스크린·시뮬레이터 기반 아레나 골프의 대중적 노출과 팬덤 형성이 가속화되고 있습니다. 실내 골프 기술의 엔터테인먼트 포맷이 남녀 투어 모두에서 확장 가능함을 보여줍니다.",
+      "english_title": "Charley Hull's Atlanta Drive beats New York 11-2 to reach WTGL play-offs",
+      "summary_en": "Atlanta Drive GC, featuring Charley Hull, defeated New York Golf Club 11-2 in WTGL action to clinch a spot in the play-offs. The tech-driven indoor arena golf league continues to draw major broadcast coverage from networks like Sky Sports as the season enters its knockout stage.",
+      "pm_insights_en": "WTGL's playoff push shows that tech-enabled arena golf is building real broadcast momentum across both men's and women's pro golf. Indoor golf formats are gaining wider mainstream visibility.",
+      "tags": [
+        "WTGL",
+        "TGL",
+        "아레나 골프",
+        "스포츠 테크"
+      ]
+    },
+    {
+      "id": "2026-12-10-sci-01",
+      "category": "Science & Research",
+      "importance_score": 7,
+      "published_date": "2026-12-08",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/science/2026/dec/08/allow-scientists-grow-human-embryos-30-days-nuffield-report-uk",
+      "original_title": "Allow scientists to grow human embryos for 30 days, says Nuffield report",
+      "korean_title": "영국 너필드 생명윤리위, 인간 배아 연구 허용 기간 14일→30일 연장 권고",
+      "summary": "영국 너필드 생명윤리위원회(Nuffield Council on Bioethics)가 과학자들이 실험실에서 인간 배아를 배양할 수 있는 법적 상한을 기존 14일에서 30일로 연장할 것을 권고했습니다. 14일 규정을 변경하려면 영국 의회의 법 개정이 필요하며, 일부 단체는 윤리적 우려를 들어 반대 입장을 보이고 있습니다. 이번 권고는 초기 인간 발달과 유산·선천성 질환 연구의 공백을 메우기 위한 생명과학계 논의를 본격화할 전망입니다.",
+      "pm_insights": "생명과학·바이오 규제 프레임워크가 기술 발전에 맞춰 수십 년 만의 개정을 논의하는 전환점에 서 있습니다. 바이오·헬스케어 분야의 장기 규제 변화는 연구개발 생태계와 윤리 거버넌스 기준을 함께 바꿉니다.",
+      "english_title": "UK ethics body recommends extending human embryo research limit to 30 days",
+      "summary_en": "The UK's Nuffield Council on Bioethics has recommended allowing scientists to grow human embryos in labs for up to 30 days instead of the current 14-day limit. Changing the rule would require new legislation in the UK, and some groups oppose the move. Supporters say the longer window could help scientists study early human development and health conditions.",
+      "pm_insights_en": "Long-standing bioethics rules are being re-examined as lab techniques advance. Regulatory shifts like this shape the future pace and governance of medical research.",
+      "tags": [
+        "생명윤리",
+        "배아 연구",
+        "영국",
+        "바이오테크"
+      ]
+    },
+    {
+      "id": "2026-12-10-sci-02",
+      "category": "Science & Research",
+      "importance_score": 6,
+      "published_date": "2026-12-02",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+      "original_title": "Your brain has a hidden filter that helps decide which memories to keep",
+      "korean_title": "인간 뇌 편도체, 장기 기억 남길 경험 선별하는 '생물학적 기억 필터' 역할 규명",
+      "summary": "미국 시더스-시나이(Cedars-Sinai) 연구진이 감정 처리 영역으로만 알려져 있던 뇌 편도체(amygdala)가 일상 경험 중 어떤 장면을 장기 기억으로 저장할지 선별하는 '기억 필터' 역할을 한다는 사실을 밝혀냈습니다. 우엘리 루티샤우저(Ueli Rutishauser) 박사팀은 사람이 이미지를 처음 보는 순간 편도체 내 특정 신경세포의 활동만으로 해당 이미지가 나중에 기억될지 예측할 수 있음을 입증했습니다.",
+      "pm_insights": "뇌가 모든 정보를 저장하지 않고 입력 순간에 중요도를 태깅해 필터링하는 메커니즘은 AI 에이전트의 장기 메모리(Long-term Memory) 설계에도 직접적인 영감을 줍니다. 컨텍스트 비용을 줄이는 선택적 기억 저장 구조에 참고할 만합니다.",
+      "english_title": "Human amygdala acts as a hidden filter that chooses which memories to keep",
+      "summary_en": "Researchers at Cedars-Sinai found that the amygdala, a small brain region best known for emotion, acts as a biological memory filter. It tags a small share of daily experiences for long-term storage. Dr. Ueli Rutishauser's team showed that the activity of specific amygdala neurons when a person first sees an image predicts whether they will remember it later.",
+      "pm_insights_en": "The brain saves energy by filtering what deserves long-term storage right at intake. That same selective tagging principle can inspire more efficient long-term memory designs for AI agents.",
+      "tags": [
+        "뇌과학",
+        "편도체",
+        "기억",
+        "시더스-시나이"
+      ]
+    }
+  ]
+}

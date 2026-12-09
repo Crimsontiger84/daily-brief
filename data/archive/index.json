@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-09T08:45:00+09:00",
-  "total_issues": 21,
+  "updated_at": "2026-12-10T07:35:00+09:00",
+  "total_issues": 22,
   "issues": [
+    {
+      "date": "2026-12-10",
+      "updated_at": "2026-12-10T07:35:00+09:00",
+      "article_count": 12,
+      "top_title": "미 연준, 트럼프 인하 압박에도 금리 0.25%p 만장일치 인상…4.00~4.25%",
+      "top_title_en": "Fed raises rates by 0.25 points to 4.00%–4.25% despite Trump pressure"
+    },
     {
       "date": "2026-12-09",
       "updated_at": "2026-12-09T08:45:00+09:00",
