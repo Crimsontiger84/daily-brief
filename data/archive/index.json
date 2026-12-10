@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-10T07:35:00+09:00",
-  "total_issues": 22,
+  "updated_at": "2026-12-11T07:36:00+09:00",
+  "total_issues": 23,
   "issues": [
+    {
+      "date": "2026-12-11",
+      "updated_at": "2026-12-11T07:36:00+09:00",
+      "article_count": 12,
+      "top_title": "미국 11월 CPI 전월비 0.1% 하락…휘발유 9% 급락에도 연 3.7% 유지",
+      "top_title_en": "US consumer prices fall 0.1% in November on lower gas costs, but annual rate stays 3.7%"
+    },
     {
       "date": "2026-12-10",
       "updated_at": "2026-12-10T07:35:00+09:00",

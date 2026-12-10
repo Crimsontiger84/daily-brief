@@ -2,7 +2,7 @@
  * HTML/JSON/JS/CSS: Network-first (cache: 'no-store'), offline cache fallback only.
  * Images & Fonts: Cache-first under build-stamped cache key; old caches purged on activate.
  */
-const BUILD = '20261210-0734';
+const BUILD = '20261211-0735';
 const CACHE_NAME = 'daily-brief-' + BUILD;
 
 self.addEventListener('install', (event) => {
