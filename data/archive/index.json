@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-11T07:36:00+09:00",
-  "total_issues": 23,
+  "updated_at": "2026-12-12T07:40:00+09:00",
+  "total_issues": 24,
   "issues": [
+    {
+      "date": "2026-12-12",
+      "updated_at": "2026-12-12T07:40:00+09:00",
+      "article_count": 12,
+      "top_title": "코스피 급락에 매도 사이드카 발동…AI 자금 조달 불안·연준 추가 긴축 우려",
+      "top_title_en": "Korea Exchange triggers KOSPI sell-side sidecar as AI funding and Fed fears hit stocks"
+    },
     {
       "date": "2026-12-11",
       "updated_at": "2026-12-11T07:36:00+09:00",
