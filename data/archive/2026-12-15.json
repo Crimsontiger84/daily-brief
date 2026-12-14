@@ -1,0 +1,259 @@
+{
+  "updated_at": "2026-12-15T07:38:00+09:00",
+  "executive_summary": "AI 분야에서는 오픈AI가 macOS 데스크톱에서 음성과 실시간 화면 스트리밍으로 기존보다 10배 이상 빠르게 컴퓨터를 조작하는 에이전트 '스카이다이브(Skydive)'를 공개했고, 퍼플렉시티가 엔비디아 투자 참여 속에 기업가치 350억 달러를 인정받았으며, 마이애미 G20 정상회의에서는 각국 정상들이 통제 불능 AI 에이전트를 막기 위한 글로벌 가드레일 필요성에 이례적으로 공감했습니다. 골프 산업에서는 골프나우(GolfNow)와 톱골프(Topgolf)가 타석 예약과 코스 예약을 잇는 다년 전략 제휴를 맺었고, 스매시스윙 골프가 2027 PGA 쇼에서 실내 골프 진행 속도 문제를 해결할 동시 멀티플레이 기술을 예고했습니다. 거시경제에서는 중동 상선 공격 재개로 국제 유가와 인플레이션 우려가 다시 커지며 뉴욕 증시 3대 지수가 일제히 1%대 하락 마감했습니다. 과학계에서는 NASA 오시리스-렉스 소행성 베누 시료에서 생명 에너지(ATP)와 DNA 핵심 인산 결합이 발견됐고, 항암제 탁솔의 완전한 생합성 경로 규명과 CERN 힉스 입자 희귀 붕괴 관측이 주목받았습니다.",
+  "executive_summary_en": "In AI, OpenAI launched Skydive, a real-time voice and screen agent for macOS that acts over 10 times faster than earlier tools, while Perplexity raised funds at a $35 billion valuation with Nvidia backing and G20 leaders called for urgent AI guardrails. In golf business, GolfNow and Topgolf signed a multi-year partnership linking entertainment bay bookings with traditional courses, and SmashSwing previewed new multiplayer simulator tech to speed up indoor play. In markets, renewed Middle East shipping attacks lifted oil and inflation fears as major US stock indexes fell over 1%. In science, NASA's asteroid Bennu samples revealed key phosphorus building blocks for life, while researchers cracked the full biological recipe for cancer drug taxol.",
+  "articles": [
+    {
+      "id": "2026-12-15-ai-01",
+      "category": "AI Agents & LLM",
+      "importance_score": 10,
+      "published_date": "2026-12-14",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/meet-skydive/",
+      "original_title": "Meet Skydive",
+      "korean_title": "오픈AI, 실시간 음성·화면 제어 맥용 AI 에이전트 '스카이다이브' 공개…10배 이상 고속화",
+      "summary": "오픈AI가 macOS용 챗GPT 데스크톱 앱에 실시간 컴퓨터 조작 인터페이스 '스카이다이브(Skydive)'를 공식 출시했습니다. 스크린샷을 반복 캡처하던 기존 방식에서 벗어나 화면을 실시간으로 보며 클릭·입력·앱 탐색을 수행해 기존 컴퓨터 사용 기능보다 10배 이상 빠른 속도를 구현했습니다. 사용자는 음성이나 텍스트로 작업을 지시하고 도중에 방향을 바꿀 수 있으며, 스카이다이브가 화면 위에 직접 안내 그래픽이나 주석을 그려 협업할 수 있습니다.",
+      "pm_insights": "컴퓨터 제어 AI 에이전트가 '느린 실험 기능'에서 '실시간 음성 협업 도구'로 도약하며 데스크톱 UX 판도가 바뀌고 있습니다. 골프 시뮬레이터 관리 콘솔이나 매장 키오스크 소프트웨어도 복잡한 클릭 메뉴보다 실시간 음성·화면 인식 기반 제어 인터페이스 대응을 준비해야 합니다.",
+      "english_title": "OpenAI launches Skydive, a real-time voice and screen agent for macOS",
+      "summary_en": "OpenAI launched Skydive inside the ChatGPT desktop app for macOS on December 14. Users can speak or type commands to click, type, and navigate apps in real time, over 10 times faster than ChatGPT's earlier computer-use tool. Skydive can also draw simple highlights and notes on top of the screen while working with the user.",
+      "pm_insights_en": "Computer-use AI agents are moving from slow demos to real-time voice workflows. Software teams building simulator dashboards or venue kiosks should prepare for voice-first and agent-friendly UI controls.",
+      "tags": [
+        "오픈AI",
+        "스카이다이브",
+        "컴퓨터 유즈",
+        "AI 에이전트"
+      ]
+    },
+    {
+      "id": "2026-12-15-golf-01",
+      "category": "Golf & Sports Tech",
+      "importance_score": 10,
+      "published_date": "2026-12-14",
+      "source_name": "Versant",
+      "source_url": "https://www.versantmedia.com/golfnow/press-releases/golfnow-and-topgolf-announce-partnership-connect-golfers-bay-course",
+      "original_title": "GOLFNOW AND TOPGOLF ANNOUNCE PARTNERSHIP TO CONNECT GOLFERS FROM THE BAY TO THE COURSE",
+      "korean_title": "골프나우·톱골프 다년 전략 제휴…엔터테인먼트 타석 예약부터 정규 코스까지 단일 플랫폼 연결",
+      "summary": "버산트(Versant) 산하 글로벌 티타임 예약 플랫폼 골프나우(GolfNow)와 톱골프(Topgolf)가 '타석에서 필드로(from the bay to the course)' 골퍼를 잇는 다년 전략적 파트너십을 발표했습니다. 이번 제휴로 이용자는 골프나우 플랫폼 안에서 톱골프 타석을 직접 검색·예약할 수 있게 되며, 골프패스(GolfPass) 멤버십 혜택과 교차 프로모션도 통합 운영됩니다. 오프코스 엔터테인먼트 유입 고객을 전통 필드 라운드로 자연스럽게 전환하는 초대형 유통 연합이 형성됐습니다.",
+      "pm_insights": "오프코스(톱골프)와 온코스(골프나우) 최대 플랫폼이 예약과 멤버십 데이터를 결합하며 '통합 골퍼 여정' 선점에 나섰습니다. 스크린골프·연습장 플랫폼도 단일 매장 예약에 머무르지 않고 야외 코스 부킹·멤버십 리워드와 연동하는 생태계 전략이 필수입니다.",
+      "english_title": "GolfNow and Topgolf form multi-year partnership linking bays and golf courses",
+      "summary_en": "GolfNow and Topgolf announced a multi-year partnership to connect off-course entertainment players with traditional golf courses. Golfers will be able to find and book Topgolf hitting bays directly inside the GolfNow platform. The deal also links GolfPass member perks and cross-promotions across both brands.",
+      "pm_insights_en": "Two giants of off-course entertainment and on-course tee times are uniting their booking funnels. Simulator and range platforms should connect indoor sessions with outdoor course bookings and shared loyalty rewards.",
+      "tags": [
+        "골프나우",
+        "톱골프",
+        "골프 예약 플랫폼",
+        "골프 비즈니스"
+      ]
+    },
+    {
+      "id": "2026-12-15-ai-02",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-14",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "original_title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "korean_title": "퍼플렉시티, 엔비디아 참여 속 기업가치 350억 달러 투자 유치…'토큰 74%가 에이전트 작업'",
+      "summary": "AI 검색 스타트업 퍼플렉시티(Perplexity)의 아라빈드 스리니바스 CEO가 엔비디아의 대규모 참여와 함께 기업가치 350억 달러로 신규 투자 라운드를 마감했다고 밝혔습니다. 2025년 9월 200억 달러 평가 이후 1년여 만의 급등이며, 스리니바스 CEO는 포춘 100대 기업 중 52곳을 포함해 기업용(Enterprise) 부문이 전체 매출의 48%를 차지한다고 공개했습니다. 특히 올해 누적 처리한 1경(1 quadrillion) 이상 토큰 가운데 74%가 '컴퓨터'나 '팀메이트' 등 에이전트 작업에서 발생했습니다.",
+      "pm_insights": "AI 검색 기업조차 실제 사용량의 74%가 단순 질의응답이 아닌 '에이전트 작업'으로 전환됐고 매출의 절반 가까이가 기업 시장에서 나오고 있습니다. B2B 데이터·리서치 서비스의 핵심 수익 모델이 이제 완전히 에이전트 워크플로로 이동했습니다.",
+      "english_title": "Perplexity raises funding at $35 billion valuation with backing from Nvidia",
+      "summary_en": "Perplexity CEO Aravind Srinivas announced a new funding round valuing the AI startup at $35 billion with major backing from Nvidia. The valuation jumps from $20 billion in September 2025 as enterprise clients—including 52 Fortune 100 firms—now generate 48% of revenue. Srinivas also noted that 74% of over one quadrillion tokens processed this year came from AI agent tasks.",
+      "pm_insights_en": "Nearly three-quarters of Perplexity's volume now comes from autonomous agent tasks rather than simple search queries. Enterprise AI products win by automating full workflows, not just answering single questions.",
+      "tags": [
+        "퍼플렉시티",
+        "엔비디아",
+        "AI 투자",
+        "AI 에이전트"
+      ]
+    },
+    {
+      "id": "2026-12-15-macro-01",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-12-14",
+      "source_name": "The Motley Fool",
+      "source_url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/",
+      "original_title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
+      "korean_title": "뉴욕 증시 일제히 1%대 하락…S&P 500 7,000선 붕괴·나스닥 1.18% 밀려",
+      "summary": "12월 14일 뉴욕 증시는 장 초반 상승세를 지키지 못하고 매도세가 거세지며 S&P 500 지수가 1.10% 하락한 6,988로 7,000선을 내줬습니다. 나스닥 종합지수는 1.18% 내린 23,309, 다우존스 산업평균지수는 1.01% 떨어진 48,500으로 마감했고, 미 10년물 국채금리는 5bp 내린 4.88%를 기록했습니다. 테슬라(+3.84%)와 데이터독(+6.44%) 등 개별 종목은 선전했으나 오라클 실적 이후 AI 인프라 수익성과 다가올 마이크론 실적에 대한 경계심이 시장 전반을 눌렀습니다.",
+      "pm_insights": "미국 증시가 S&P 500 7,000선 공방 속에 AI 투자 수익성 검증 국면에 들어가면서, 글로벌 기술주 변동성이 한국 증시와 IT 투자 심리에도 직접 연동되고 있습니다. 2027년 상반기 신규 기능·설비 투자는 명확한 투자회수기간(ROI) 기준으로 우선순위를 조여야 합니다.",
+      "english_title": "S&P 500 drops below 7,000 and Nasdaq falls 1.18% as Wall Street rally fades",
+      "summary_en": "US stocks fell on December 14 as early gains faded across Wall Street. The S&P 500 declined 1.10% to 6,988, the Nasdaq Composite dropped 1.18% to 23,309, and the Dow Jones Industrial Average slipped 1.01% to 48,500. While Tesla (+3.84%) and Datadog (+6.44%) rose, investors grew cautious over AI earnings ahead of Micron's report.",
+      "pm_insights_en": "Wall Street is closely testing whether big AI spending pays off, keeping tech markets volatile. Product teams planning 2027 budgets should focus on features with fast, clear payback.",
+      "tags": [
+        "뉴욕 증시",
+        "S&P 500",
+        "나스닥",
+        "AI 실적"
+      ]
+    },
+    {
+      "id": "2026-12-15-golf-02",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-12-14",
+      "source_name": "First Call Golf",
+      "source_url": "https://www.firstcallgolf.com/industry-news/release/2026-12-14/smashswing-golf-takes-aim-at-indoor-golfs-pace-of-play-problem-at-2027-pga-show",
+      "original_title": "SmashSwing Golf: Takes aim at indoor golf's pace-of-play problem at 2027 PGA Show",
+      "korean_title": "스매시스윙 골프, 2027 PGA 쇼서 '실내 골프 진행 속도' 혁신할 동시 멀티플레이 기술 공개 예고",
+      "summary": "멀티플레이어 골프 기술 기업 스매시스윙 골프(SmashSwing Golf)가 내년 1월 26~29일 올랜도에서 열리는 2027 PGA 쇼에서 특허 출원 중인 가상 코스 멀티플레이 기술을 선보인다고 12월 14일 발표했습니다. 한 타석에서 여러 명이 차례로 치며 생기는 실내 시뮬레이터 골프의 지루한 대기 시간과 긴 라운드 소요 시간을 획기적으로 줄여, 상업용 스크린골프 매장의 타석 회전율과 수용 능력을 높이는 데 초점을 맞췄습니다.",
+      "pm_insights": "북미 상업용 스크린골프 매장의 최대 수익성 병목 중 하나는 4인 라운드 시 길어지는 대기 시간과 타석 회전율입니다. 순차 타격 중심의 기존 시뮬레이터 UX에서 벗어나 다인 동시 플레이·스피드 라운드 모드를 도입하는 것이 차세대 매장 소프트웨어의 핵심 차별화 포인트입니다.",
+      "english_title": "SmashSwing Golf to preview multiplayer simulator tech aimed at indoor pace of play",
+      "summary_en": "SmashSwing Golf announced on December 14 that it will showcase its patent-pending multiplayer virtual course technology at the 2027 PGA Show in Orlando. The system aims to cut indoor golf playing time and reduce waiting between shots. By speeding up group rounds, it seeks to increase bay capacity and revenue for commercial indoor golf venues.",
+      "pm_insights_en": "Slow group rounds limit how many customers an indoor simulator bay can serve per day. Faster multiplayer and speed-round software modes can directly raise venue turnover and player enjoyment.",
+      "tags": [
+        "골프 시뮬레이터",
+        "PGA 쇼",
+        "실내 골프",
+        "골프 비즈니스"
+      ]
+    },
+    {
+      "id": "2026-12-15-ai-03",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-14",
+      "source_name": "MPR News",
+      "source_url": "https://www.mprnews.org/story/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit",
+      "original_title": "AI guardrails brings some early consensus at G20 summit",
+      "korean_title": "마이애미 G20 정상회의, '통제 불능 AI 에이전트' 경고 속 글로벌 AI 가드레일 공감대 형성",
+      "summary": "12월 14일 미국 마이애미 트럼프 내셔널 도럴에서 개막한 G20 정상회의 첫 세션에서 핀란드·영국·러시아 등 각국 정상이 급속한 AI 발전을 통제할 국제 가드레일 마련에 이례적으로 초반 공감대를 형성했습니다. 알렉산데르 스투브 핀란드 대통령은 향후 6개월 내 '통제 불능 AI 에이전트(rogue AI agents)'나 프런티어 모델로 인한 모종의 AI 재난이 발생할 수 있다고 경고했습니다. 무역·안보 현안에서 극명히 갈리는 G20 정상들이 AI 안전 규제에서는 공통의 위기의식을 드러냈습니다.",
+      "pm_insights": "자율 AI 에이전트의 위험성이 국제 정상회의 의제로 격상되면서, 2027년 이후 유럽·북미를 중심으로 에이전트 권한 통제와 감사 의무 규제가 빨라질 전망입니다. 글로벌 서비스를 준비하는 제품팀은 AI 에이전트 실행 승인(human-in-the-loop)과 로그 보관 기능을 선제적으로 내재화해야 합니다.",
+      "english_title": "World leaders at G20 summit find early consensus on need for AI guardrails",
+      "summary_en": "At the opening session of the G20 Summit in Miami on December 14, leaders from nations including Finland, the UK, and Russia warned that fast AI growth needs stronger global guardrails. Finnish President Alexander Stubb warned of a possible AI crisis within six months tied to rogue AI agents and frontier models. Despite deep divisions on other topics, AI safety drew rare early agreement.",
+      "pm_insights_en": "When world leaders single out rogue AI agents at the G20, stricter global rules are likely to follow. Teams building agent features should include clear human approval steps and activity logs early.",
+      "tags": [
+        "G20 정상회의",
+        "AI 규제",
+        "AI 에이전트",
+        "AI 안전"
+      ]
+    },
+    {
+      "id": "2026-12-15-macro-02",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 8,
+      "published_date": "2026-12-14",
+      "source_name": "Kitco News",
+      "source_url": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-slide-renewed-middle-east-attacks-boost-oil-fuel-inflation",
+      "original_title": "Gold and silver slide as renewed Middle East attacks boost oil, fuel inflation concerns – Kitco AM Report",
+      "korean_title": "중동 상선 공격 재개로 국제 유가 반등·인플레 우려 재점화…금·은 가격은 하락",
+      "summary": "12월 14일 중동 해역에서 상업용 선박을 겨냥한 공격이 재개되면서 지난주 4개월 저점으로 떨어졌던 국제 유가가 다시 반등하고 인플레이션 우려가 재점화됐습니다. 지난주 미 연준의 매파적 금리 인상 결정 직후 에너지발 물가 변수가 다시 커지자 미 국채금리와 달러 강세 압력이 높아졌고, 현물 금 가격은 0.70% 내린 온스당 3,703.70달러, 은 가격은 1.37% 하락한 43.09달러로 밀렸습니다.",
+      "pm_insights": "중동 해상 운송 리스크로 유가와 해상 물류비가 다시 출렁이면 하드웨어 제조·수출 기업의 운송 원가와 글로벌 소비자의 가처분소득이 동시에 압박받습니다. 해외 수출 비중이 높은 골프 센서·장비 사업은 물류 버퍼와 환율 헤지 시나리오를 보수적으로 점검해야 합니다.",
+      "english_title": "Renewed Middle East shipping attacks lift oil and inflation worries, pulling gold lower",
+      "summary_en": "Renewed attacks on commercial ships in the Middle East pushed crude oil higher on December 14, reviving inflation worries right after the Federal Reserve's hawkish rate hike. Higher inflation and rate expectations weighed on precious metals in early US trading. Spot gold slipped 0.70% to $3,703.70 an ounce, while silver fell 1.37% to $43.09.",
+      "pm_insights_en": "Fresh Middle East shipping threats can quickly raise global freight and fuel costs. Hardware and golf equipment exporters should keep conservative shipping cost buffers in their 2027 margins.",
+      "tags": [
+        "국제 유가",
+        "중동 지정학",
+        "인플레이션",
+        "금 가격"
+      ]
+    },
+    {
+      "id": "2026-12-15-golf-03",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-12-14",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/property/housing-plans-rejected-for-oxfordshire-golf-club/",
+      "original_title": "Housing plans rejected for Oxfordshire golf club",
+      "korean_title": "영국 계획감독청, 옥스퍼드셔 골프장 200가구 주택 재개발 불허…'지역 스포츠 시설 보호'",
+      "summary": "영국 정부 계획감독청(Planning Inspectorate)이 주택 건설사 블루어 홈스(Bloor Homes)가 옥스퍼드셔 소재 슈리븐햄 파크 골프클럽(Shrivenham Park Golf Club) 부지에 200가구 규모 주택 단지를 짓기 위해 제출한 재개발 계획을 최종 기각했습니다. 감독청은 해당 골프장이 지역 사회의 핵심 여가·스포츠 시설이며, 개발 시 인접 마을 간 녹지 완충지대가 훼손되고 지역 의료 인프라 부담이 과도해진다고 판단했습니다.",
+      "pm_insights": "도심·교외 골프장 부지를 주거 단지로 전환하려는 개발 압력이 높아지는 가운데, 공공 정책이 지역 골프장을 필수 생활체육 인프라로 인정해 보호한 사례입니다. 소규모 지역 골프장도 단순 라운드 공간을 넘어 커뮤니티 레저·실내 연습 복합 허브로 가치를 증명해야 존속 명분이 커집니다.",
+      "english_title": "UK planning authority blocks 200-home development on Oxfordshire golf club",
+      "summary_en": "The UK government's Planning Inspectorate rejected a proposal by Bloor Homes to build up to 200 houses on Shrivenham Park Golf Club in Oxfordshire. Officials ruled that the club is an important local sports and leisure facility. They also warned that redevelopment would narrow green space between nearby villages and strain local healthcare.",
+      "pm_insights_en": "Suburban golf courses face steady pressure from housing developers, but regulators still value active community sports spaces. Local clubs strengthen their long-term position by expanding year-round community and practice offerings.",
+      "tags": [
+        "영국 골프장",
+        "골프장 부동산",
+        "스포츠 인프라",
+        "골프 비즈니스"
+      ]
+    },
+    {
+      "id": "2026-12-15-sci-01",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-12-11",
+      "source_name": "NASA Science",
+      "source_url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+      "original_title": "NASA’s Asteroid Bennu Sample Yields Phosphorous Critical for Life",
+      "korean_title": "NASA 소행성 '베누' 시료서 생명 에너지 ATP·DNA 핵심 인산 결합 발견",
+      "summary": "일본 연구진이 이끄는 두 국제 연구팀이 NASA 오시리스-렉스(OSIRIS-REx) 탐사선이 지구로 가져온 소행성 베누(Bennu) 시료에서 생명에 필수적인 인(phosphorus) 함유 분자를 대거 발견했습니다. 12월 11일 '네이처 애스트로노미(Nature Astronomy)'에 발표된 연구에서는 모든 지구 세포의 에너지 저장 화폐인 ATP의 핵심 구조 '삼인산(triphosphate)'이 확인됐으며, 12월 2일 '네이처(Nature)' 논문에서는 DNA·RNA 골격을 이루는 탄소-산소-인 결합 유기 화합물이 보고됐습니다.",
+      "pm_insights": "극미량 우주 시료에서 생명 기원의 핵심 화학 결합을 규명한 정밀 분광·분석 기술은, 첨단 신소재 분석과 바이오센서 계측 장비의 감도 한계를 끌어올리는 기초 과학 인프라로 이어집니다.",
+      "english_title": "NASA asteroid Bennu samples reveal phosphorus building blocks vital for life",
+      "summary_en": "Two Japanese-led research teams found key phosphorus molecules in asteroid Bennu samples returned by NASA's OSIRIS-REx spacecraft. A December 11 Nature Astronomy paper reported triphosphate, the core energy structure inside ATP used by all Earth cells. A separate Nature study also found organic phosphorus bonds present in DNA and RNA.",
+      "pm_insights_en": "Detecting trace chemical structures in tiny asteroid grains showcases breakthroughs in ultra-sensitive lab instruments. Those precision measurement tools often trickle down into materials testing and biomedical sensors.",
+      "tags": [
+        "NASA",
+        "소행성 베누",
+        "생명 기원",
+        "네이처"
+      ]
+    },
+    {
+      "id": "2026-12-15-sci-02",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-12-12",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "original_title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+      "korean_title": "과학자들, 고가 항암제 '탁솔(파클리탁셀)'의 완전한 자연 생합성 경로 해독",
+      "summary": "국제 연구팀이 유방암·난소암·폐암 등에 널리 쓰이지만 제조가 까다롭고 비싼 항암제 탁솔(taxol·파클리탁셀)의 완전한 생물학적 합성 경로를 규명해 학술지 '네이처 케미컬 바이올로지(Nature Chemical Biology)'에 발표했습니다. 기존에는 식물에서 관련 성분을 추출한 뒤 복잡한 다단계 화학 반응을 거쳐야 해 약가가 높았으나, 이번 경로 해독으로 식물이나 효모 기반의 저비용·고효율 대량 생합성 길이 열렸습니다.",
+      "pm_insights": "희귀 천연물 기반 의약품의 공급 병목을 합성생물학으로 풀어낸 대표적 성과입니다. 고부가가치 바이오·헬스케어 산업에서 제조 공정 자체를 생물학적 플랫폼으로 재설계하는 기술 경쟁이 가속되고 있습니다.",
+      "english_title": "Scientists uncover full biological recipe for widely used cancer drug taxol",
+      "summary_en": "Researchers published the complete biological pathway for making taxol (paclitaxel), a major drug used to treat breast, ovarian, and lung cancer, in Nature Chemical Biology. Today, taxol requires slow plant extraction and complex chemical steps that keep prices high. Cracking the natural recipe opens the door to cheaper, scalable biological production.",
+      "pm_insights_en": "Replacing complex chemical extraction with engineered biological production can cut drug costs dramatically. Synthetic biology is becoming a major lever for solving supply bottlenecks in healthcare.",
+      "tags": [
+        "탁솔",
+        "항암제",
+        "합성생물학",
+        "네이처 케미컬 바이올로지"
+      ]
+    },
+    {
+      "id": "2026-12-15-golf-04",
+      "category": "Golf & Sports Tech",
+      "importance_score": 7,
+      "published_date": "2026-12-14",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/environment-and-sustainability/ryder-cup-europe-signs-green-sport-manifesto/",
+      "original_title": "Ryder Cup Europe signs Green Sport Manifesto",
+      "korean_title": "라이더컵 유럽, EU '그린 스포츠 선언' 서명…2027 아데어 매너 친환경 대회 선언",
+      "summary": "라이더컵 유럽(Ryder Cup Europe)이 12월 14일 유럽연합(EU)의 'SHARE 2.0 그린 스포츠 선언(Green Sport Manifesto)'에 공식 서명했습니다. 2027년 아일랜드 아데어 매너(Adare Manor) 100주년 대회를 앞두고 '라이더컵 그린 드라이브' 프로그램 30주년을 기념해 역대 가장 친환경적인 대회를 치르겠다는 의지를 EU 환경 정책과 연계한 조치입니다.",
+      "pm_insights": "유럽 대형 골프 이벤트가 EU 공식 환경 정책과 보폭을 맞추며 ESG·탄소중립 기준을 대회 운영과 스폰서십의 필수 조건으로 끌어올리고 있습니다. 글로벌 골프 시설·장비 기업도 에너지 효율과 친환경 운영 지표를 제품 제안서에 반영해야 합니다.",
+      "english_title": "Ryder Cup Europe signs EU Green Sport Manifesto ahead of 2027 match in Ireland",
+      "summary_en": "Ryder Cup Europe signed the European Union's SHARE 2.0 Green Sport Manifesto on December 14. The move marks 30 years of the Ryder Cup Green Drive program and aligns the event with EU environmental policy. Organizers aim to deliver the most sustainable Ryder Cup yet at Adare Manor in Ireland in 2027.",
+      "pm_insights_en": "Major European golf events are tying sustainability directly to official EU climate frameworks. Golf venue operators and tech vendors bidding for global partnerships increasingly need measurable green credentials.",
+      "tags": [
+        "라이더컵",
+        "친환경 골프",
+        "ESG",
+        "골프 비즈니스"
+      ]
+    },
+    {
+      "id": "2026-12-15-sci-03",
+      "category": "Science & Research",
+      "importance_score": 7,
+      "published_date": "2026-12-12",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+      "original_title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "korean_title": "CERN 아틀라스 연구진, 5,000번 중 1번 꼴 '힉스 입자 뮤온 쌍 붕괴' 역대 최고 정밀도 관측",
+      "summary": "유럽입자물리연구소(CERN) 대형강입자충돌기(LHC)의 아틀라스(ATLAS) 협력 연구진이 2015~2018년과 2022~2026년 전체 충돌 데이터를 종합 분석해, 힉스 입자가 두 개의 뮤온(muon)으로 붕괴하는 5,000분의 1 확률의 초희귀 현상에 대해 통계적 유의도 4.3시그마(표준편차)의 역대 가장 강력한 증거를 확보했습니다. 이는 2세대 기본 입자가 힉스 장과 상호작용해 질량을 얻는 '유카와 결합' 메커니즘을 검증하는 핵심 이정표입니다.",
+      "pm_insights": "10년 넘게 축적된 방대한 충돌 데이터에서 5,000분의 1 확률의 희귀 신호를 분리해 낸 통계·머신러닝 기법은, 대용량 스트리밍 데이터에서 극소수 이상치나 고가치 패턴을 탐지하는 산업용 분석 모델에도 영감을 줍니다.",
+      "english_title": "CERN ATLAS team finds strongest evidence yet for rare Higgs boson decay into muons",
+      "summary_en": "Physicists with CERN's ATLAS Collaboration reported their strongest evidence yet—at 4.3 standard deviations—for a rare Higgs boson decay into two muons. The result combines Large Hadron Collider data collected across 2015–2018 and 2022–2026. Studying this one-in-5,000 event helps scientists test how lighter fundamental particles gain mass.",
+      "pm_insights_en": "Pulling a one-in-5,000 signal out of a decade of collider noise relies on cutting-edge statistical filtering. Similar anomaly-detection methods power fraud defense and precision sensor analytics in tech.",
+      "tags": [
+        "CERN",
+        "힉스 입자",
+        "입자물리학",
+        "기초과학"
+      ]
+    }
+  ]
+}
