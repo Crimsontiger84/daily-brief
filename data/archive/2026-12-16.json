@@ -1,0 +1,238 @@
+{
+  "updated_at": "2026-12-16T07:38:00+09:00",
+  "executive_summary": "거시경제에서는 고금리 장기화와 AI 데이터센터 투자 부담 우려 속에 미국 다우지수가 786포인트 급락하며 2026년 연간 상승분을 전액 반납했고, 한국 코스피 역시 외국인 2조 8,000억 원 순매도에 2.36% 밀리며 5,010.04로 5,000선을 간신히 지켜냈습니다. 골프 테크·비즈니스 분야에서는 골프 지니어스의 핸디캡마스터 인수, 어바웃골프(aboutGOLF)의 언리얼 엔진 기반 시뮬레이터 전환, 트루골프(TruGolf)의 영국·뉴질랜드 독점 총판 계약, 영국 마이타임 액티브의 24시간 무인 골프 리테일 키오스크 도입 등 글로벌 M&A와 플랫폼 고도화가 쏟아졌습니다. AI 분야에서는 엔비디아가 에이전트 전용 오픈웨이트 의사결정 모델 '네모트론 3.5 디시전'을 공개했고, 앤트로픽은 앱스토어를 거치지 않고 클로드로 iOS·안드로이드 맞춤형 위젯을 바로 만드는 기능을 출시했습니다. 과학계에서는 NASA 로만 우주망원경이 은하단 아벨 3128을 담은 초대형 딥필드 영상을 공개했고, 지구에서 1광일 거리에 도달한 보이저 1호의 통신 복구 시도가 주목받았습니다.",
+  "executive_summary_en": "In global markets, the Dow Jones Industrial Average plunged 786 points to erase its 2026 gains amid higher interest rate and AI spending worries, while South Korea's KOSPI slid 2.36% to 5,010.04 on heavy foreign selling. In golf business, Golf Genius acquired UK competition software HandicapMaster, aboutGOLF partnered with Infinite Tees to bring Unreal Engine to its simulators, TruGolf signed exclusive UK and New Zealand distributors, and Mytime Active rolled out 24/7 golf retail kiosks. In AI, Nvidia launched its first open-weight decision model for AI agents, and Anthropic let Claude users build custom iOS and Android home-screen widgets. In science, NASA's Roman Space Telescope unveiled a deep-field view of galaxy cluster Abell 3128 as engineers worked to restore Voyager 1's science data.",
+  "articles": [
+    {
+      "id": "2026-12-16-macro-01",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 10,
+      "published_date": "2026-12-15",
+      "source_name": "CNN Business",
+      "source_url": "https://edition.cnn.com/2026/12/15/investing/us-stocks-dow",
+      "original_title": "The Dow just wiped out its 2026 gains",
+      "korean_title": "다우지수 786포인트 급락, 2026년 상승분 전액 반납…고금리·AI 투자 부담 겹쳐",
+      "summary": "12월 15일 뉴욕 증시에서 다우존스 산업평균지수가 786포인트(1.62%) 급락한 47,714로 마감하며 2026년 연간 상승분을 모두 반납했습니다. 고금리 장기화 우려와 대규모 AI 데이터센터 투자 회수에 대한 불안감이 투자 심리를 짓눌렀으며, 다우지수 최대 비중 종목인 골드만삭스를 비롯한 은행주가 최근 한 달간 15% 넘게 하락하며 지수 약세를 주도했습니다.",
+      "pm_insights": "미국 대표 지수가 연간 상승분을 반납할 정도로 금융·소비 섹터 경계심이 높아졌습니다. 북미 시장을 겨냥한 골프 장비·시뮬레이터 영업에서는 고가 일시불 판매보다 초기 부담을 낮춘 분할·구독형 도입 옵션이 중요해집니다.",
+      "english_title": "Dow drops 786 points to wipe out its 2026 gains on rate and AI fears",
+      "summary_en": "The Dow Jones Industrial Average fell 786 points on December 15 to close at 47,714, erasing all of its gains for 2026. Investors worried about higher interest rates and the heavy cost of building AI data centers. Bank stocks led the decline, with Goldman Sachs—the Dow's largest weight—down more than 15% over the past month.",
+      "pm_insights_en": "A sharp drop in blue-chip US stocks points to tighter corporate and consumer spending ahead. Businesses selling big-ticket golf gear or simulators in the US should offer flexible financing or subscription plans.",
+      "tags": [
+        "다우지수",
+        "뉴욕 증시",
+        "고금리",
+        "AI 투자"
+      ]
+    },
+    {
+      "id": "2026-12-16-golf-01",
+      "category": "Golf & Sports Tech",
+      "importance_score": 10,
+      "published_date": "2026-12-15",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/corporate/golf-genius-acquires-handicapmaster/",
+      "original_title": "Golf Genius acquires HandicapMaster",
+      "korean_title": "글로벌 골프 SaaS 1위 '골프 지니어스', 영국·아일랜드 700개 클럽 쓰는 '핸디캡마스터' 인수",
+      "summary": "글로벌 골프 대회·운영 소프트웨어 선도 기업 골프 지니어스(Golf Genius)가 영국과 아일랜드 약 700개 골프 클럽과 250개 리그·동호회가 사용하는 경기 운영 소프트웨어 '핸디캡마스터(HandicapMaster)'를 인수했습니다. 1990년대 설립된 핸디캡마스터는 클럽 내 주간·정기 소모임 대회 운영에 강점을 지니고 있으며, 골프 지니어스는 이번 인수로 대형 이벤트부터 일상적 클럽 경기까지 아우르는 유럽 SaaS 지배력을 크게 강화했습니다.",
+      "pm_insights": "글로벌 골프 소프트웨어 시장이 대형 플랫폼 중심의 M&A로 빠르게 통합되고 있습니다. 실내 시뮬레이터 플랫폼 역시 단순 타석 제어 소프트웨어에 머물지 않고 정기 리그·핸디캡·동호회 관리 기능을 통합한 SaaS로 진화해야 고객 락인(lock-in)을 확보할 수 있습니다.",
+      "english_title": "Golf Genius acquires UK club competition software provider HandicapMaster",
+      "summary_en": "Golf technology leader Golf Genius announced on December 15 that it acquired HandicapMaster. Founded in the 1990s, HandicapMaster runs daily and weekly member competitions for roughly 700 golf clubs and 250 leagues across the UK and Ireland. The deal expands Golf Genius's software reach in everyday club operations.",
+      "pm_insights_en": "Golf club software is consolidating around full-suite platforms that handle both big tournaments and weekly member games. Simulator software teams should also build sticky league and handicap tools to keep venues locked in.",
+      "tags": [
+        "골프 지니어스",
+        "골프 M&A",
+        "골프 SaaS",
+        "골프 비즈니스"
+      ]
+    },
+    {
+      "id": "2026-12-16-golf-02",
+      "category": "Golf & Sports Tech",
+      "importance_score": 10,
+      "published_date": "2026-12-15",
+      "source_name": "First Call Golf",
+      "source_url": "https://www.firstcallgolf.com/industry-news/release/2026-12-15/aboutgolf-partners-with-infinite-tees-to-bring-unreal-engine-gameplay-to-its-simulator-platform",
+      "original_title": "aboutGOLF: Partners with Infinite Tees to bring Unreal Engine gameplay to its simulator platform",
+      "korean_title": "어바웃골프(aboutGOLF), 인피니트 티즈와 손잡고 시뮬레이터 전 플랫폼 '언리얼 엔진' 전환",
+      "summary": "미국 커스텀 골프 시뮬레이터 기업 어바웃골프(aboutGOLF·aG)가 언리얼 엔진 기반 골프 시뮬레이션 소프트웨어 개발사 인피니트 티즈(Infinite Tees)와 전략적 파트너십을 체결했습니다. 어바웃골프는 자사 커넥티드 플랫폼인 라커(Locker), 이벤트·리그, 클럽하우스(Clubhouse) 비즈니스 스위트 전반에 인피니트 티즈의 언리얼 엔진 게임플레이와 정밀 볼 물리를 통합해 차세대 시뮬레이터 경험을 선보일 계획입니다.",
+      "pm_insights": "하드웨어 센서 정확도 경쟁을 넘어 '언리얼 엔진급 그래픽·물리 엔진과 클라우드 리그·매장 관리 스위트의 결합'이 글로벌 프리미엄 시뮬레이터의 새 기준이 되고 있습니다. 기존 시뮬레이터 제조사도 자체 엔진 고집보다 전문 게임 엔진 파트너십으로 그래픽 격차를 단축하는 전략이 확산 중입니다.",
+      "english_title": "aboutGOLF partners with Infinite Tees to bring Unreal Engine to its golf simulators",
+      "summary_en": "Custom simulator maker aboutGOLF (aG) announced a partnership with Infinite Tees to bring Unreal Engine golf gameplay to its simulator platform. The upgrade integrates across aG's Locker, leagues, events, and Clubhouse business tools. It marks a major software modernization for both home users and commercial venues.",
+      "pm_insights_en": "High-end golf simulators are moving rapidly toward Unreal Engine visuals paired with cloud league and venue management suites. Partnering with specialized graphics engines helps hardware makers modernize faster.",
+      "tags": [
+        "어바웃골프",
+        "골프 시뮬레이터",
+        "언리얼 엔진",
+        "골프 비즈니스"
+      ]
+    },
+    {
+      "id": "2026-12-16-ai-01",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-15",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "original_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "korean_title": "엔비디아, AI 에이전트용 첫 오픈웨이트 의사결정 모델 '네모트론 3.5 디시전' 출시",
+      "summary": "엔비디아가 단순·반복적 판단 작업에서 대형 언어모델(LLM)을 대체하는 80억 파라미터 규모 오픈웨이트 의사결정 모델 '네모트론 3.5 디시전(Nvidia Nemotron 3.5 Decision)'을 12월 15일 공개했습니다. 고속·저비용으로 확률적 판단을 내리는 의사결정 모델은 AI 에이전트와 결합해 급성장 중이며, 지난 11월 기준 버셀(Vercel) AI 게이트웨이 전체 모델 요청의 4분의 1을 차지할 정도로 기업 도입이 빨라졌습니다.",
+      "pm_insights": "모든 에이전트 단계에 비싼 초대형 LLM을 호출하는 시대가 끝나고, 라우팅·분류·승인 같은 반복 판단은 8B급 초고속 '의사결정 모델'에 맡기는 하이브리드 아키텍처가 대세가 되고 있습니다. AI 기능 운영 비용과 응답 지연(latency)을 동시에 줄일 핵심 기술입니다.",
+      "english_title": "Nvidia launches Nemotron 3.5 Decision, its first open-weight decision model for AI agents",
+      "summary_en": "Nvidia released Nvidia Nemotron 3.5 Decision on December 15, an open-weight 8-billion-parameter model built for fast, low-cost repeatable decisions. Decision models often pair with AI agents to replace heavier LLMs on simple tasks. By November, decision models already accounted for a quarter of all requests on Vercel's AI gateway.",
+      "pm_insights_en": "Running huge LLMs for every simple routing or yes/no agent step wastes time and money. Pairing lightweight decision models with frontier LLMs cuts latency and cloud costs.",
+      "tags": [
+        "엔비디아",
+        "네모트론",
+        "의사결정 모델",
+        "AI 에이전트"
+      ]
+    },
+    {
+      "id": "2026-12-16-ai-02",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-15",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "original_title": "Claude now lets you create widgets on iOS and Android",
+      "korean_title": "앤트로픽 클로드, 말로 설명하면 iOS·안드로이드 홈 화면 맞춤형 위젯 즉시 생성",
+      "summary": "앤트로픽이 12월 15일 클로드(Claude) 사용자들이 앱스토어 심사 없이 자연어 설명만으로 iOS와 안드로이드 기기용 맞춤형 홈 화면 위젯을 직접 만들 수 있는 기능을 출시했습니다. 생성된 위젯은 채팅창에서 바로 스마트폰 홈 화면에 추가할 수 있으며, 클로드와 연결된 외부 앱이나 웹사이트를 지식 기반으로 삼아 실시간 미니 앱처럼 동작합니다.",
+      "pm_insights": "사용자가 필요에 따라 AI로 즉석 미니 앱·위젯을 만들어 쓰는 '온디맨드 마이크로 앱' 시대가 모바일 홈 화면까지 파고들었습니다. 골프 스코어·연습량·티타임 예약 알림 같은 가벼운 정보 소비는 별도 앱 개발보다 AI 연결 커넥터(MCP) 제공이 더 중요해질 수 있습니다.",
+      "english_title": "Anthropic lets Claude users build custom iOS and Android home-screen widgets",
+      "summary_en": "Anthropic rolled out a feature on December 15 allowing Claude users to create custom widgets for iOS and Android simply by describing them. Users can add these mini-apps straight to their phone home screens without going through an app store. Each widget can pull data from apps or websites connected to Claude.",
+      "pm_insights_en": "Users can now spin up personal mobile mini-apps in seconds without downloading standalone apps. Consumer products should expose clean data connectors so AI assistants can power custom user widgets.",
+      "tags": [
+        "앤트로픽",
+        "클로드",
+        "모바일 위젯",
+        "AI 앱"
+      ]
+    },
+    {
+      "id": "2026-12-16-macro-02",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-12-15",
+      "source_name": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/economy/20261215/kospi-barely-holds-5000-as-sk-hynix-buyback-winds-down",
+      "original_title": "KOSPI barely holds 5,000 as SK hynix buyback winds down",
+      "korean_title": "코스피, 외국인 2.8조 순매도에 2.36% 하락…장중 5,000선 붕괴 후 5,010.04 턱걸이",
+      "summary": "12월 15일 코스피는 미국 AI 기술주 약세와 SK하이닉스 자사주 매입 종료 임박 우려가 겹치며 전일 대비 2.36% 하락한 5,010.04로 마감했습니다. 장중 심리적 지지선인 5,000선 아래로 밀리기도 했으나 기관(3,015억 원)과 개인(1조 6,900억 원)의 저가 매수세로 낙폭을 일부 만회했습니다. 외국인은 하루 만에 2조 8,000억 원(약 20억 9,000만 달러)을 순매도했으며, 코스닥은 0.86% 오른 740.52로 마감했습니다.",
+      "pm_insights": "외국인 자금이 한국 대형 반도체주에서 대규모 이탈하며 코스피 5,000선 공방이 치열해졌습니다. 국내 경기 민감 소비 심리가 흔들릴 수 있는 연말 시즌에는 충성 고객 대상 리텐션 혜택과 실속형 패키지로 방어력을 높여야 합니다.",
+      "english_title": "KOSPI drops 2.36% to barely hold 5,000 as foreigners sell $2.09 billion in shares",
+      "summary_en": "South Korea's KOSPI fell 2.36% to close at 5,010.04 on December 15, briefly dipping below 5,000 during the session. Foreign investors net sold 2.8 trillion won ($2.09 billion) amid US AI stock losses and the winding down of SK hynix's share buyback. Local retail and institutional buying helped cushion the drop, while the KOSDAQ rose 0.86% to 740.52.",
+      "pm_insights_en": "Heavy foreign outflows from Korean chipmakers are keeping local market sentiment fragile near key index levels. Korean consumer and leisure brands should prioritize retention offers and value bundles.",
+      "tags": [
+        "코스피",
+        "외국인 순매도",
+        "SK하이닉스",
+        "한국 증시"
+      ]
+    },
+    {
+      "id": "2026-12-16-golf-03",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-12-15",
+      "source_name": "PR Newswire",
+      "source_url": "https://www.prnewswire.com/news-releases/trugolf-follows-australia-with-exclusive-distributors-for-the-united-kingdom-and-new-zealand-targeting-a-combined-1-5-million-usd-in-annual-sales-302967399.html",
+      "original_title": "TruGolf Follows Australia With Exclusive Distributors for the United Kingdom and New Zealand, Targeting a Combined $1.5 Million USD in Annual Sales",
+      "korean_title": "트루골프(TruGolf), 영국·뉴질랜드 5년 독점 총판 계약…연 150만 달러 해외 매출 겨냥",
+      "summary": "나스닥 상장 골프 시뮬레이터 기업 트루골프 홀딩스(TruGolf Holdings·TRUG)가 12월 15일 런던 기반 플레이스페이스 그룹('TruGolf UK') 및 호주·뉴질랜드 파트너 배링턴스 디스트리뷰션과 5년 독점 총판 계약을 체결했다고 발표했습니다. 지난 11월 30일 호주 진출에 이어 불과 보름 만에 영국과 뉴질랜드까지 3개 해외 독점 유통망을 구축했으며, 두 신규 시장에서 연간 합산 150만 달러 매출을 목표로 제시했습니다.",
+      "pm_insights": "북미 시뮬레이터 경쟁이 치열해지자 상장사 트루골프가 영국·호주·뉴질랜드 등 영연방 핵심 골프 시장으로 현지 독점 파트너 기반 해외 확장에 속도를 내고 있습니다. 글로벌 시뮬레이터 시장에서 현지 설치·AS가 가능한 파트너십 네트워크 확보가 핵심 승부처입니다.",
+      "english_title": "TruGolf signs 5-year exclusive simulator distributors in UK and New Zealand",
+      "summary_en": "Nasdaq-listed simulator maker TruGolf Holdings announced five-year exclusive distribution deals on December 15 for the United Kingdom and New Zealand. PlaySpaces Group will operate as TruGolf UK, while Barringtons Distributions expands from Australia into New Zealand. TruGolf targets a combined $1.5 million in annual sales from the two markets.",
+      "pm_insights_en": "US simulator brands are rapidly building exclusive distributor networks across the UK, Australia, and New Zealand to diversify beyond North America. Strong local installation and support partners are crucial for overseas growth.",
+      "tags": [
+        "트루골프",
+        "골프 시뮬레이터",
+        "해외 총판",
+        "골프 비즈니스"
+      ]
+    },
+    {
+      "id": "2026-12-16-golf-04",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-12-15",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/retail-new-products-news/mytime-active-introduces-golf-retail-kiosks/",
+      "original_title": "Mytime Active introduces golf retail kiosks",
+      "korean_title": "영국 마이타임 액티브, 골프장 프로숍에 '24시간 무인 커넥티드 리테일 키오스크' 도입",
+      "summary": "영국 비영리 레저 운영사 마이타임 액티브(Mytime Active)가 골프 테크 기업 파즈(PARZ)와 손잡고 산하 골프 센터에 24시간 무인 터치스크린 리테일 키오스크를 도입했습니다. 골퍼들이 라운드 직전 현장에서 골프공·티·장갑·의류·거리측정기·골프워치 등 필수 용품을 시간에 구애받지 않고 즉시 구매할 수 있게 해 프로숍 인건비를 줄이고 코칭·피팅 서비스에 역량을 집중하는 전략입니다.",
+      "pm_insights": "유럽 골프장과 연습장에서도 인건비 부담을 줄이고 24시간 부가 매출을 올리는 무인 커넥티드 키오스크 도입이 확산되고 있습니다. 24시간 무인 스크린골프 매장 역시 타석 예약 앱과 연동된 소모품·장비 무인 판매 키오스크를 붙이면 객단가를 자연스럽게 높일 수 있습니다.",
+      "english_title": "UK operator Mytime Active rolls out 24/7 connected golf retail kiosks",
+      "summary_en": "UK leisure operator Mytime Active partnered with golf tech firm PARZ to install 24/7 touchscreen retail kiosks across its golf centers. Players can buy essentials like balls, gloves, tees, apparel, and rangefinders right at the point of play. The rollout modernizes pro shop operations while freeing staff to focus on coaching and club fitting.",
+      "pm_insights_en": "Unmanned 24/7 retail kiosks let golf venues earn extra accessory sales without adding pro shop staff. Automated indoor golf studios can add similar point-of-play vending to lift revenue per visitor.",
+      "tags": [
+        "무인 키오스크",
+        "골프 리테일",
+        "프로숍 혁신",
+        "골프 비즈니스"
+      ]
+    },
+    {
+      "id": "2026-12-16-macro-03",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 8,
+      "published_date": "2026-12-15",
+      "source_name": "The Motley Fool",
+      "source_url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/",
+      "original_title": "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge",
+      "korean_title": "미 11월 PPI 0.1% 하락에도 근원 물가 끈적…오라클·클라우드플레어는 10% 안팎 급등",
+      "summary": "미국 11월 생산자물가지수(PPI)가 에너지 가격 하락에 힘입어 전월 대비 0.1% 떨어졌으나, 근원 도매물가 상승세가 이어지면서 인플레이션 둔화 속도에 대한 의구심이 남았습니다. 증시 전반의 약세 속에서도 클라우드 매출 80% 급증을 발표한 오라클(ORCL)이 9.8% 넘게 치솟고, 86억 달러 규모 AI 파트너십을 발표한 클라우드플레어(NET)가 10% 가까이 급등하며 실적 기반 차별화 장세가 뚜렷해졌습니다.",
+      "pm_insights": "거시 물가 불안으로 증시 전반이 위축되는 와중에도 오라클(클라우드 +80%)과 클라우드플레어(86억 달러 AI 계약)처럼 숫자로 증명된 인프라 기업에는 자금이 몰립니다. 제품 로드맵 역시 실질적인 매출 계약과 사용량 성장을 입증하는 지표에 집중해야 합니다.",
+      "english_title": "US November PPI slips 0.1% as sticky core prices weigh on stocks despite Oracle's 10% jump",
+      "summary_en": "US producer prices dipped 0.1% in November on lower energy costs, though sticky core prices kept inflation worries alive. Even as major indexes slid, Oracle jumped nearly 10% after reporting an 80% surge in cloud revenue. Cloudflare also rallied nearly 10% on news of an $8.6 billion AI partnership.",
+      "pm_insights_en": "In a nervous macro market, investors still reward tech firms with clear contract growth like Oracle and Cloudflare. Product leaders should anchor pitches on verified revenue and usage metrics.",
+      "tags": [
+        "미국 PPI",
+        "오라클",
+        "클라우드플레어",
+        "인플레이션"
+      ]
+    },
+    {
+      "id": "2026-12-16-sci-01",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-12-14",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+      "original_title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+      "korean_title": "NASA 로만 우주망원경, 8억 광년 은하단 '아벨 3128' 한 컷에 수십억 년 우주사 포착",
+      "summary": "NASA의 낸시 그레이스 로만(Nancy Grace Roman) 우주망원경이 지구에서 8억 광년 이상 떨어진 거대 은하단 '아벨 3128(Abell 3128)'을 중심으로 수천 개의 은하와 별을 한 장면에 담은 초광시야 딥필드 영상을 공개했습니다. NASA 고다드 우주비행센터 연구진은 가까운 밝은 천체부터 아득히 먼 초기 우주 은하까지 다층적 거리 구조를 단 한 번의 촬영으로 포착해 향후 수년간 이어질 암흑에너지·우주 진화 연구의 서막을 열었다고 평가했습니다.",
+      "pm_insights": "초광시야 단일 프레임에 다층 깊이 정보를 고해상도로 담아내는 로만 망원경의 이미징 기술은, 광학 센서와 대규모 영상 분석 파이프라인의 진화가 과학·산업 비전 시스템을 어떻게 바꾸는지 잘 보여줍니다.",
+      "english_title": "NASA Roman Space Telescope captures billions of years of cosmic history in one deep-field view",
+      "summary_en": "NASA's Nancy Grace Roman Space Telescope unveiled a deep-field image centered on galaxy cluster Abell 3128, located more than 800 million light-years from Earth. The single snapshot reveals thousands of galaxies and stars layered across vastly different cosmic distances. NASA Goddard scientists said the view previews how Roman will map dark energy and cosmic history over the coming years.",
+      "pm_insights_en": "Capturing vast, multi-layered depth in a single ultra-wide frame shows the leap in modern optical sensors. Similar advances in wide-angle imaging and automated analysis are transforming industrial and sports vision tech.",
+      "tags": [
+        "NASA",
+        "로만 우주망원경",
+        "은하단",
+        "우주 과학"
+      ]
+    },
+    {
+      "id": "2026-12-16-sci-02",
+      "category": "Science & Research",
+      "importance_score": 7,
+      "published_date": "2026-12-09",
+      "source_name": "Universe Magazine",
+      "source_url": "https://universemagazine.com/en/agony-in-the-icu-scientists-monitor-attempts-to-save-voyager-1-with-concern/",
+      "original_title": "Scientists lose hope of saving the Voyager 1 probe",
+      "korean_title": "지구서 '1광일' 259억 km 돌파한 보이저 1호, 과학 데이터 송신 중단…NASA 복구 총력",
+      "summary": "인류 최장거리 우주탐사선 NASA 보이저 1호(Voyager 1)가 지구에서 빛의 속도로 하루가 걸리는 '1광일(약 259억 km)'이라는 역사적 이정표에 도달함과 동시에 과학·공학 데이터 송신이 다시 중단되는 위기를 맞았습니다. NASA 심우주네트워크(DSN) 안테나는 탐사선의 기본 반송파 신호(carrier signal)를 여전히 수신하며 생존을 확인하고 있으며, 지상 관제팀이 원격 진단과 복구 작업에 총력을 기울이고 있습니다.",
+      "pm_insights": "왕복 통신만 이틀이 걸리는 극한 원격 환경에서도 기본 생존 신호(heartbeat)를 분리 설계해 둔 덕분에 수십 년 된 하드웨어의 원격 진단이 가능합니다. 무인 매장·원격 IoT 기기를 운영하는 팀도 주 데이터 채널과 별도의 경량 헬스체크 채널을 분리 설계하는 것이 장애 복구의 정석입니다.",
+      "english_title": "NASA engineers race to restore Voyager 1 science data as probe reaches one light-day from Earth",
+      "summary_en": "NASA's Voyager 1 reached a historic distance of one full light-day—about 25.9 billion kilometers—from Earth, even as its science and engineering data transmission stopped again. NASA's Deep Space Network still receives the probe's basic carrier signal, showing it remains alive. Ground engineers are analyzing readings in hopes of restoring full operations.",
+      "pm_insights_en": "Even 25.9 billion kilometers away, a separate basic heartbeat signal lets engineers check hardware status when main data fails. Remote IoT and unmanned venue systems benefit from the same dual-channel health design.",
+      "tags": [
+        "보이저 1호",
+        "NASA",
+        "심우주 탐사",
+        "원격 통신"
+      ]
+    }
+  ]
+}
