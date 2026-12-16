@@ -1,0 +1,238 @@
+{
+  "updated_at": "2026-12-17T07:38:00+09:00",
+  "executive_summary": "골프 산업에서는 미국골프재단(NGF)이 2026년 미국 시뮬레이터 골프 인구가 전년 대비 15% 급증한 1,060만 명, 상업용 시뮬레이터 매장이 3,500곳을 돌파했다고 발표하며 오프코스 성장세를 수치로 입증했고, 여자 실내 골프 리그 WTGL에서는 LA 골프 클럽이 보스턴을 6-4로 꺾고 4강 대진을 완성했습니다. AI 분야에서는 미국 4개 주 법무장관이 오픈AI·앤트로픽·구글·메타·딥시크 등을 상대로 고위험 프런티어 모델 개발 중단을 요구하는 연방 소송을 제기했고, 구글 딥마인드는 사이버 방어 특화 모델 '제미나이 티타늄'을, 메타는 스마트 글래스용 개인 AI 에이전트 '뮤즈' 베타를 각각 공개했습니다. 거시경제에서는 마이크론의 85억 달러 애플 메모리 공급 계약과 미·중 반도체 수출 완화 기대감에 나스닥이 1.48% 반등했으며, 한국 코스피는 장 초반 2.5% 넘게 밀렸다가 2차전지·은행주 반등으로 5,000선 부근까지 낙폭을 줄였습니다. 과학계에서는 세균의 영양분 통로를 역이용하는 항생제 표적 메커니즘과 X선·AI로 베수비오 화산재 속 고대 로마 두루마리를 해독하는 연구가 주목받았습니다.",
+  "executive_summary_en": "In golf business, the National Golf Foundation reported that US simulator golf participation rose 15% to 10.6 million in 2026 as commercial venues passed 3,500, while Los Angeles Golf Club beat Boston 6-4 to claim the final WTGL playoff spot. In AI, four US state attorneys general sued OpenAI, Anthropic, Google, Meta, and Chinese rivals to pause high-risk frontier models, while Google unveiled cybersecurity model Gemini Titanium and Meta brought its Muse AI agent to Ray-Ban smart glasses. In markets, US stocks bounced back as Micron surged on an $8.5 billion Apple memory deal, and South Korea's KOSPI narrowed early losses near 5,000. In science, researchers exposed a bacterial nutrient gateway that could aid new antibiotics and used X-rays and AI to decode ancient Roman scrolls.",
+  "articles": [
+    {
+      "id": "2026-12-17-golf-01",
+      "category": "Golf & Sports Tech",
+      "importance_score": 10,
+      "published_date": "2026-12-16",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/indoor-golf/us-simulator-golf-participation-surges-to-10-6-million/",
+      "original_title": "US simulator golf participation surges to 10.6 million",
+      "korean_title": "미국 시뮬레이터 골프 인구 1,060만 명 돌파…전년비 15% 급증·상업 매장 3,500곳 넘겨",
+      "summary": "미국골프재단(NGF)이 12월 16일 발표한 최신 통계에 따르면, 2026년 미국 내 시뮬레이터 골프 이용 인구가 전년 대비 15% 증가한 1,060만 명을 돌파하며 지난 10년간 194% 성장해 골프 전체에서 가장 빠른 성장 부문으로 자리매김했습니다. 미국 내 독립 상업용 시뮬레이터 매장 수도 5년 만에 거의 3배로 불어나 3,500곳을 넘어섰습니다. 이 수치에는 시뮬레이터를 병행 운영하는 2,100개 이상 야외 골프장과 피팅·레슨 센터, 가정용 설치 물량이 포함되지 않아 실제 시장은 훨씬 더 큽니다.",
+      "pm_insights": "미국 독립 스크린골프 매장 3,500곳 돌파와 연 15% 참여자 증가는 북미 실내 골프 시장이 초기 유행을 지나 본격적인 인프라 확장기에 진입했음을 보여줍니다. 매장 운영 SaaS·무인 예약·정기 리그 소프트웨어와 B2B 하드웨어 유지보수 시장이 앞으로 수년간 가장 확실한 성장 영역입니다.",
+      "english_title": "US simulator golf participation jumps 15% to 10.6 million as venues pass 3,500",
+      "summary_en": "More than 10.6 million Americans played simulator golf in 2026, up 15% from a year earlier, according to new National Golf Foundation data. Commercial simulator venues in the US passed 3,500, nearly tripling in five years. Over the past decade, simulator participation grew 194%, making it the fastest-growing part of US golf.",
+      "pm_insights_en": "With over 3,500 standalone commercial venues and 15% annual player growth, US indoor golf has moved into full-scale expansion. Venue management software, league platforms, and commercial hardware support represent major B2B growth opportunities.",
+      "tags": [
+        "골프 시뮬레이터",
+        "NGF 통계",
+        "실내 골프",
+        "골프 비즈니스"
+      ]
+    },
+    {
+      "id": "2026-12-17-ai-01",
+      "category": "AI Agents & LLM",
+      "importance_score": 10,
+      "published_date": "2026-12-16",
+      "source_name": "CBS News",
+      "source_url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+      "original_title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety",
+      "korean_title": "미 4개 주 법무장관, 오픈AI·앤트로픽·구글·메타·딥시크 상대로 '고위험 AI 개발 중단' 연방 소송",
+      "summary": "미국 켄터키·뉴햄프셔·뉴멕시코·로드아일랜드 등 초당파 4개 주 법무장관이 12월 16일 로드아일랜드 연방법원에 오픈AI, 앤트로픽, 구글(알파벳), 메타, 스페이스X는 물론 알리바바·딥시크·문샷AI·Z.ai 등 중국 AI 기업까지 상대로 전례 없는 소송을 제기했습니다. 이들은 적절한 안전장치 없는 고위험 프런티어 AI 모델이 사이버공격과 인간 통제 이탈 위험을 초래한다며, 금전 배상 대신 독립적 안전 검증 전까지 신규 모델 개발·출시를 중단하는 연방 금지명령을 청구했습니다.",
+      "pm_insights": "미국 주 정부들이 새로운 입법을 기다리지 않고 기존 법령으로 프런티어 AI 모델 출시 자체에 제동을 거는 사법적 압박에 나섰습니다. 기업용 AI 제품팀은 규제 불확실성에 대비해 모델 출처 투명성, 안전 평가 로그, 다중 모델 대체 경로를 확보해야 합니다.",
+      "english_title": "Four US states sue OpenAI, Anthropic, Google, and rivals to pause high-risk AI models",
+      "summary_en": "A bipartisan group of four US state attorneys general sued OpenAI, Anthropic, Google, Meta, SpaceX, and Chinese firms including DeepSeek and Alibaba on December 16. Filed in Rhode Island federal court, the suit argues that high-risk AI models lack proper guardrails against hacks and loss of control. The states ask a judge to halt new high-risk releases until independent experts verify their safety.",
+      "pm_insights_en": "State regulators are now using federal courts to challenge frontier AI releases directly. Product teams relying on advanced LLMs should prepare multi-model backups and clear safety audit records.",
+      "tags": [
+        "AI 소송",
+        "AI 규제",
+        "오픈AI",
+        "앤트로픽"
+      ]
+    },
+    {
+      "id": "2026-12-17-ai-02",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-16",
+      "source_name": "CyberScoop",
+      "source_url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
+      "original_title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+      "korean_title": "구글 딥마인드, 사이버 방어 특화 모델 '제미나이 티타늄' 공개…48시간 만에 제로데이 100여 건 발굴",
+      "summary": "구글 딥마인드가 사이버 방어·취약점 탐지·패치에 특화된 프런티어 AI 모델 '제미나이 티타늄(Gemini Titanium)'을 12월 16일 공개했습니다. 일반 대중에게 공개하지 않고 검증된 정부 기관·핵심 인프라 운영사·보안 기업에만 제한 제공하는 '페어윈드 비컨(Fairwind Beacon)' 프로그램으로 배포되며, 테스트 과정에서 48시간 만에 100개 이상의 제로데이 취약점을 찾아내는 성능을 입증했습니다.",
+      "pm_insights": "오픈소스 AI 해킹 도구가 확산되면서 사이버 보안 영역에서도 범용 LLM이 아닌 '전용·제한 접근 프런티어 모델' 시장이 열렸습니다. 클라우드 백엔드와 회원 결제 시스템을 운영하는 제품팀도 AI 기반 자동 취약점 점검 도구 도입을 표준화할 시점입니다.",
+      "english_title": "Google launches Gemini Titanium, a restricted cybersecurity AI model for defenders",
+      "summary_en": "Google DeepMind unveiled Gemini Titanium on December 16, a specialized frontier AI model built for cyber defense and finding software flaws. Rather than a public release, Google is limiting access through its Fairwind Beacon program for vetted governments, critical infrastructure, and security firms. In testing, the model helped find over 100 zero-day flaws in 48 hours.",
+      "pm_insights_en": "Cybersecurity is shifting to specialized AI defense models as AI-powered hacking tools spread. Engineering teams running cloud apps and payment platforms should adopt automated AI security scanning.",
+      "tags": [
+        "구글 딥마인드",
+        "제미나이 티타늄",
+        "사이버보안",
+        "AI 모델"
+      ]
+    },
+    {
+      "id": "2026-12-17-ai-03",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-16",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "original_title": "Muse arrives on Meta AI glasses in the US",
+      "korean_title": "메타, 레이밴·오클리 스마트 글래스에 개인 AI 에이전트 '뮤즈(Muse)' 미국 베타 배포",
+      "summary": "메타(Meta)가 미국 내 레이밴 메타 및 오클리 메타 스마트 글래스 이용자를 대상으로 개인 맞춤형 AI 에이전트 '뮤즈(Muse)' 베타 버전을 배포하기 시작했습니다. 이용자는 원하는 이름을 호출어(wake word)로 지정해 자연스러운 음성 대화를 나눌 수 있으며, 스마트폰·PC 등 다른 기기에서의 대화 이력과 서드파티 서비스 커넥터를 그대로 이어받아 핸즈프리 작업을 수행할 수 있습니다.",
+      "pm_insights": "개인 AI 에이전트가 스마트폰 화면을 넘어 '음성·시각 기반 웨어러블 안경'으로 확장되고 있습니다. 야외 골프 라운드 중 양손이 자유로워야 하는 골퍼에게 스마트 글래스 기반 실시간 캐디·거리·바람·샷 기록 AI 에이전트 경험은 매우 자연스러운 차세대 UX가 됩니다.",
+      "english_title": "Meta rolls out beta of personal AI agent Muse to smart glasses in the US",
+      "summary_en": "Meta began rolling out a US beta of its personal AI agent, Muse, for Ray-Ban Meta and Oakley Meta smart glasses on December 16. Wearers can pick a custom wake word to hold hands-free voice chats. Muse remembers past conversations from other devices and links with third-party services.",
+      "pm_insights_en": "Personal AI agents are moving off phone screens onto hands-free smart glasses. For outdoor golfers whose hands are busy swinging clubs, wearable voice AI caddies offer a compelling future interface.",
+      "tags": [
+        "메타",
+        "스마트 글래스",
+        "AI 에이전트",
+        "웨어러블"
+      ]
+    },
+    {
+      "id": "2026-12-17-macro-01",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-12-16",
+      "source_name": "The Motley Fool",
+      "source_url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+      "original_title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
+      "korean_title": "뉴욕 증시 반도체 랠리로 급반등…나스닥 1.48% 상승·마이크론 애플과 85억 달러 계약에 7.9% 급등",
+      "summary": "12월 16일 뉴욕 증시는 반도체주 강세와 미·중 반도체 수출 완화 기대감에 힘입어 최근 수 주 만에 가장 강한 반등장을 기록했습니다. 나스닥 종합지수가 1.48% 오른 23,448, S&P 500이 1.17% 상승한 6,974, 다우지수가 0.43% 오른 47,916으로 마감했습니다. 특히 마이크론(MU)은 애플 자체 5G 모뎀용 85억 달러 규모 메모리 공급 계약 소식에 7.9% 급등했고, AMD 역시 9% 넘게 치솟았습니다.",
+      "pm_insights": "대규모 AI·반도체 공급 계약과 미·중 통상 완화 신호가 확인되자 기술주 투자 심리가 빠르게 되살아났습니다. 한국 반도체·IT 업황과 직결되는 마이크론의 실적 발표가 이어지는 만큼 연말 국내 증시와 테크 소비 심리 반등 여부를 주시해야 합니다.",
+      "english_title": "Nasdaq jumps 1.48% and S&P 500 rises 1.17% as Micron and AMD lead chip rally",
+      "summary_en": "US stocks rebounded strongly on December 16, led by semiconductor shares and hopes for smoother US-China chip trade. The Nasdaq Composite gained 1.48% to 23,448, the S&P 500 rose 1.17% to 6,974, and the Dow added 0.43% to 47,916. Micron jumped nearly 7.9% on an $8.5 billion Apple memory supply deal, while AMD surged over 9%.",
+      "pm_insights_en": "Concrete hardware supply deals like Micron's Apple contract quickly restored investor appetite for tech stocks. A steadier semiconductor cycle also supports corporate tech spending across the US and Korea.",
+      "tags": [
+        "뉴욕 증시",
+        "마이크론",
+        "반도체",
+        "애플"
+      ]
+    },
+    {
+      "id": "2026-12-17-golf-02",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-12-16",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/property/quinta-do-lago-expands-golf-portfolio-with-san-lorenzo-acquisition/",
+      "original_title": "Quinta do Lago expands golf portfolio with San Lorenzo acquisition",
+      "korean_title": "포르투갈 명문 리조트 '킨타 두 라고', 산 로렌조 골프코스 인수…4개 18홀 챔피언십 체제 구축",
+      "summary": "포르투갈 알가르브 지역의 대표 럭셔리 골프 리조트 킨타 두 라고(Quinta do Lago)가 인근 명문 코스인 산 로렌조 골프코스(San Lorenzo Golf Course)를 인수했다고 12월 16일 발표했습니다. 이번 인수로 킨타 두 라고는 기존 노스·사우스·라란잘 코스에 더해 총 4개의 18홀 챔피언십 코스를 보유한 유럽 최상위 골프 데스티네이션으로 규모를 키웠으며, 대규모 코스 리노베이션을 추진할 예정입니다.",
+      "pm_insights": "유럽과 북미 프리미엄 골프 리조트들이 인접 명문 코스를 잇따라 인수·통합하며 멀티 코스 복합 리조트 체제로 대형화하고 있습니다. 대형 리조트 그룹일수록 통합 예약·멤버십·실내 퍼포먼스 센터를 일괄 도입할 자본력이 커 핵심 B2B 타깃입니다.",
+      "english_title": "Portugal's Quinta do Lago acquires San Lorenzo Golf Course to reach four championship layouts",
+      "summary_en": "Luxury Portuguese resort Quinta do Lago announced on December 16 that it acquired San Lorenzo Golf Course in the Algarve. The deal expands the estate to four 18-hole championship courses alongside its North, South, and Laranjal layouts. Quinta do Lago plans a major renovation of San Lorenzo under its new ownership.",
+      "pm_insights_en": "Leading destination resorts are buying neighboring courses to build larger multi-course luxury hubs. Bigger resort groups have the scale to invest in unified booking apps and high-end indoor training centers.",
+      "tags": [
+        "골프 리조트",
+        "골프 M&A",
+        "유럽 골프",
+        "골프 비즈니스"
+      ]
+    },
+    {
+      "id": "2026-12-17-golf-03",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-12-16",
+      "source_name": "Yardbarker",
+      "source_url": "https://www.yardbarker.com/golf/articles/michelle_wie_wests_new_putter_helps_send_los_angeles_to_wtgl_playoffs/s1_17615_44718932",
+      "original_title": "Michelle Wie West’s New Putter Helps Send Los Angeles to WTGL Playoffs",
+      "korean_title": "LA 골프 클럽, 15번 홀 해머로 보스턴 6-4 제압…미셸 위 웨스트 맹활약에 WTGL 4강 합류",
+      "summary": "여자 실내 팀 골프 리그 WTGL 정규 최종전에서 로스앤젤레스 골프 클럽(미셸 위 웨스트·앨리슨 리·가비 로페스)이 보스턴 커먼 골프를 6-4로 꺾고 마지막 4강 플레이오프 티켓을 거머쥐었습니다. LA는 WTGL 사상 최초로 개막 1~3번 홀을 휩쓴 뒤 4-4 동점으로 맞선 최종 15번 홀에서 2점짜리 '해머(Hammer)'를 던졌고, 사흘 전 새 브룸스틱 퍼터로 교체한 미셸 위 웨스트가 결정적 버디를 예약하며 승부에 마침표를 찍었습니다.",
+      "pm_insights": "정규 마지막 홀에 2배 배팅 규칙인 '해머'와 스타 선수의 장비 교체 스토리가 맞물리며 실내 골프 중계의 극적 긴장감을 극대화했습니다. 스크린골프 팀전·리그 서비스에도 막판 역전이 가능한 배수 베팅(해머형) 규칙을 도입하면 몰입도를 크게 높일 수 있습니다.",
+      "english_title": "Michelle Wie West's new putter helps Los Angeles beat Boston 6-4 for WTGL playoff spot",
+      "summary_en": "Los Angeles Golf Club defeated Boston Common Golf 6-4 on December 15 to grab the fourth and final spot in the inaugural WTGL playoffs. LA became the first WTGL team to sweep the opening three holes before Boston rallied to tie it 4-4. On the 15th and final hole, LA dropped the Hammer and Michelle Wie West sealed the win using a new broomstick putter.",
+      "pm_insights_en": "High-stakes rules like the double-point Hammer turn indoor golf matches into dramatic TV endings. Adding optional double-value holes to commercial simulator leagues can boost excitement for casual players.",
+      "tags": [
+        "WTGL",
+        "미셸 위 웨스트",
+        "실내 골프 리그",
+        "골프 테크"
+      ]
+    },
+    {
+      "id": "2026-12-17-macro-02",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 8,
+      "published_date": "2026-12-16",
+      "source_name": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/economy/20261216/seoul-shares-narrow-losses-in-late-wednesday-morning-trade-to-near-5000",
+      "original_title": "Seoul shares narrow losses in late Wednesday morning trade to near 5,000",
+      "korean_title": "코스피, 장 초반 2.53% 급락 후 2차전지·은행주 반등에 4,994선까지 낙폭 축소",
+      "summary": "12월 16일 한국 코스피는 간밤 미국 증시 하락과 반도체주 약세 여파로 전일 대비 2.53% 급락 출발했으나, 오전 장 후반 2차전지 및 은행주 매수세가 유입되며 하락 폭을 0.3%(15.15포인트)로 크게 줄여 4,994.89까지 회복했습니다. 반도체 업종 변동성이 이어지는 가운데 업종 간 순환매가 지수 하단을 방어하는 흐름이 나타났습니다.",
+      "pm_insights": "코스피가 5,000선 부근에서 강한 하방 경직성을 보이며 반도체 외 업종으로 자금이 분산되고 있습니다. 간밤 뉴욕 증시에서 마이크론과 AMD가 급반등한 만큼 국내 증시와 IT 투자 심리도 숨통이 트일 가능성이 높습니다.",
+      "english_title": "KOSPI trims steep early 2.53% drop to hover near 5,000 as battery and bank stocks rise",
+      "summary_en": "South Korea's KOSPI opened 2.53% lower on December 16 on semiconductor weakness before trimming most of its losses later in the morning. Gains in battery and bank shares lifted the index back to 4,994.89, down just 0.3% by 11:20 a.m. Investors balanced chip sector worries against broader local buying.",
+      "pm_insights_en": "Sector rotation into banks and batteries helped steady Korean equities near 5,000. Combined with Wall Street's overnight chip rally, domestic market sentiment may stabilize heading into year-end.",
+      "tags": [
+        "코스피",
+        "한국 증시",
+        "2차전지",
+        "반도체"
+      ]
+    },
+    {
+      "id": "2026-12-17-sci-01",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-12-16",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+      "original_title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+      "korean_title": "스웨덴 우메오대 연구진, 세균 영양분 흡수 통로에 숨은 '아킬레스건' 규명…신규 항생제 단서",
+      "summary": "스웨덴 우메오대(Umeå University) 연구팀이 세균이 생존에 필요한 영양분을 세포 안으로 끌어들이는 수송 단백질(transporter) 통로를 통해 독성 비소 화합물이 침투하는 예상치 못한 메커니즘을 밝혀내 학술지 '사이언스 어드밴시스(Science Advances)'에 발표했습니다. 세균의 생존 통로가 유익한 영양소와 유해 물질을 완벽히 구분하지 못한다는 취약점을 드러낸 이번 발견은, 항생제 내성균을 겨냥한 차세대 약물 전달 전략으로 이어질 전망입니다.",
+      "pm_insights": "세균이 필수적으로 열어두어야 하는 영양 통로를 약물 유입 경로로 역이용하는 '트로이 목마' 전략은 내성 문제를 돌파할 바이오 신약 설계의 핵심 아이디어입니다.",
+      "english_title": "Scientists uncover bacteria's hidden Achilles' heel in nutrient transport gateways",
+      "summary_en": "Researchers at Sweden's Umeå University discovered that toxic arsenic compounds can sneak into bacteria through the same membrane transporter proteins microbes use to absorb nutrients. Published in Science Advances, the finding exposes a weak spot in a system bacteria need to survive. Scientists say the mechanism could inspire new ways to deliver antibiotics against drug-resistant infections.",
+      "pm_insights_en": "Using a cell's own essential nutrient gateways to smuggle in medicine offers a smart strategy against antibiotic resistance. Targeted delivery mechanisms are becoming a major frontier in biotech.",
+      "tags": [
+        "항생제 내성",
+        "미생물학",
+        "사이언스 어드밴시스",
+        "생명과학"
+      ]
+    },
+    {
+      "id": "2026-12-17-golf-04",
+      "category": "Golf & Sports Tech",
+      "importance_score": 7,
+      "published_date": "2026-12-15",
+      "source_name": "Golf Monthly",
+      "source_url": "https://www.golfmonthly.com/news/golf-channel-games-2026-teams-format-and-how-to-watch",
+      "original_title": "Golf Channel Games 2026: Teams, Format And How To Watch",
+      "korean_title": "셰플러 vs 매킬로이 '2026 옵텀 골프 채널 게임즈' 프라임타임 생중계…6개 스피드 챌린지 격돌",
+      "summary": "스코티 셰플러 팀과 로리 매킬로이 팀이 맞붙는 제2회 '옵텀 골프 채널 게임즈'가 12월 16일 밤(현지) 플로리다 주피터 트럼프 내셔널 골프클럽 야간 조명 아래에서 열렸습니다. 골프 채널과 USA 네트워크, 골프패스 프라임타임 생중계로 편성된 이 대회는 기존 14클럽 챌린지·팀 릴레이에 신설된 '골프 퐁'과 '틱택토'까지 6개 타임어택 종목으로 젊은 유튜브 시청층을 공략했습니다.",
+      "pm_insights": "정규 투어 오프시즌 프라임타임에 유튜브 크리에이터 문법을 결합한 2~4시간짜리 스피드 챌린지 포맷이 방송사의 핵심 흥행 공식으로 자리 잡았습니다. 실내 골프 플랫폼도 짧은 시간 안에 즐길 수 있는 챌린지형 미니게임 콘텐츠 투자를 늘려야 합니다.",
+      "english_title": "Scheffler and McIlroy headline 2026 Optum Golf Channel Games in primetime broadcast",
+      "summary_en": "Team Scottie Scheffler and Team Rory McIlroy faced off under the lights on December 16 in the second annual Optum Golf Channel Games in Florida. Airing live in primetime on Golf Channel and USA Network, the event featured six fast-paced skill challenges including new Golf Pong and Tic-Tac-Toe contests. The format adapts YouTube-style golf entertainment for mainstream TV audiences.",
+      "pm_insights_en": "Broadcasters are leaning into fast, YouTube-inspired skill challenges to win younger viewers during golf's off-season. Indoor golf platforms can mirror this trend with short, shareable challenge game modes.",
+      "tags": [
+        "골프 채널 게임즈",
+        "스코티 셰플러",
+        "로리 매킬로이",
+        "골프 미디어"
+      ]
+    },
+    {
+      "id": "2026-12-17-sci-02",
+      "category": "Science & Research",
+      "importance_score": 7,
+      "published_date": "2026-12-16",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+      "original_title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+      "korean_title": "X선·AI·납 잉크 흔적 결합으로 2,000년 전 베수비오 화산재 속 고대 로마 두루마리 해독 돌파구",
+      "summary": "미국 UC버클리와 국립표준기술연구소(NIST) 공동 연구진이 서기 79년 베수비오 화산 폭발로 탄화된 고대 로마 파피루스 두루마리 조각에서 납(lead) 성분 기반 잉크 흔적을 확인하고, 이를 고해상도 X선 이미징과 AI 판독에 결합하는 연구 결과를 학술지 '플로스 원(PLOS One)'에 발표했습니다. 물리적으로 펼칠 수 없는 2,000년 전 탄화 문서의 문자를 비파괴 방식으로 복원할 결정적 단서가 확보됐습니다.",
+      "pm_insights": "고해상도 비파괴 X선 영상과 AI 패턴 인식을 결합해 육안으로 불가능한 미세 신호를 복원하는 기술은, 산업용 비파괴 검사(NDT)와 정밀 품질 관리 솔루션으로도 직결됩니다.",
+      "english_title": "X-rays, AI, and lead ink traces help decode 2,000-year-old Roman scrolls from Vesuvius",
+      "summary_en": "Researchers from UC Berkeley and NIST reported in PLOS One that traces of lead-based ink in carbonized Roman scroll fragments could help unlock texts buried by Mount Vesuvius in 79 CE. Combining those chemical traces with advanced X-ray imaging and AI lets scientists read scrolls that are too fragile to unroll physically.",
+      "pm_insights_en": "Pairing non-destructive X-ray scanning with AI signal recovery turns unreadable physical damage into clear data. Similar computer-vision pipelines are transforming industrial inspection and quality control.",
+      "tags": [
+        "베수비오 두루마리",
+        "AI 해독",
+        "X선 이미징",
+        "고고학"
+      ]
+    }
+  ]
+}
