@@ -1,0 +1,259 @@
+{
+  "updated_at": "2026-12-18T07:35:00+09:00",
+  "executive_summary": "골프 비즈니스에서는 클럽 관리 소프트웨어 기업 엑스플로어 테크놀로지스(Xplor Technologies)가 전 세계 1만 1,000여 골프장이 쓰는 골프 지니어스(Golf Genius) 인수 계약을 체결하며 대형 SaaS 통합을 예고했고, 탑골프 야스 아일랜드(아부다비)와 골프 VX 기반 대형 실내 센터가 잇달아 문을 열었습니다. AI 분야에서는 앤트로픽이 클로드 에이전트로 수만 건의 생물학 가설을 발굴해 공개하고 1억 달러 검증 보조금을 발표했으며, 구글은 13세 미만 아동의 제미나이 기본 활성화 문제로 미국 FTC와 사상 최대인 10억 달러 합의에 도달했습니다. 거시경제에서는 미국 상원 청문회 이후 엔비디아 우려가 누그러지며 S&P 500(+3.19%)과 나스닥(+4.14%)이 급반등했고, 영국 영란은행은 5대 4 표결로 기준금리를 4.0%로 동결한 반면 유럽중앙은행(ECB)은 0.25%포인트 인상을 단행했습니다. 과학계에서는 mRNA가 세포 내 영양 농도에 따라 스스로 서열을 바꾸는 메커니즘과 빅뱅 직후 성분을 간직한 원시 은하 발견이 주목받았습니다.",
+  "executive_summary_en": "In golf business, Xplor Technologies agreed to acquire Golf Genius, uniting club operations software with tournament tools across 11,000 facilities, while Topgolf opened on Yas Island and Golf VX launched a major Vancouver indoor center. In AI, Anthropic unveiled Claude Conjectures with $100 million in biology validation grants, Google reached a record $1 billion FTC privacy settlement over Gemini for kids, and Newsweek filed a class-action copyright suit against OpenAI. In markets, US stocks surged as Nvidia jumped nearly 12%, the Bank of England held rates at 4.0% while the ECB raised rates, and South Korea's KOSPI climbed over 2%. In science, researchers found mRNAs that edit their own sequences to sense nutrients and spotted the most chemically pristine galaxy ever seen.",
+  "articles": [
+    {
+      "id": "2026-12-18-golf-01",
+      "category": "Golf & Sports Tech",
+      "importance_score": 10,
+      "published_date": "2026-12-17",
+      "source_name": "PR Newswire",
+      "source_url": "https://www.prnewswire.com/news-releases/xplor-technologies-to-acquire-golf-genius-expanding-its-golf--club-technology-portfolio-302970678.html",
+      "original_title": "Xplor Technologies to Acquire Golf Genius, Expanding Its Golf & Club Technology Portfolio",
+      "korean_title": "엑스플로어 테크놀로지스, 전 세계 1.1만 골프장 쓰는 '골프 지니어스' 인수…골프 SaaS 대형 통합",
+      "summary": "글로벌 클럽·피트니스 소프트웨어 기업 엑스플로어 테크놀로지스(Xplor Technologies)가 12월 17일 대회·리그·핸디캡 관리 소프트웨어 선두주자인 골프 지니어스(Golf Genius) 인수 본계약을 체결했습니다. 골프 지니어스는 전 세계 약 1만 1,000개 골프장과 협회가 사용하는 핵심 플랫폼으로, 기존 클럽에센셜(Clubessential)·포업(foreUP)·블루골프(BlueGolf)가 속한 엑스플로어 골프 앤 클럽 포트폴리오에 합류합니다. 거래는 규제 승인을 거쳐 2027년 초 마무리될 예정이며, 창업자 크리스 칼마이어 CEO가 계속 회사를 이끕니다.",
+      "pm_insights": "골프장 백오피스(결제·티타임·회원관리)와 골퍼 프런트엔드(대회·리그·스코어링)가 하나의 거대 SaaS 생태계로 통합되고 있습니다. 단일 기능 앱은 설 자리가 좁아지고 있어, 골프 소프트웨어 PM은 클럽 운영 데이터와 골퍼 참여 데이터를 한 번에 잇는 통합 워크플로 설계에 집중해야 합니다.",
+      "english_title": "Xplor Technologies agrees to acquire Golf Genius in major golf software deal",
+      "summary_en": "Xplor Technologies announced a deal on December 17 to acquire Golf Genius. Golf Genius provides tournament, league, and handicap software to nearly 11,000 golf facilities worldwide. It will join Clubessential and foreUP inside Xplor's golf portfolio in early 2027.",
+      "pm_insights_en": "Club operations software and golfer engagement apps are merging into unified platforms. Golf tech teams should focus on end-to-end workflows that connect booking, billing, and live tournament play.",
+      "tags": [
+        "골프 SaaS",
+        "M&A",
+        "골프 지니어스",
+        "골프 비즈니스"
+      ]
+    },
+    {
+      "id": "2026-12-18-golf-02",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-12-17",
+      "source_name": "The Golf Wire",
+      "source_url": "https://thegolfwire.com/topgolf-yas-island-grand-inauguration/",
+      "original_title": "Game On! Topgolf Yas Island Celebrate Grand Inauguration Ahead of Public Opening on 17 December",
+      "korean_title": "탑골프 야스 아일랜드 12월 17일 공식 개장…아부다비 대형 오프코스 엔터테인먼트 거점 가동",
+      "summary": "탑골프(Topgolf)가 아랍에미리트 아부다비 야스 아일랜드에서 공식 개장 기념식을 열고 12월 17일 일반 대중에게 문을 열었습니다. 두바이에 이어 중동 핵심 관광·레저 허브에 들어선 이번 매장은 인터랙티브 타석 게임, 다이닝, 라이브 엔터테인먼트를 결합한 대형 오프코스 골프 복합 시설입니다. 탑골프는 중동 지역의 높은 호스피탈리티 수요를 발판으로 비골퍼와 가족 단위 방문객까지 흡수하는 글로벌 확장 전략을 가속하고 있습니다.",
+      "pm_insights": "오프코스 골프 엔터테인먼트가 북미를 넘어 중동 대형 관광 단지의 핵심 앵커 시설로 자리 잡고 있습니다. 기술 기반 타석 게임과 식음료·이벤트 매출을 결합한 하이브리드 공간 모델이 글로벌 스크린·연습장 사업의 표준 수익 공식이 되고 있습니다.",
+      "english_title": "Topgolf Yas Island opens to the public in Abu Dhabi on December 17",
+      "summary_en": "Topgolf celebrated the grand inauguration of Topgolf Yas Island in Abu Dhabi ahead of its December 17 public opening. The new venue blends tech-enabled hitting bays with dining and social entertainment. It marks a major expansion of off-course golf in the Middle East.",
+      "pm_insights_en": "Tech-driven golf entertainment venues are becoming anchor attractions in major global tourist hubs. Combining interactive bay games with hospitality revenue remains the strongest off-course business model.",
+      "tags": [
+        "탑골프",
+        "오프코스 골프",
+        "중동 확장",
+        "골프 비즈니스"
+      ]
+    },
+    {
+      "id": "2026-12-18-golf-03",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-12-17",
+      "source_name": "The Golf Wire",
+      "source_url": "https://thegolfwire.com/golf-vx-greentee-richmond-opening/",
+      "original_title": "Golf VX Powers GreenTee Golf Centre Richmond's December 18 Opening",
+      "korean_title": "골프 VX, 캐나다 밴쿠버 대형 실내 골프 센터 '그린티 리치먼드' 12월 18일 공식 오픈",
+      "summary": "시뮬레이터 기술 기업 골프 VX(Golf VX)가 12월 18일 캐나다 메트로 밴쿠버 지역에 문을 여는 대형 실내 골프 복합 공간 '그린티 골프 센터 리치먼드(GreenTee Golf Centre Richmond)'에 핵심 시뮬레이터 시스템을 공급했습니다. 이 센터는 다수의 몰입형 시뮬레이터 타석과 식음료·사교 공간을 결합해 겨울철이 긴 북미 도심 골퍼들에게 사계절 플레이 환경을 제공합니다. 미국에 이어 캐나다에서도 대형 상업용 시뮬레이터 매장 출점이 빠르게 이어지고 있습니다.",
+      "pm_insights": "북미 실내 골프 시장이 소규모 연습장 위주에서 다타석·호스피탈리티 결합형 대형 플래그십 매장으로 고도화되고 있습니다. 하드웨어 공급사는 단순 센서 정확도를 넘어 매장 운영 안정성과 고객 재방문 콘텐츠를 함께 제공해야 수주 경쟁력을 확보할 수 있습니다.",
+      "english_title": "Golf VX powers the December 18 opening of GreenTee Golf Centre Richmond",
+      "summary_en": "Golf VX is supplying the simulator technology for GreenTee Golf Centre Richmond, opening December 18 in Metro Vancouver. The large indoor venue combines multiple immersive simulator bays with food and social spaces. It reflects strong commercial indoor golf growth across North America.",
+      "pm_insights_en": "Commercial indoor golf centers in North America are scaling into large hospitality venues. Simulator vendors win deals by pairing reliable hardware with engaging multi-bay software.",
+      "tags": [
+        "골프 시뮬레이터",
+        "골프 VX",
+        "실내 골프",
+        "북미 시장"
+      ]
+    },
+    {
+      "id": "2026-12-18-golf-04",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-12-17",
+      "source_name": "Golf Monthly",
+      "source_url": "https://www.golfmonthly.com/news/golfs-place-at-2032-olympics-in-doubt-following-ioc-announcement",
+      "original_title": "Golf's Place At 2032 Olympics In Doubt Following IOC Announcement",
+      "korean_title": "2032 브리즈번 올림픽 골프 잔류 불확실…IOC 집행위 초기 핵심 종목 명단서 제외",
+      "summary": "국제올림픽위원회(IOC) 집행위원회가 2032년 호주 브리즈번 올림픽의 초기 확정(ring-fenced) 종목 권고안을 발표하면서 골프가 해당 명단에 포함되지 않아 향후 올림픽 잔류 여부에 의문이 제기됐습니다. 골프는 2016년 리우 올림픽에서 112년 만에 정식 종목으로 복귀한 뒤 2028년 LA 올림픽까지 유지가 확정돼 있으나, 2032년 대회는 추가 검토 대상에 놓이게 됐습니다. 국제골프연맹(IGF)과 주요 투어들은 젊은 시청자 유입과 글로벌 파급력을 입증해야 하는 과제를 안게 됐습니다.",
+      "pm_insights": "올림픽 종목 유지 여부는 신흥국 골프 대중화와 글로벌 스폰서십 예산에 직접적인 영향을 미칩니다. 혼성 단체전이나 속도감 있는 경기 포맷 도입 등 시청자 친화적 혁신이 골프 산업 전체의 핵심 의제로 떠오를 전망입니다.",
+      "english_title": "Golf's spot at the 2032 Brisbane Olympics faces doubt after IOC update",
+      "summary_en": "Golf's future at the 2032 Brisbane Olympics is uncertain after an IOC Executive Board update. The board did not include golf on its initial list of protected sports for the Games. Golf remains set for Los Angeles 2028, while 2032 spots await further review.",
+      "pm_insights_en": "Olympic status drives youth participation and global sponsorship for golf outside core markets. Golf leaders face growing pressure to adopt faster, fan-friendly formats.",
+      "tags": [
+        "2032 올림픽",
+        "IOC",
+        "골프 산업",
+        "글로벌 골프"
+      ]
+    },
+    {
+      "id": "2026-12-18-ai-01",
+      "category": "AI Agents & LLM",
+      "importance_score": 10,
+      "published_date": "2026-12-17",
+      "source_name": "Fortune",
+      "source_url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/",
+      "original_title": "Anthropic’s AI agents make tens of thousands of possible breakthroughs in biology",
+      "korean_title": "앤트로픽, 클로드 AI 에이전트로 생물학 가설 수만 건 발굴…'클로드 컨젝처스' 공개·1억 달러 보조금",
+      "summary": "앤트로픽(Anthropic)이 12월 17일 자사 클로드(Claude) AI 에이전트 팀이 공개 유전체 데이터셋을 자율 분석해 수만 건의 잠재적 생물학 발견 후보를 도출했다고 발표했습니다. 앤트로픽은 이 가설들을 전 세계 연구자에게 개방하는 카탈로그 '클로드 컨젝처스(Claude Conjectures)'를 출범시키고, 독립 대학·비영리 연구실이 실제 실험실(wet lab)에서 가설을 검증할 수 있도록 1억 달러 규모의 연구 보조금 프로그램을 함께 내놓았습니다. AI 에이전트가 단순 문헌 요약을 넘어 과학적 가설 생성 엔진으로 진입했음을 보여주는 이정표입니다.",
+      "pm_insights": "자율 AI 에이전트가 대규모 과학 데이터를 스캔해 가설을 대량 생산하는 시대가 열렸지만, 실제 가치 창출의 병목은 여전히 오프라인 실험 검증에 있습니다. AI 제품 전략에서도 모델 생성 능력과 현실 세계 검증 파이프라인을 결합하는 구조가 핵심 경쟁력입니다.",
+      "english_title": "Anthropic unveils Claude Conjectures with $100M in biology validation grants",
+      "summary_en": "Anthropic announced on December 17 that teams of Claude AI agents generated tens of thousands of biology hypotheses from public genomic data. The company launched an open catalog called Claude Conjectures for scientists. It also pledged $100 million in grants for independent labs to test those ideas.",
+      "pm_insights_en": "AI agents can now generate scientific hypotheses at massive scale, shifting the bottleneck to real-world lab testing. Winning vertical AI products must pair agent discovery with trusted validation loops.",
+      "tags": [
+        "앤트로픽",
+        "클로드 에이전트",
+        "AI 과학",
+        "생물학"
+      ]
+    },
+    {
+      "id": "2026-12-18-ai-02",
+      "category": "AI Agents & LLM",
+      "importance_score": 10,
+      "published_date": "2026-12-16",
+      "source_name": "Fortune",
+      "source_url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+      "original_title": "Google will pay $1 billion in a record FTC settlement and let schools turn off AI in Search",
+      "korean_title": "구글, 아동 제미나이 프라이버시 위반으로 FTC에 사상 최대 10억 달러 합의…학교용 'AI 끄기' 도입",
+      "summary": "구글이 13세 미만 아동 계정에 부모의 검증된 동의 없이 제미나이(Gemini) 챗봇과 AI 검색 기능을 기본 활성화해 아동 온라인 개인정보보호법(COPPA)을 위반한 혐의로 미국 연방거래위원회(FTC)와 사상 최대인 10억 달러(약 1조 4,000억 원) 규모의 합의에 도달했습니다. 합의안에 따라 구글은 초·중·고교 관리자와 학부모가 AI 오버뷰·AI 모드·구글 렌즈를 완전히 끌 수 있는 'AI 없는 웹 검색 모드'를 제공해야 하며, 무단 수집된 아동 데이터를 삭제해야 합니다.",
+      "pm_insights": "소비자 제품에 AI 기능을 기본값(opt-out)으로 밀어 넣는 성장 전략이 강력한 규제 리스크에 직면했습니다. 교육·아동·가족 대상 AI 기능을 설계할 때는 명확한 연령 검증과 관리자 수준의 AI 스위치(off-switch)를 초기 설계부터 포함해야 합니다.",
+      "english_title": "Google pays record $1 billion FTC settlement and adds AI off-switch for schools",
+      "summary_en": "Google agreed to pay a record $1 billion penalty to settle FTC charges over children's privacy. Regulators said Google turned on Gemini AI features by default for children under 13 without parental consent. Google must now let schools and parents use a plain Web search mode without AI.",
+      "pm_insights_en": "Default AI rollouts now carry huge regulatory fines when minors are involved. Product teams must build clear consent flows and simple AI off-switches into consumer and education tools.",
+      "tags": [
+        "구글",
+        "FTC 합의",
+        "AI 규제",
+        "제미나이"
+      ]
+    },
+    {
+      "id": "2026-12-18-ai-03",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-17",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models",
+      "original_title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "korean_title": "뉴스위크, 오픈AI 상대로 언론사 최초 집단소송 제기…'무단 기사 수집·모델 학습' 저작권 침해 주장",
+      "summary": "미국 시사주간지 뉴스위크(Newsweek)가 12월 17일 뉴욕 맨해튼 연방법원에 오픈AI를 상대로 언론·출판업계 최초의 집단소송(class-action) 성격의 저작권 침해 소송을 제기했습니다. 뉴스위크는 오픈AI가 허가나 보상 없이 자사 웹 기사와 저널리즘 콘텐츠를 대규모로 긁어가(scraping) 거대언어모델을 학습시키고 챗GPT 답변으로 트래픽과 광고 수익을 잠식했다고 주장했습니다. 개별 소송을 넘어 다수 중소 언론사가 합류할 수 있는 집단소송 형식을 취해 AI 학습 데이터 법적 분쟁의 파장이 한층 커질 전망입니다.",
+      "pm_insights": "개별 대형 언론사와의 라이선스 계약만으로는 중소 퍼블리셔들의 집단소송 리스크를 막기 어렵습니다. 검색 증강 생성(RAG)이나 뉴스 요약 서비스를 운영하는 팀은 출처 링크·트래픽 환원 구조와 공식 라이선스 데이터 파이프라인을 선제적으로 갖춰야 합니다.",
+      "english_title": "Newsweek files class-action copyright lawsuit against OpenAI over training data",
+      "summary_en": "Newsweek sued OpenAI in Manhattan federal court on December 17 for alleged copyright violations. The publisher claims OpenAI scraped its articles without permission or payment to train AI models. Because it seeks class-action status, the case could widen legal pressure from news outlets.",
+      "pm_insights_en": "Licensing deals with top media brands do not remove copyright risk from smaller publishers. AI search and summary apps need clear attribution and licensed data sources.",
+      "tags": [
+        "오픈AI",
+        "저작권 소송",
+        "뉴스위크",
+        "AI 학습데이터"
+      ]
+    },
+    {
+      "id": "2026-12-18-macro-01",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 10,
+      "published_date": "2026-12-17",
+      "source_name": "CNN Business",
+      "source_url": "https://edition.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
+      "original_title": "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade",
+      "korean_title": "미 증시 AI·반도체 주도 대폭등…나스닥 4.14%·S&P 500 3.19% 급등, 엔비디아 하루 만에 11.75% 폭등",
+      "summary": "12월 17일(현지시간) 뉴욕 증시가 반도체와 AI 종목의 폭발적 반등에 힘입어 최근 수개월 만에 최대 일간 상승폭을 기록했습니다. S&P 500 지수는 3.19% 급등한 7,196.60, 나스닥 종합지수는 4.14% 치솟은 24,420.18, 다우존스 산업평균지수는 1,058포인트(2.21%) 오른 48,973.79로 마감했습니다. 하워드 러트닉 미 상무장관의 상원 은행위원회 청문회 발언이 시장이 우려했던 것보다 엔비디아에 덜 타격적이라는 해석이 나오며 엔비디아(+11.75%, 시가총액 약 3,500억 달러 증가)·AMD(+11.6%)·Arm(+12.77%) 등이 일제히 폭등했습니다.",
+      "pm_insights": "미 국채 10년물 금리가 5%에 육박하는 고금리 환경 속에서도 정책 불확실성이 일부 해소되자 AI 인프라 투자 심리가 즉각 되살아났습니다. 다만 반도체 수출 규제 발언 하나에 시총 수천억 달러가 출렁이는 만큼, 하드웨어·클라우드 비용 계획을 세울 때 변동성 시나리오를 열어둬야 합니다.",
+      "english_title": "Wall Street surges as Nvidia jumps nearly 12% and AI stocks rebound",
+      "summary_en": "US stocks posted a massive rally on December 17 as AI and chip shares surged. The S&P 500 jumped 3.19% to 7,196.60, the Nasdaq soared 4.14%, and the Dow climbed 1,058 points. Nvidia rose 11.75% after a Senate hearing eased investor fears over US chip rules.",
+      "pm_insights_en": "Investor appetite for AI infrastructure remains strong, even with high bond yields. However, sharp swings tied to export policy mean tech teams must plan for hardware supply volatility.",
+      "tags": [
+        "뉴욕증시",
+        "엔비디아",
+        "반도체",
+        "AI 랠리"
+      ]
+    },
+    {
+      "id": "2026-12-18-macro-02",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-12-17",
+      "source_name": "Bank of England",
+      "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "original_title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "korean_title": "영란은행, 5대 4 표결로 기준금리 4.0% 깜짝 동결…같은 날 ECB는 0.25%p 인상해 통화정책 엇갈려",
+      "summary": "영국 중앙은행인 영란은행(BoE) 통화정책위원회가 12월 17일 시장의 0.25%포인트 인상 예상을 깨고 5대 4 표결로 기준금리를 4.0%로 동결했습니다. 앤드루 베일리 총재가 캐스팅보트를 행사하며 최근 국제 유가·에너지 가격 하락으로 연속 금리 인상이 불필요하다고 판단했으나, 11월 물가가 3.6%에 달해 내년 2월 인상 가능성은 열어뒀습니다. 반면 같은 날 유럽중앙은행(ECB)은 중동발 에너지 비용 상승을 이유로 올해 세 번째 0.25%포인트 금리 인상을 단행해 예금금리를 2.75%로 올렸습니다.",
+      "pm_insights": "미국 연준과 ECB가 인플레이션 재점화에 대응해 금리 인상 기조를 유지하는 가운데 영란은행이 숨 고르기에 들어가며 주요국 통화정책이 미묘하게 갈라지고 있습니다. 유럽·영국 매출 비중이 있는 글로벌 기업은 환율 변동성과 고금리 장기화에 따른 소비 둔화를 면밀히 점검해야 합니다.",
+      "english_title": "Bank of England surprises with 5-4 hold at 4% as ECB raises rates",
+      "summary_en": "The Bank of England surprised markets on December 17 by voting 5-4 to hold its Bank Rate at 4.0%. Governor Andrew Bailey cited recent drops in oil and energy prices, though officials left a February hike open. On the same day, the ECB raised its deposit rate by 25 basis points to 2.75%.",
+      "pm_insights_en": "Central banks are splitting on how hard to fight sticky inflation after recent energy shocks. Global businesses should prepare for currency swings and high borrowing costs into 2027.",
+      "tags": [
+        "영란은행",
+        "ECB",
+        "기준금리",
+        "통화정책"
+      ]
+    },
+    {
+      "id": "2026-12-18-macro-03",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 8,
+      "published_date": "2026-12-17",
+      "source_name": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/economy/20261217/seoul-stocks-soar-over-2-on-renewed-ai-trade-optimism",
+      "original_title": "Seoul stocks soar over 2% on renewed AI trade optimism",
+      "korean_title": "코스피, AI·반도체 투자심리 회복에 2.26% 급등…5,153.66 마감하며 5,150선 재탈환",
+      "summary": "12월 17일 한국 코스피(KOSPI) 지수가 AI 및 반도체 업황에 대한 낙관론이 되살아나며 전일 대비 113.97포인트(2.26%) 급등한 5,153.66으로 마감해 2거래일 연속 상승세를 이어갔습니다. 미국 기술주 반등과 미·중 반도체 협력 기대감이 호재로 작용한 가운데, 국내 기관 투자자가 8,370억 원 이상 순매수에 나서며 외국인 매도세를 상쇄했습니다. 시장의 관심은 이어지는 미국 메모리 반도체 기업 마이크론의 실적 발표와 뉴욕 증시 반도체 랠리의 국내 파급 효과로 쏠리고 있습니다.",
+      "pm_insights": "국내 증시 역시 글로벌 AI 반도체 사이클과 미국 정책 뉴스에 높은 동조화를 보이며 강한 반등 탄력을 입증했습니다. 한국 기술·소비 기업들은 기관 수급 개선과 환율 흐름을 지켜보며 2027년 상반기 자금 조달 및 투자 집행 타이밍을 조율할 시점입니다.",
+      "english_title": "South Korea's KOSPI jumps 2.26% to 5,153.66 on AI and chip optimism",
+      "summary_en": "South Korea's benchmark KOSPI climbed 2.26%, or 113.97 points, to close at 5,153.66 on December 17. Strong institutional buying of over 837 billion won lifted semiconductor and tech shares. The rebound followed improved sentiment around global AI trade and US chipmakers.",
+      "pm_insights_en": "Korean equities remain tightly linked to global AI hardware demand and US policy headlines. Domestic tech firms should monitor institutional liquidity and memory chip earnings trends.",
+      "tags": [
+        "코스피",
+        "한국 증시",
+        "반도체",
+        "기관 순매수"
+      ]
+    },
+    {
+      "id": "2026-12-18-science-01",
+      "category": "Science & Research",
+      "importance_score": 9,
+      "published_date": "2026-12-17",
+      "source_name": "Weill Cornell Medicine",
+      "source_url": "https://news.weill.cornell.edu/news/2026/12/mrnas-change-their-own-sequence-to-sense-a-key-nutrient",
+      "original_title": "mRNAs Change Their Own Sequence to Sense a Key Nutrient",
+      "korean_title": "mRNA가 스스로 염기서열 바꿔 영양분 감지한다…웨일 코넬 의대, 사이언스지 획기적 기전 규명",
+      "summary": "미국 웨일 코넬 의대(Weill Cornell Medicine) 연구진이 국제학술지 사이언스(Science)에 발표한 연구에서, 메신저 RNA(mRNA) 분자가 세포 내 핵심 영양 물질인 유리딘 삼인산(UTP) 농도에 따라 스스로 앞단(head) 서열 길이를 동적으로 변화시킨다는 사실을 처음 규명했습니다. 그동안 유전 정보의 수동적 전달자로 여겨졌던 mRNA가 세포의 영양 상태를 직접 감지해 단백질 생산을 조절하는 능동적 센서 역할을 한다는 발견입니다. 연구진은 이 기전이 자가면역질환과 다발성 경화증(MS)의 새로운 치료 표적으로 이어질 수 있다고 밝혔습니다.",
+      "pm_insights": "mRNA가 단순 전달 매체가 아니라 대사 상태에 반응하는 동적 스위치임이 밝혀지면서 차세대 RNA 치료제 설계의 폭이 넓어졌습니다. 바이오·헬스케어 분야에서는 세포 환경에 따라 발현량을 스스로 조절하는 스마트 RNA 플랫폼 연구가 가속화될 전망입니다.",
+      "english_title": "Scientists discover mRNAs alter their own sequence to sense cellular nutrients",
+      "summary_en": "Researchers at Weill Cornell Medicine reported in Science that mRNA molecules can change their own sequences. Depending on cellular nutrient levels like uridine triphosphate, mRNAs adjust the length of their heads. This hidden sensing mechanism could open new treatment paths for autoimmune diseases and multiple sclerosis.",
+      "pm_insights_en": "Discovering that mRNA acts as an active nutrient sensor expands how RNA drugs can be designed. Biotech teams may build smarter therapies that react directly to a cell's metabolic state.",
+      "tags": [
+        "mRNA",
+        "사이언스",
+        "분자생물학",
+        "자가면역질환"
+      ]
+    },
+    {
+      "id": "2026-12-18-science-02",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-12-17",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "original_title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "korean_title": "천문학자들, 우주 관측 중 사상 가장 '화학적으로 순수한' 원시 은하 우연히 발견",
+      "summary": "천문학자들이 천체 탐사 관측 도중 빅뱅 직후 만들어진 원시 수소와 헬륨만으로 거의 완전히 구성된, 지금까지 관측된 것 중 가장 화학적으로 순수한(chemically pristine) 은하를 우연히 발견했습니다. 무거운 원소(중원소)가 극도로 희박한 이 은하는 초기 우주에서 최초의 별과 은하가 어떻게 형성되었는지를 고스란히 보여주는 살아 있는 화석과도 같습니다. 이번 발견은 기존 우주 진화 모델에서 예측한 초기 별 탄생 조건을 직접 검증할 수 있는 희귀한 관측 창을 제공합니다.",
+      "pm_insights": "초대형 천체 관측 데이터의 축적과 정밀 분석 기법이 예상치 못한 우연한 발견(serendipitous discovery)의 빈도를 높이고 있습니다. 대규모 데이터 파이프라인을 다루는 조직도 사전에 정의된 지표 외에 이상치(anomaly)를 포착하는 탐색 도구를 갖추면 큰 통찰을 얻을 수 있습니다.",
+      "english_title": "Astronomers accidentally find the most chemically pristine galaxy ever seen",
+      "summary_en": "Astronomers unexpectedly discovered the most chemically pristine galaxy ever recorded during sky surveys. The primitive galaxy consists almost entirely of primordial hydrogen and helium left over from the Big Bang. Because it lacks heavy elements, it offers a rare window into how the first stars formed.",
+      "pm_insights_en": "Large-scale sky surveys increasingly produce major breakthroughs through unexpected anomalies. Data teams in any field benefit from building tools that flag rare outliers automatically.",
+      "tags": [
+        "천문학",
+        "원시 은하",
+        "빅뱅",
+        "우주 관측"
+      ]
+    }
+  ]
+}

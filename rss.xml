@@ -6,10 +6,106 @@
     <description>골프·스포츠 테크, AI 에이전트, 한·미 거시경제, 과학·연구 매일 아침 편집부 브리핑</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/daily-brief/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 07:38:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:35:00 +0900</lastBuildDate>
+    <item>
+      <title>엑스플로어 테크놀로지스, 전 세계 1.1만 골프장 쓰는 '골프 지니어스' 인수…골프 SaaS 대형 통합</title>
+      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <guid isPermaLink="false">daily-brief:2026-12-18-golf-01</guid>
+      <pubDate>Fri, 18 Dec 2026 07:35:00 +0900</pubDate>
+      <category>Golf &amp; Sports Tech</category>
+      <description>글로벌 클럽·피트니스 소프트웨어 기업 엑스플로어 테크놀로지스(Xplor Technologies)가 12월 17일 대회·리그·핸디캡 관리 소프트웨어 선두주자인 골프 지니어스(Golf Genius) 인수 본계약을 체결했습니다. 골프 지니어스는 전 세계 약 1만 1,000개 골프장과 협회가 사용하는 핵심 플랫폼으로, 기존 클럽에센셜(Clubessential)·포업(foreUP)·블루골프(BlueGolf)가 속한 엑스플로어 골프 앤 클럽 포트폴리오에 합류합니다. 거래는 규제 승인을 거쳐 2027년 초 마무리될 예정이며, 창업자 크리스 칼마이어 CEO가 계속 회사를 이끕니다. PM 시사점: 골프장 백오피스(결제·티타임·회원관리)와 골퍼 프런트엔드(대회·리그·스코어링)가 하나의 거대 SaaS 생태계로 통합되고 있습니다. 단일 기능 앱은 설 자리가 좁아지고 있어, 골프 소프트웨어 PM은 클럽 운영 데이터와 골퍼 참여 데이터를 한 번에 잇는 통합 워크플로 설계에 집중해야 합니다. 출처: PR Newswire (2026-12-17)</description>
+    </item>
+    <item>
+      <title>앤트로픽, 클로드 AI 에이전트로 생물학 가설 수만 건 발굴…'클로드 컨젝처스' 공개·1억 달러 보조금</title>
+      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <guid isPermaLink="false">daily-brief:2026-12-18-ai-01</guid>
+      <pubDate>Fri, 18 Dec 2026 07:35:00 +0900</pubDate>
+      <category>AI Agents &amp; LLM</category>
+      <description>앤트로픽(Anthropic)이 12월 17일 자사 클로드(Claude) AI 에이전트 팀이 공개 유전체 데이터셋을 자율 분석해 수만 건의 잠재적 생물학 발견 후보를 도출했다고 발표했습니다. 앤트로픽은 이 가설들을 전 세계 연구자에게 개방하는 카탈로그 '클로드 컨젝처스(Claude Conjectures)'를 출범시키고, 독립 대학·비영리 연구실이 실제 실험실(wet lab)에서 가설을 검증할 수 있도록 1억 달러 규모의 연구 보조금 프로그램을 함께 내놓았습니다. AI 에이전트가 단순 문헌 요약을 넘어 과학적 가설 생성 엔진으로 진입했음을 보여주는 이정표입니다. PM 시사점: 자율 AI 에이전트가 대규모 과학 데이터를 스캔해 가설을 대량 생산하는 시대가 열렸지만, 실제 가치 창출의 병목은 여전히 오프라인 실험 검증에 있습니다. AI 제품 전략에서도 모델 생성 능력과 현실 세계 검증 파이프라인을 결합하는 구조가 핵심 경쟁력입니다. 출처: Fortune (2026-12-17)</description>
+    </item>
+    <item>
+      <title>구글, 아동 제미나이 프라이버시 위반으로 FTC에 사상 최대 10억 달러 합의…학교용 'AI 끄기' 도입</title>
+      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <guid isPermaLink="false">daily-brief:2026-12-18-ai-02</guid>
+      <pubDate>Fri, 18 Dec 2026 07:35:00 +0900</pubDate>
+      <category>AI Agents &amp; LLM</category>
+      <description>구글이 13세 미만 아동 계정에 부모의 검증된 동의 없이 제미나이(Gemini) 챗봇과 AI 검색 기능을 기본 활성화해 아동 온라인 개인정보보호법(COPPA)을 위반한 혐의로 미국 연방거래위원회(FTC)와 사상 최대인 10억 달러(약 1조 4,000억 원) 규모의 합의에 도달했습니다. 합의안에 따라 구글은 초·중·고교 관리자와 학부모가 AI 오버뷰·AI 모드·구글 렌즈를 완전히 끌 수 있는 'AI 없는 웹 검색 모드'를 제공해야 하며, 무단 수집된 아동 데이터를 삭제해야 합니다. PM 시사점: 소비자 제품에 AI 기능을 기본값(opt-out)으로 밀어 넣는 성장 전략이 강력한 규제 리스크에 직면했습니다. 교육·아동·가족 대상 AI 기능을 설계할 때는 명확한 연령 검증과 관리자 수준의 AI 스위치(off-switch)를 초기 설계부터 포함해야 합니다. 출처: Fortune (2026-12-16)</description>
+    </item>
+    <item>
+      <title>미 증시 AI·반도체 주도 대폭등…나스닥 4.14%·S&amp;P 500 3.19% 급등, 엔비디아 하루 만에 11.75% 폭등</title>
+      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <guid isPermaLink="false">daily-brief:2026-12-18-macro-01</guid>
+      <pubDate>Fri, 18 Dec 2026 07:35:00 +0900</pubDate>
+      <category>US-Korea Macro Economy</category>
+      <description>12월 17일(현지시간) 뉴욕 증시가 반도체와 AI 종목의 폭발적 반등에 힘입어 최근 수개월 만에 최대 일간 상승폭을 기록했습니다. S&amp;P 500 지수는 3.19% 급등한 7,196.60, 나스닥 종합지수는 4.14% 치솟은 24,420.18, 다우존스 산업평균지수는 1,058포인트(2.21%) 오른 48,973.79로 마감했습니다. 하워드 러트닉 미 상무장관의 상원 은행위원회 청문회 발언이 시장이 우려했던 것보다 엔비디아에 덜 타격적이라는 해석이 나오며 엔비디아(+11.75%, 시가총액 약 3,500억 달러 증가)·AMD(+11.6%)·Arm(+12.77%) 등이 일제히 폭등했습니다. PM 시사점: 미 국채 10년물 금리가 5%에 육박하는 고금리 환경 속에서도 정책 불확실성이 일부 해소되자 AI 인프라 투자 심리가 즉각 되살아났습니다. 다만 반도체 수출 규제 발언 하나에 시총 수천억 달러가 출렁이는 만큼, 하드웨어·클라우드 비용 계획을 세울 때 변동성 시나리오를 열어둬야 합니다. 출처: CNN Business (2026-12-17)</description>
+    </item>
+    <item>
+      <title>탑골프 야스 아일랜드 12월 17일 공식 개장…아부다비 대형 오프코스 엔터테인먼트 거점 가동</title>
+      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <guid isPermaLink="false">daily-brief:2026-12-18-golf-02</guid>
+      <pubDate>Fri, 18 Dec 2026 07:35:00 +0900</pubDate>
+      <category>Golf &amp; Sports Tech</category>
+      <description>탑골프(Topgolf)가 아랍에미리트 아부다비 야스 아일랜드에서 공식 개장 기념식을 열고 12월 17일 일반 대중에게 문을 열었습니다. 두바이에 이어 중동 핵심 관광·레저 허브에 들어선 이번 매장은 인터랙티브 타석 게임, 다이닝, 라이브 엔터테인먼트를 결합한 대형 오프코스 골프 복합 시설입니다. 탑골프는 중동 지역의 높은 호스피탈리티 수요를 발판으로 비골퍼와 가족 단위 방문객까지 흡수하는 글로벌 확장 전략을 가속하고 있습니다. PM 시사점: 오프코스 골프 엔터테인먼트가 북미를 넘어 중동 대형 관광 단지의 핵심 앵커 시설로 자리 잡고 있습니다. 기술 기반 타석 게임과 식음료·이벤트 매출을 결합한 하이브리드 공간 모델이 글로벌 스크린·연습장 사업의 표준 수익 공식이 되고 있습니다. 출처: The Golf Wire (2026-12-17)</description>
+    </item>
+    <item>
+      <title>뉴스위크, 오픈AI 상대로 언론사 최초 집단소송 제기…'무단 기사 수집·모델 학습' 저작권 침해 주장</title>
+      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <guid isPermaLink="false">daily-brief:2026-12-18-ai-03</guid>
+      <pubDate>Fri, 18 Dec 2026 07:35:00 +0900</pubDate>
+      <category>AI Agents &amp; LLM</category>
+      <description>미국 시사주간지 뉴스위크(Newsweek)가 12월 17일 뉴욕 맨해튼 연방법원에 오픈AI를 상대로 언론·출판업계 최초의 집단소송(class-action) 성격의 저작권 침해 소송을 제기했습니다. 뉴스위크는 오픈AI가 허가나 보상 없이 자사 웹 기사와 저널리즘 콘텐츠를 대규모로 긁어가(scraping) 거대언어모델을 학습시키고 챗GPT 답변으로 트래픽과 광고 수익을 잠식했다고 주장했습니다. 개별 소송을 넘어 다수 중소 언론사가 합류할 수 있는 집단소송 형식을 취해 AI 학습 데이터 법적 분쟁의 파장이 한층 커질 전망입니다. PM 시사점: 개별 대형 언론사와의 라이선스 계약만으로는 중소 퍼블리셔들의 집단소송 리스크를 막기 어렵습니다. 검색 증강 생성(RAG)이나 뉴스 요약 서비스를 운영하는 팀은 출처 링크·트래픽 환원 구조와 공식 라이선스 데이터 파이프라인을 선제적으로 갖춰야 합니다. 출처: Al Jazeera (2026-12-17)</description>
+    </item>
+    <item>
+      <title>영란은행, 5대 4 표결로 기준금리 4.0% 깜짝 동결…같은 날 ECB는 0.25%p 인상해 통화정책 엇갈려</title>
+      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <guid isPermaLink="false">daily-brief:2026-12-18-macro-02</guid>
+      <pubDate>Fri, 18 Dec 2026 07:35:00 +0900</pubDate>
+      <category>US-Korea Macro Economy</category>
+      <description>영국 중앙은행인 영란은행(BoE) 통화정책위원회가 12월 17일 시장의 0.25%포인트 인상 예상을 깨고 5대 4 표결로 기준금리를 4.0%로 동결했습니다. 앤드루 베일리 총재가 캐스팅보트를 행사하며 최근 국제 유가·에너지 가격 하락으로 연속 금리 인상이 불필요하다고 판단했으나, 11월 물가가 3.6%에 달해 내년 2월 인상 가능성은 열어뒀습니다. 반면 같은 날 유럽중앙은행(ECB)은 중동발 에너지 비용 상승을 이유로 올해 세 번째 0.25%포인트 금리 인상을 단행해 예금금리를 2.75%로 올렸습니다. PM 시사점: 미국 연준과 ECB가 인플레이션 재점화에 대응해 금리 인상 기조를 유지하는 가운데 영란은행이 숨 고르기에 들어가며 주요국 통화정책이 미묘하게 갈라지고 있습니다. 유럽·영국 매출 비중이 있는 글로벌 기업은 환율 변동성과 고금리 장기화에 따른 소비 둔화를 면밀히 점검해야 합니다. 출처: Bank of England (2026-12-17)</description>
+    </item>
+    <item>
+      <title>mRNA가 스스로 염기서열 바꿔 영양분 감지한다…웨일 코넬 의대, 사이언스지 획기적 기전 규명</title>
+      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <guid isPermaLink="false">daily-brief:2026-12-18-science-01</guid>
+      <pubDate>Fri, 18 Dec 2026 07:35:00 +0900</pubDate>
+      <category>Science &amp; Research</category>
+      <description>미국 웨일 코넬 의대(Weill Cornell Medicine) 연구진이 국제학술지 사이언스(Science)에 발표한 연구에서, 메신저 RNA(mRNA) 분자가 세포 내 핵심 영양 물질인 유리딘 삼인산(UTP) 농도에 따라 스스로 앞단(head) 서열 길이를 동적으로 변화시킨다는 사실을 처음 규명했습니다. 그동안 유전 정보의 수동적 전달자로 여겨졌던 mRNA가 세포의 영양 상태를 직접 감지해 단백질 생산을 조절하는 능동적 센서 역할을 한다는 발견입니다. 연구진은 이 기전이 자가면역질환과 다발성 경화증(MS)의 새로운 치료 표적으로 이어질 수 있다고 밝혔습니다. PM 시사점: mRNA가 단순 전달 매체가 아니라 대사 상태에 반응하는 동적 스위치임이 밝혀지면서 차세대 RNA 치료제 설계의 폭이 넓어졌습니다. 바이오·헬스케어 분야에서는 세포 환경에 따라 발현량을 스스로 조절하는 스마트 RNA 플랫폼 연구가 가속화될 전망입니다. 출처: Weill Cornell Medicine (2026-12-17)</description>
+    </item>
+    <item>
+      <title>골프 VX, 캐나다 밴쿠버 대형 실내 골프 센터 '그린티 리치먼드' 12월 18일 공식 오픈</title>
+      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <guid isPermaLink="false">daily-brief:2026-12-18-golf-03</guid>
+      <pubDate>Fri, 18 Dec 2026 07:35:00 +0900</pubDate>
+      <category>Golf &amp; Sports Tech</category>
+      <description>시뮬레이터 기술 기업 골프 VX(Golf VX)가 12월 18일 캐나다 메트로 밴쿠버 지역에 문을 여는 대형 실내 골프 복합 공간 '그린티 골프 센터 리치먼드(GreenTee Golf Centre Richmond)'에 핵심 시뮬레이터 시스템을 공급했습니다. 이 센터는 다수의 몰입형 시뮬레이터 타석과 식음료·사교 공간을 결합해 겨울철이 긴 북미 도심 골퍼들에게 사계절 플레이 환경을 제공합니다. 미국에 이어 캐나다에서도 대형 상업용 시뮬레이터 매장 출점이 빠르게 이어지고 있습니다. PM 시사점: 북미 실내 골프 시장이 소규모 연습장 위주에서 다타석·호스피탈리티 결합형 대형 플래그십 매장으로 고도화되고 있습니다. 하드웨어 공급사는 단순 센서 정확도를 넘어 매장 운영 안정성과 고객 재방문 콘텐츠를 함께 제공해야 수주 경쟁력을 확보할 수 있습니다. 출처: The Golf Wire (2026-12-17)</description>
+    </item>
+    <item>
+      <title>2032 브리즈번 올림픽 골프 잔류 불확실…IOC 집행위 초기 핵심 종목 명단서 제외</title>
+      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <guid isPermaLink="false">daily-brief:2026-12-18-golf-04</guid>
+      <pubDate>Fri, 18 Dec 2026 07:35:00 +0900</pubDate>
+      <category>Golf &amp; Sports Tech</category>
+      <description>국제올림픽위원회(IOC) 집행위원회가 2032년 호주 브리즈번 올림픽의 초기 확정(ring-fenced) 종목 권고안을 발표하면서 골프가 해당 명단에 포함되지 않아 향후 올림픽 잔류 여부에 의문이 제기됐습니다. 골프는 2016년 리우 올림픽에서 112년 만에 정식 종목으로 복귀한 뒤 2028년 LA 올림픽까지 유지가 확정돼 있으나, 2032년 대회는 추가 검토 대상에 놓이게 됐습니다. 국제골프연맹(IGF)과 주요 투어들은 젊은 시청자 유입과 글로벌 파급력을 입증해야 하는 과제를 안게 됐습니다. PM 시사점: 올림픽 종목 유지 여부는 신흥국 골프 대중화와 글로벌 스폰서십 예산에 직접적인 영향을 미칩니다. 혼성 단체전이나 속도감 있는 경기 포맷 도입 등 시청자 친화적 혁신이 골프 산업 전체의 핵심 의제로 떠오를 전망입니다. 출처: Golf Monthly (2026-12-17)</description>
+    </item>
+    <item>
+      <title>코스피, AI·반도체 투자심리 회복에 2.26% 급등…5,153.66 마감하며 5,150선 재탈환</title>
+      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <guid isPermaLink="false">daily-brief:2026-12-18-macro-03</guid>
+      <pubDate>Fri, 18 Dec 2026 07:35:00 +0900</pubDate>
+      <category>US-Korea Macro Economy</category>
+      <description>12월 17일 한국 코스피(KOSPI) 지수가 AI 및 반도체 업황에 대한 낙관론이 되살아나며 전일 대비 113.97포인트(2.26%) 급등한 5,153.66으로 마감해 2거래일 연속 상승세를 이어갔습니다. 미국 기술주 반등과 미·중 반도체 협력 기대감이 호재로 작용한 가운데, 국내 기관 투자자가 8,370억 원 이상 순매수에 나서며 외국인 매도세를 상쇄했습니다. 시장의 관심은 이어지는 미국 메모리 반도체 기업 마이크론의 실적 발표와 뉴욕 증시 반도체 랠리의 국내 파급 효과로 쏠리고 있습니다. PM 시사점: 국내 증시 역시 글로벌 AI 반도체 사이클과 미국 정책 뉴스에 높은 동조화를 보이며 강한 반등 탄력을 입증했습니다. 한국 기술·소비 기업들은 기관 수급 개선과 환율 흐름을 지켜보며 2027년 상반기 자금 조달 및 투자 집행 타이밍을 조율할 시점입니다. 출처: The Korea Times (2026-12-17)</description>
+    </item>
+    <item>
+      <title>천문학자들, 우주 관측 중 사상 가장 '화학적으로 순수한' 원시 은하 우연히 발견</title>
+      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <guid isPermaLink="false">daily-brief:2026-12-18-science-02</guid>
+      <pubDate>Fri, 18 Dec 2026 07:35:00 +0900</pubDate>
+      <category>Science &amp; Research</category>
+      <description>천문학자들이 천체 탐사 관측 도중 빅뱅 직후 만들어진 원시 수소와 헬륨만으로 거의 완전히 구성된, 지금까지 관측된 것 중 가장 화학적으로 순수한(chemically pristine) 은하를 우연히 발견했습니다. 무거운 원소(중원소)가 극도로 희박한 이 은하는 초기 우주에서 최초의 별과 은하가 어떻게 형성되었는지를 고스란히 보여주는 살아 있는 화석과도 같습니다. 이번 발견은 기존 우주 진화 모델에서 예측한 초기 별 탄생 조건을 직접 검증할 수 있는 희귀한 관측 창을 제공합니다. PM 시사점: 초대형 천체 관측 데이터의 축적과 정밀 분석 기법이 예상치 못한 우연한 발견(serendipitous discovery)의 빈도를 높이고 있습니다. 대규모 데이터 파이프라인을 다루는 조직도 사전에 정의된 지표 외에 이상치(anomaly)를 포착하는 탐색 도구를 갖추면 큰 통찰을 얻을 수 있습니다. 출처: ScienceDaily (2026-12-17)</description>
+    </item>
     <item>
       <title>미국 시뮬레이터 골프 인구 1,060만 명 돌파…전년비 15% 급증·상업 매장 3,500곳 넘겨</title>
-      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-17</link>
       <guid isPermaLink="false">daily-brief:2026-12-17-golf-01</guid>
       <pubDate>Thu, 17 Dec 2026 07:38:00 +0900</pubDate>
       <category>Golf &amp; Sports Tech</category>
@@ -17,7 +113,7 @@
     </item>
     <item>
       <title>미 4개 주 법무장관, 오픈AI·앤트로픽·구글·메타·딥시크 상대로 '고위험 AI 개발 중단' 연방 소송</title>
-      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-17</link>
       <guid isPermaLink="false">daily-brief:2026-12-17-ai-01</guid>
       <pubDate>Thu, 17 Dec 2026 07:38:00 +0900</pubDate>
       <category>AI Agents &amp; LLM</category>
@@ -25,7 +121,7 @@
     </item>
     <item>
       <title>구글 딥마인드, 사이버 방어 특화 모델 '제미나이 티타늄' 공개…48시간 만에 제로데이 100여 건 발굴</title>
-      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-17</link>
       <guid isPermaLink="false">daily-brief:2026-12-17-ai-02</guid>
       <pubDate>Thu, 17 Dec 2026 07:38:00 +0900</pubDate>
       <category>AI Agents &amp; LLM</category>
@@ -33,7 +129,7 @@
     </item>
     <item>
       <title>메타, 레이밴·오클리 스마트 글래스에 개인 AI 에이전트 '뮤즈(Muse)' 미국 베타 배포</title>
-      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-17</link>
       <guid isPermaLink="false">daily-brief:2026-12-17-ai-03</guid>
       <pubDate>Thu, 17 Dec 2026 07:38:00 +0900</pubDate>
       <category>AI Agents &amp; LLM</category>
@@ -41,7 +137,7 @@
     </item>
     <item>
       <title>뉴욕 증시 반도체 랠리로 급반등…나스닥 1.48% 상승·마이크론 애플과 85억 달러 계약에 7.9% 급등</title>
-      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-17</link>
       <guid isPermaLink="false">daily-brief:2026-12-17-macro-01</guid>
       <pubDate>Thu, 17 Dec 2026 07:38:00 +0900</pubDate>
       <category>US-Korea Macro Economy</category>
@@ -49,7 +145,7 @@
     </item>
     <item>
       <title>포르투갈 명문 리조트 '킨타 두 라고', 산 로렌조 골프코스 인수…4개 18홀 챔피언십 체제 구축</title>
-      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-17</link>
       <guid isPermaLink="false">daily-brief:2026-12-17-golf-02</guid>
       <pubDate>Thu, 17 Dec 2026 07:38:00 +0900</pubDate>
       <category>Golf &amp; Sports Tech</category>
@@ -57,7 +153,7 @@
     </item>
     <item>
       <title>LA 골프 클럽, 15번 홀 해머로 보스턴 6-4 제압…미셸 위 웨스트 맹활약에 WTGL 4강 합류</title>
-      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-17</link>
       <guid isPermaLink="false">daily-brief:2026-12-17-golf-03</guid>
       <pubDate>Thu, 17 Dec 2026 07:38:00 +0900</pubDate>
       <category>Golf &amp; Sports Tech</category>
@@ -65,7 +161,7 @@
     </item>
     <item>
       <title>코스피, 장 초반 2.53% 급락 후 2차전지·은행주 반등에 4,994선까지 낙폭 축소</title>
-      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-17</link>
       <guid isPermaLink="false">daily-brief:2026-12-17-macro-02</guid>
       <pubDate>Thu, 17 Dec 2026 07:38:00 +0900</pubDate>
       <category>US-Korea Macro Economy</category>
@@ -73,7 +169,7 @@
     </item>
     <item>
       <title>스웨덴 우메오대 연구진, 세균 영양분 흡수 통로에 숨은 '아킬레스건' 규명…신규 항생제 단서</title>
-      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-17</link>
       <guid isPermaLink="false">daily-brief:2026-12-17-sci-01</guid>
       <pubDate>Thu, 17 Dec 2026 07:38:00 +0900</pubDate>
       <category>Science &amp; Research</category>
@@ -81,7 +177,7 @@
     </item>
     <item>
       <title>셰플러 vs 매킬로이 '2026 옵텀 골프 채널 게임즈' 프라임타임 생중계…6개 스피드 챌린지 격돌</title>
-      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-17</link>
       <guid isPermaLink="false">daily-brief:2026-12-17-golf-04</guid>
       <pubDate>Thu, 17 Dec 2026 07:38:00 +0900</pubDate>
       <category>Golf &amp; Sports Tech</category>
@@ -89,7 +185,7 @@
     </item>
     <item>
       <title>X선·AI·납 잉크 흔적 결합으로 2,000년 전 베수비오 화산재 속 고대 로마 두루마리 해독 돌파구</title>
-      <link>https://crimsontiger84.github.io/daily-brief/</link>
+      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-17</link>
       <guid isPermaLink="false">daily-brief:2026-12-17-sci-02</guid>
       <pubDate>Thu, 17 Dec 2026 07:38:00 +0900</pubDate>
       <category>Science &amp; Research</category>
@@ -150,102 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 07:38:00 +0900</pubDate>
       <category>Golf &amp; Sports Tech</category>
       <description>나스닥 상장 골프 시뮬레이터 기업 트루골프 홀딩스(TruGolf Holdings·TRUG)가 12월 15일 런던 기반 플레이스페이스 그룹('TruGolf UK') 및 호주·뉴질랜드 파트너 배링턴스 디스트리뷰션과 5년 독점 총판 계약을 체결했다고 발표했습니다. 지난 11월 30일 호주 진출에 이어 불과 보름 만에 영국과 뉴질랜드까지 3개 해외 독점 유통망을 구축했으며, 두 신규 시장에서 연간 합산 150만 달러 매출을 목표로 제시했습니다. PM 시사점: 북미 시뮬레이터 경쟁이 치열해지자 상장사 트루골프가 영국·호주·뉴질랜드 등 영연방 핵심 골프 시장으로 현지 독점 파트너 기반 해외 확장에 속도를 내고 있습니다. 글로벌 시뮬레이터 시장에서 현지 설치·AS가 가능한 파트너십 네트워크 확보가 핵심 승부처입니다. 출처: PR Newswire (2026-12-15)</description>
-    </item>
-    <item>
-      <title>영국 마이타임 액티브, 골프장 프로숍에 '24시간 무인 커넥티드 리테일 키오스크' 도입</title>
-      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-16</link>
-      <guid isPermaLink="false">daily-brief:2026-12-16-golf-04</guid>
-      <pubDate>Wed, 16 Dec 2026 07:38:00 +0900</pubDate>
-      <category>Golf &amp; Sports Tech</category>
-      <description>영국 비영리 레저 운영사 마이타임 액티브(Mytime Active)가 골프 테크 기업 파즈(PARZ)와 손잡고 산하 골프 센터에 24시간 무인 터치스크린 리테일 키오스크를 도입했습니다. 골퍼들이 라운드 직전 현장에서 골프공·티·장갑·의류·거리측정기·골프워치 등 필수 용품을 시간에 구애받지 않고 즉시 구매할 수 있게 해 프로숍 인건비를 줄이고 코칭·피팅 서비스에 역량을 집중하는 전략입니다. PM 시사점: 유럽 골프장과 연습장에서도 인건비 부담을 줄이고 24시간 부가 매출을 올리는 무인 커넥티드 키오스크 도입이 확산되고 있습니다. 24시간 무인 스크린골프 매장 역시 타석 예약 앱과 연동된 소모품·장비 무인 판매 키오스크를 붙이면 객단가를 자연스럽게 높일 수 있습니다. 출처: Golf Business News (2026-12-15)</description>
-    </item>
-    <item>
-      <title>미 11월 PPI 0.1% 하락에도 근원 물가 끈적…오라클·클라우드플레어는 10% 안팎 급등</title>
-      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-16</link>
-      <guid isPermaLink="false">daily-brief:2026-12-16-macro-03</guid>
-      <pubDate>Wed, 16 Dec 2026 07:38:00 +0900</pubDate>
-      <category>US-Korea Macro Economy</category>
-      <description>미국 11월 생산자물가지수(PPI)가 에너지 가격 하락에 힘입어 전월 대비 0.1% 떨어졌으나, 근원 도매물가 상승세가 이어지면서 인플레이션 둔화 속도에 대한 의구심이 남았습니다. 증시 전반의 약세 속에서도 클라우드 매출 80% 급증을 발표한 오라클(ORCL)이 9.8% 넘게 치솟고, 86억 달러 규모 AI 파트너십을 발표한 클라우드플레어(NET)가 10% 가까이 급등하며 실적 기반 차별화 장세가 뚜렷해졌습니다. PM 시사점: 거시 물가 불안으로 증시 전반이 위축되는 와중에도 오라클(클라우드 +80%)과 클라우드플레어(86억 달러 AI 계약)처럼 숫자로 증명된 인프라 기업에는 자금이 몰립니다. 제품 로드맵 역시 실질적인 매출 계약과 사용량 성장을 입증하는 지표에 집중해야 합니다. 출처: The Motley Fool (2026-12-15)</description>
-    </item>
-    <item>
-      <title>NASA 로만 우주망원경, 8억 광년 은하단 '아벨 3128' 한 컷에 수십억 년 우주사 포착</title>
-      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-16</link>
-      <guid isPermaLink="false">daily-brief:2026-12-16-sci-01</guid>
-      <pubDate>Wed, 16 Dec 2026 07:38:00 +0900</pubDate>
-      <category>Science &amp; Research</category>
-      <description>NASA의 낸시 그레이스 로만(Nancy Grace Roman) 우주망원경이 지구에서 8억 광년 이상 떨어진 거대 은하단 '아벨 3128(Abell 3128)'을 중심으로 수천 개의 은하와 별을 한 장면에 담은 초광시야 딥필드 영상을 공개했습니다. NASA 고다드 우주비행센터 연구진은 가까운 밝은 천체부터 아득히 먼 초기 우주 은하까지 다층적 거리 구조를 단 한 번의 촬영으로 포착해 향후 수년간 이어질 암흑에너지·우주 진화 연구의 서막을 열었다고 평가했습니다. PM 시사점: 초광시야 단일 프레임에 다층 깊이 정보를 고해상도로 담아내는 로만 망원경의 이미징 기술은, 광학 센서와 대규모 영상 분석 파이프라인의 진화가 과학·산업 비전 시스템을 어떻게 바꾸는지 잘 보여줍니다. 출처: ScienceDaily (2026-12-14)</description>
-    </item>
-    <item>
-      <title>지구서 '1광일' 259억 km 돌파한 보이저 1호, 과학 데이터 송신 중단…NASA 복구 총력</title>
-      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-16</link>
-      <guid isPermaLink="false">daily-brief:2026-12-16-sci-02</guid>
-      <pubDate>Wed, 16 Dec 2026 07:38:00 +0900</pubDate>
-      <category>Science &amp; Research</category>
-      <description>인류 최장거리 우주탐사선 NASA 보이저 1호(Voyager 1)가 지구에서 빛의 속도로 하루가 걸리는 '1광일(약 259억 km)'이라는 역사적 이정표에 도달함과 동시에 과학·공학 데이터 송신이 다시 중단되는 위기를 맞았습니다. NASA 심우주네트워크(DSN) 안테나는 탐사선의 기본 반송파 신호(carrier signal)를 여전히 수신하며 생존을 확인하고 있으며, 지상 관제팀이 원격 진단과 복구 작업에 총력을 기울이고 있습니다. PM 시사점: 왕복 통신만 이틀이 걸리는 극한 원격 환경에서도 기본 생존 신호(heartbeat)를 분리 설계해 둔 덕분에 수십 년 된 하드웨어의 원격 진단이 가능합니다. 무인 매장·원격 IoT 기기를 운영하는 팀도 주 데이터 채널과 별도의 경량 헬스체크 채널을 분리 설계하는 것이 장애 복구의 정석입니다. 출처: Universe Magazine (2026-12-09)</description>
-    </item>
-    <item>
-      <title>오픈AI, 실시간 음성·화면 제어 맥용 AI 에이전트 '스카이다이브' 공개…10배 이상 고속화</title>
-      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-15</link>
-      <guid isPermaLink="false">daily-brief:2026-12-15-ai-01</guid>
-      <pubDate>Tue, 15 Dec 2026 07:38:00 +0900</pubDate>
-      <category>AI Agents &amp; LLM</category>
-      <description>오픈AI가 macOS용 챗GPT 데스크톱 앱에 실시간 컴퓨터 조작 인터페이스 '스카이다이브(Skydive)'를 공식 출시했습니다. 스크린샷을 반복 캡처하던 기존 방식에서 벗어나 화면을 실시간으로 보며 클릭·입력·앱 탐색을 수행해 기존 컴퓨터 사용 기능보다 10배 이상 빠른 속도를 구현했습니다. 사용자는 음성이나 텍스트로 작업을 지시하고 도중에 방향을 바꿀 수 있으며, 스카이다이브가 화면 위에 직접 안내 그래픽이나 주석을 그려 협업할 수 있습니다. PM 시사점: 컴퓨터 제어 AI 에이전트가 '느린 실험 기능'에서 '실시간 음성 협업 도구'로 도약하며 데스크톱 UX 판도가 바뀌고 있습니다. 골프 시뮬레이터 관리 콘솔이나 매장 키오스크 소프트웨어도 복잡한 클릭 메뉴보다 실시간 음성·화면 인식 기반 제어 인터페이스 대응을 준비해야 합니다. 출처: OpenAI (2026-12-14)</description>
-    </item>
-    <item>
-      <title>골프나우·톱골프 다년 전략 제휴…엔터테인먼트 타석 예약부터 정규 코스까지 단일 플랫폼 연결</title>
-      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-15</link>
-      <guid isPermaLink="false">daily-brief:2026-12-15-golf-01</guid>
-      <pubDate>Tue, 15 Dec 2026 07:38:00 +0900</pubDate>
-      <category>Golf &amp; Sports Tech</category>
-      <description>버산트(Versant) 산하 글로벌 티타임 예약 플랫폼 골프나우(GolfNow)와 톱골프(Topgolf)가 '타석에서 필드로(from the bay to the course)' 골퍼를 잇는 다년 전략적 파트너십을 발표했습니다. 이번 제휴로 이용자는 골프나우 플랫폼 안에서 톱골프 타석을 직접 검색·예약할 수 있게 되며, 골프패스(GolfPass) 멤버십 혜택과 교차 프로모션도 통합 운영됩니다. 오프코스 엔터테인먼트 유입 고객을 전통 필드 라운드로 자연스럽게 전환하는 초대형 유통 연합이 형성됐습니다. PM 시사점: 오프코스(톱골프)와 온코스(골프나우) 최대 플랫폼이 예약과 멤버십 데이터를 결합하며 '통합 골퍼 여정' 선점에 나섰습니다. 스크린골프·연습장 플랫폼도 단일 매장 예약에 머무르지 않고 야외 코스 부킹·멤버십 리워드와 연동하는 생태계 전략이 필수입니다. 출처: Versant (2026-12-14)</description>
-    </item>
-    <item>
-      <title>퍼플렉시티, 엔비디아 참여 속 기업가치 350억 달러 투자 유치…'토큰 74%가 에이전트 작업'</title>
-      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-15</link>
-      <guid isPermaLink="false">daily-brief:2026-12-15-ai-02</guid>
-      <pubDate>Tue, 15 Dec 2026 07:38:00 +0900</pubDate>
-      <category>AI Agents &amp; LLM</category>
-      <description>AI 검색 스타트업 퍼플렉시티(Perplexity)의 아라빈드 스리니바스 CEO가 엔비디아의 대규모 참여와 함께 기업가치 350억 달러로 신규 투자 라운드를 마감했다고 밝혔습니다. 2025년 9월 200억 달러 평가 이후 1년여 만의 급등이며, 스리니바스 CEO는 포춘 100대 기업 중 52곳을 포함해 기업용(Enterprise) 부문이 전체 매출의 48%를 차지한다고 공개했습니다. 특히 올해 누적 처리한 1경(1 quadrillion) 이상 토큰 가운데 74%가 '컴퓨터'나 '팀메이트' 등 에이전트 작업에서 발생했습니다. PM 시사점: AI 검색 기업조차 실제 사용량의 74%가 단순 질의응답이 아닌 '에이전트 작업'으로 전환됐고 매출의 절반 가까이가 기업 시장에서 나오고 있습니다. B2B 데이터·리서치 서비스의 핵심 수익 모델이 이제 완전히 에이전트 워크플로로 이동했습니다. 출처: TechCrunch (2026-12-14)</description>
-    </item>
-    <item>
-      <title>뉴욕 증시 일제히 1%대 하락…S&amp;P 500 7,000선 붕괴·나스닥 1.18% 밀려</title>
-      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-15</link>
-      <guid isPermaLink="false">daily-brief:2026-12-15-macro-01</guid>
-      <pubDate>Tue, 15 Dec 2026 07:38:00 +0900</pubDate>
-      <category>US-Korea Macro Economy</category>
-      <description>12월 14일 뉴욕 증시는 장 초반 상승세를 지키지 못하고 매도세가 거세지며 S&amp;P 500 지수가 1.10% 하락한 6,988로 7,000선을 내줬습니다. 나스닥 종합지수는 1.18% 내린 23,309, 다우존스 산업평균지수는 1.01% 떨어진 48,500으로 마감했고, 미 10년물 국채금리는 5bp 내린 4.88%를 기록했습니다. 테슬라(+3.84%)와 데이터독(+6.44%) 등 개별 종목은 선전했으나 오라클 실적 이후 AI 인프라 수익성과 다가올 마이크론 실적에 대한 경계심이 시장 전반을 눌렀습니다. PM 시사점: 미국 증시가 S&amp;P 500 7,000선 공방 속에 AI 투자 수익성 검증 국면에 들어가면서, 글로벌 기술주 변동성이 한국 증시와 IT 투자 심리에도 직접 연동되고 있습니다. 2027년 상반기 신규 기능·설비 투자는 명확한 투자회수기간(ROI) 기준으로 우선순위를 조여야 합니다. 출처: The Motley Fool (2026-12-14)</description>
-    </item>
-    <item>
-      <title>스매시스윙 골프, 2027 PGA 쇼서 '실내 골프 진행 속도' 혁신할 동시 멀티플레이 기술 공개 예고</title>
-      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-15</link>
-      <guid isPermaLink="false">daily-brief:2026-12-15-golf-02</guid>
-      <pubDate>Tue, 15 Dec 2026 07:38:00 +0900</pubDate>
-      <category>Golf &amp; Sports Tech</category>
-      <description>멀티플레이어 골프 기술 기업 스매시스윙 골프(SmashSwing Golf)가 내년 1월 26~29일 올랜도에서 열리는 2027 PGA 쇼에서 특허 출원 중인 가상 코스 멀티플레이 기술을 선보인다고 12월 14일 발표했습니다. 한 타석에서 여러 명이 차례로 치며 생기는 실내 시뮬레이터 골프의 지루한 대기 시간과 긴 라운드 소요 시간을 획기적으로 줄여, 상업용 스크린골프 매장의 타석 회전율과 수용 능력을 높이는 데 초점을 맞췄습니다. PM 시사점: 북미 상업용 스크린골프 매장의 최대 수익성 병목 중 하나는 4인 라운드 시 길어지는 대기 시간과 타석 회전율입니다. 순차 타격 중심의 기존 시뮬레이터 UX에서 벗어나 다인 동시 플레이·스피드 라운드 모드를 도입하는 것이 차세대 매장 소프트웨어의 핵심 차별화 포인트입니다. 출처: First Call Golf (2026-12-14)</description>
-    </item>
-    <item>
-      <title>마이애미 G20 정상회의, '통제 불능 AI 에이전트' 경고 속 글로벌 AI 가드레일 공감대 형성</title>
-      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-15</link>
-      <guid isPermaLink="false">daily-brief:2026-12-15-ai-03</guid>
-      <pubDate>Tue, 15 Dec 2026 07:38:00 +0900</pubDate>
-      <category>AI Agents &amp; LLM</category>
-      <description>12월 14일 미국 마이애미 트럼프 내셔널 도럴에서 개막한 G20 정상회의 첫 세션에서 핀란드·영국·러시아 등 각국 정상이 급속한 AI 발전을 통제할 국제 가드레일 마련에 이례적으로 초반 공감대를 형성했습니다. 알렉산데르 스투브 핀란드 대통령은 향후 6개월 내 '통제 불능 AI 에이전트(rogue AI agents)'나 프런티어 모델로 인한 모종의 AI 재난이 발생할 수 있다고 경고했습니다. 무역·안보 현안에서 극명히 갈리는 G20 정상들이 AI 안전 규제에서는 공통의 위기의식을 드러냈습니다. PM 시사점: 자율 AI 에이전트의 위험성이 국제 정상회의 의제로 격상되면서, 2027년 이후 유럽·북미를 중심으로 에이전트 권한 통제와 감사 의무 규제가 빨라질 전망입니다. 글로벌 서비스를 준비하는 제품팀은 AI 에이전트 실행 승인(human-in-the-loop)과 로그 보관 기능을 선제적으로 내재화해야 합니다. 출처: MPR News (2026-12-14)</description>
-    </item>
-    <item>
-      <title>중동 상선 공격 재개로 국제 유가 반등·인플레 우려 재점화…금·은 가격은 하락</title>
-      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-15</link>
-      <guid isPermaLink="false">daily-brief:2026-12-15-macro-02</guid>
-      <pubDate>Tue, 15 Dec 2026 07:38:00 +0900</pubDate>
-      <category>US-Korea Macro Economy</category>
-      <description>12월 14일 중동 해역에서 상업용 선박을 겨냥한 공격이 재개되면서 지난주 4개월 저점으로 떨어졌던 국제 유가가 다시 반등하고 인플레이션 우려가 재점화됐습니다. 지난주 미 연준의 매파적 금리 인상 결정 직후 에너지발 물가 변수가 다시 커지자 미 국채금리와 달러 강세 압력이 높아졌고, 현물 금 가격은 0.70% 내린 온스당 3,703.70달러, 은 가격은 1.37% 하락한 43.09달러로 밀렸습니다. PM 시사점: 중동 해상 운송 리스크로 유가와 해상 물류비가 다시 출렁이면 하드웨어 제조·수출 기업의 운송 원가와 글로벌 소비자의 가처분소득이 동시에 압박받습니다. 해외 수출 비중이 높은 골프 센서·장비 사업은 물류 버퍼와 환율 헤지 시나리오를 보수적으로 점검해야 합니다. 출처: Kitco News (2026-12-14)</description>
-    </item>
-    <item>
-      <title>영국 계획감독청, 옥스퍼드셔 골프장 200가구 주택 재개발 불허…'지역 스포츠 시설 보호'</title>
-      <link>https://crimsontiger84.github.io/daily-brief/?date=2026-12-15</link>
-      <guid isPermaLink="false">daily-brief:2026-12-15-golf-03</guid>
-      <pubDate>Tue, 15 Dec 2026 07:38:00 +0900</pubDate>
-      <category>Golf &amp; Sports Tech</category>
-      <description>영국 정부 계획감독청(Planning Inspectorate)이 주택 건설사 블루어 홈스(Bloor Homes)가 옥스퍼드셔 소재 슈리븐햄 파크 골프클럽(Shrivenham Park Golf Club) 부지에 200가구 규모 주택 단지를 짓기 위해 제출한 재개발 계획을 최종 기각했습니다. 감독청은 해당 골프장이 지역 사회의 핵심 여가·스포츠 시설이며, 개발 시 인접 마을 간 녹지 완충지대가 훼손되고 지역 의료 인프라 부담이 과도해진다고 판단했습니다. PM 시사점: 도심·교외 골프장 부지를 주거 단지로 전환하려는 개발 압력이 높아지는 가운데, 공공 정책이 지역 골프장을 필수 생활체육 인프라로 인정해 보호한 사례입니다. 소규모 지역 골프장도 단순 라운드 공간을 넘어 커뮤니티 레저·실내 연습 복합 허브로 가치를 증명해야 존속 명분이 커집니다. 출처: Golf Business News (2026-12-14)</description>
     </item>
   </channel>
 </rss>
