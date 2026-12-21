@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-19T07:35:00+09:00",
-  "total_issues": 30,
+  "updated_at": "2026-12-21T09:36:00+09:00",
+  "total_issues": 31,
   "issues": [
+    {
+      "date": "2026-12-21",
+      "updated_at": "2026-12-21T09:36:00+09:00",
+      "article_count": 12,
+      "top_title": "뉴욕 증시, S&P 500 7,300 돌파 랠리 뒤 크리스마스 주간 진입…미 PCE 물가·국채 5% 고비 주시",
+      "top_title_en": "Wall Street enters holiday week near record highs with focus on US PCE inflation"
+    },
     {
       "date": "2026-12-19",
       "updated_at": "2026-12-19T07:35:00+09:00",

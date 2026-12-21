@@ -1,0 +1,259 @@
+{
+  "updated_at": "2026-12-21T09:36:00+09:00",
+  "executive_summary": "골프 산업에서는 초대 여자 실내 골프 리그 WTGL 준결승 1차전에서 뉴욕 골프 클럽이 애틀랜타 드라이브 GC를 6-2로 꺾고 결승에 선착했고, 골프 비즈니스 뉴스는 상업용 시뮬레이터 매장이 단순 식음료 공간에서 정기 멤버십·리그 중심 모델로 진화하고 있다는 분석을 내놓았습니다. AI 분야에서는 메타가 와이파이 없이 32GB 맥북 프로에서 100만 토큰 문맥을 처리하는 로컬 코딩 에이전트 '뮤즈 글리머 1.5'를 공개했고, 오픈AI는 AI 인프라 차입 조건 강화를 요구받는 가운데 미 상원은 엔비디아 칩 밀수 차단을 위한 초당적 수출통제 법안을 만장일치로 통과시켰습니다. 거시경제에서는 12월 21일 앤트로픽이 패스트트랙으로 편입되는 나스닥-100 연례 종목 재편이 발효되는 가운데 미 증시는 연말 PCE 물가 발표를 주시하고 있으며, 한국 코스피는 뉴욕 기술주 강세에 힘입어 1.21% 오른 5,212.94로 장을 열었습니다. 과학계에서는 유럽·일본 공동 수성 탐사선 베피콜롬보(BepiColombo)가 수성 궤도에 안착해 2기 분리 관측에 돌입했고, 펜실베이니아대 연구진은 파킨슨병 확산을 차단할 수 있는 뇌 면역 단백질 표적을 규명했습니다.",
+  "executive_summary_en": "In golf, New York Golf Club beat Atlanta Drive GC 6-2 to reach the inaugural WTGL Finals, David and Brady Duval won the PNC Championship wire to wire, and new industry research highlighted how commercial simulator venues are shifting toward memberships and leagues. In AI, Meta unveiled offline coding agent Muse Glimmer 1.5 for 32GB laptops, OpenAI faced stricter debt terms from infrastructure lenders, and the US Senate passed stricter AI chip export controls. In markets, the annual Nasdaq-100 reshuffle adding Anthropic took effect on December 21 as Wall Street awaited PCE inflation data, while South Korea's KOSPI opened up 1.21% at 5,212.94. In science, the ESA-JAXA BepiColombo mission arrived at Mercury as a two-orbiter system, and researchers identified a new antibody target that could slow Parkinson's disease.",
+  "articles": [
+    {
+      "id": "2026-12-21-golf-01",
+      "category": "Golf & Sports Tech",
+      "importance_score": 10,
+      "published_date": "2026-12-20",
+      "source_name": "Sky Sports",
+      "source_url": "https://www.skysports.com/golf/news/13626183/wtgl-charley-hulls-atlanta-drive-gc-knocked-out-as-new-york-golf-club-seal-6-2-victory-to-make-inaugural-finals",
+      "original_title": "WTGL: Charley Hull's Atlanta Drive GC knocked out as New York Golf Club seal 6-2 victory to make inaugural finals",
+      "korean_title": "뉴욕 골프 클럽, 애틀랜타 6-2 완파하고 초대 WTGL 파이널 선착…정규리그 대패 완벽 설욕",
+      "summary": "12월 20일(현지시간, 한국시간 21일 새벽) 플로리다주 소파이 센터에서 ESPN 중계로 열린 초대 WTGL(Women's Team Golf League) 플레이오프 준결승 1차전에서 3번 시드 뉴욕 골프 클럽이 2번 시드 애틀랜타 드라이브 GC를 6-2로 완파하고 결승에 선착했습니다. 정규리그 맞대결에서 애틀랜타에 2-11로 크게 패했던 뉴욕은 로즈 장과 린 그랜트 등의 안정적인 경기력을 앞세워 찰리 헐이 버틴 애틀랜타를 완벽히 제압했습니다. 뉴욕은 모터 시티 골프 클럽과 로스앤젤레스 골프 클럽의 준결승 2차전 승자와 3전 2선승제 초대 챔피언 결정전을 치릅니다.",
+      "pm_insights": "타이거 우즈와 로리 매킬로이가 공동 설립한 실내 하이브리드 골프 리그가 여자부(WTGL) 첫 포스트시즌까지 ESPN 전국 중계로 안착하며 새로운 골프 미디어 IP로 자리 잡았습니다. 단판 토너먼트와 설욕전 서사는 실내 골프 콘텐츠의 시청 몰입도를 끌어올리는 핵심 장치입니다.",
+      "english_title": "New York Golf Club beats Atlanta Drive GC 6-2 to reach inaugural WTGL Finals",
+      "summary_en": "New York Golf Club defeated Charley Hull's Atlanta Drive GC 6-2 on December 20 to reach the first-ever WTGL Finals. Broadcast live on ESPN from SoFi Center, the win avenged New York's heavy regular-season loss to Atlanta. New York will now face the winner of Motor City versus Los Angeles in a best-of-three Finals.",
+      "pm_insights_en": "The inaugural WTGL playoffs are proving that fast-paced indoor team golf can deliver strong broadcast drama. Rematch storylines and knockout pressure help turn tech-driven leagues into sticky media properties.",
+      "tags": [
+        "WTGL",
+        "실내 골프",
+        "뉴욕 골프 클럽",
+        "스포츠 미디어"
+      ]
+    },
+    {
+      "id": "2026-12-21-golf-02",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-12-20",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/practice-range-and-teaching/simulator-golf-insights-report-reveals-key-factors-driving-market-growth/",
+      "original_title": "Simulator Golf Insights Report reveals key factors driving market growth",
+      "korean_title": "글로벌 시뮬레이터 골프 성장 동력 보고서: '단순 F&B 공간에서 멤버십·리그 플랫폼으로 진화'",
+      "summary": "골프 비즈니스 뉴스가 소개한 최신 시뮬레이터 골프 인사이트 보고서에 따르면, 전 세계 상업용 실내 골프 매장이 단순한 식음료·사교 공간(eatertainment) 단계를 넘어 정기 멤버십, 체계적 리그전, 매장 간 디지털 연동 대회를 중심으로 수익 구조를 고도화하고 있습니다. 보고서는 비수기 가동률 확보와 고객 생애가치(LTV) 증대의 핵심 열쇠가 하드웨어 자체보다 지속적인 재방문을 유도하는 소프트웨어·커뮤니티 운영에 있다고 분석했습니다. 북미와 유럽을 중심으로 2030년까지 수십억 달러 규모로 커질 실내 골프 시장의 구조적 전환을 짚은 분석입니다.",
+      "pm_insights": "상업용 스크린골프 매장의 성패가 '한 번 놀러 오는 고객'에서 '매주 리그에 참여하는 구독 회원'으로 얼마나 전환하느냐에 달려 있습니다. 실내 골프 SaaS PM은 매장 간 통합 랭킹·자동 핸디캡·정기 결제 기능을 핵심 리텐션 엔진으로 구축해야 합니다.",
+      "english_title": "Simulator Golf Insights Report highlights shift to memberships and structured leagues",
+      "summary_en": "A new Simulator Golf Insights Report shows commercial indoor golf venues are moving beyond casual food-and-drink hangouts. Operators are driving growth through recurring memberships, structured leagues, and digitally connected cross-venue competitions. Strong software engagement is becoming key to year-round bay utilization.",
+      "pm_insights_en": "Indoor golf venues succeed when they turn casual visitors into weekly league members. Software platforms that automate handicap tracking, billing, and multi-venue events will capture the highest operator value.",
+      "tags": [
+        "골프 시뮬레이터",
+        "골프 비즈니스",
+        "실내 골프",
+        "멤버십 모델"
+      ]
+    },
+    {
+      "id": "2026-12-21-golf-03",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-12-19",
+      "source_name": "The Golf Wire",
+      "source_url": "https://thegolfwire.com/jackson-koivun-foresight-bushnell-ambassador/",
+      "original_title": "Revelyst Golf Technology Signs PGA Tour Winner Jackson Koivun as Global Brand Ambassador for Foresight Sports and Bushnell Golf",
+      "korean_title": "레벨리스트 골프 테크놀로지, PGA 투어 신성 잭슨 코이분과 다년 글로벌 앰배서더 계약",
+      "summary": "포사이트 스포츠(Foresight Sports)와 부쉬넬 골프(Bushnell Golf)를 보유한 레벨리스트 골프 테크놀로지(Revelyst Golf Technology)가 PGA 투어 우승자이자 프레지던츠컵 국가대표인 잭슨 코이분(Jackson Koivun)과 다년 글로벌 홍보대사 계약을 체결했습니다. 코이분은 주니어 시절 포사이트의 '업넥스트(UpNext)' 프로그램과 오번대 대학 골프 NIL(성명·초상권) 후원을 거쳐 프로 무대까지 이어진 '성장형 파트너십'의 대표 사례입니다. 그는 앞으로 포사이트 론치 모니터와 부쉬넬 레이저 거리측정기의 글로벌 간판 모델로 활동합니다.",
+      "pm_insights": "골프 테크 브랜드들이 이미 완성된 슈퍼스타를 비싸게 영입하는 대신, 주니어 육성 프로그램과 대학 NIL 단계부터 유망주를 조기 확보해 프로까지 함께 성장하는 장기 파이프라인 마케팅을 표준화하고 있습니다. 데이터 장비의 진정성을 입증하는 가장 비용 효율적인 전략입니다.",
+      "english_title": "Revelyst Golf Technology signs PGA Tour winner Jackson Koivun as global ambassador",
+      "summary_en": "Revelyst Golf Technology signed PGA Tour winner Jackson Koivun to a multi-year global endorsement deal. He will represent both Foresight Sports launch monitors and Bushnell Golf laser rangefinders. The deal extends a long relationship that began in Foresight's junior program and continued through college NIL sponsorships.",
+      "pm_insights_en": "Golf tech makers are investing early in junior and college NIL pipelines to lock in authentic tour ambassadors. Building long-term athlete relationships lowers acquisition costs and boosts product credibility.",
+      "tags": [
+        "포사이트 스포츠",
+        "부쉬넬",
+        "골프 테크",
+        "스폰서십"
+      ]
+    },
+    {
+      "id": "2026-12-21-golf-04",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-12-20",
+      "source_name": "AmateurGolf.com",
+      "source_url": "https://www.amateurgolf.com/golf-tournament-news/pnc-championship-david-and-brady-duval-go-wire-to-wire-for-three-shot-win-bf602f",
+      "original_title": "PNC Championship: David and Brady Duval go wire to wire for three-shot win",
+      "korean_title": "데이비드·브래디 듀발 부자, 58-59타 합작하며 2026 PNC 챔피언십 와이어 투 와이어 우승",
+      "summary": "전 세계랭킹 1위 데이비드 듀발과 21세 대학 골퍼 아들 브래디 듀발 조가 12월 20일 미국 플로리다주 올랜도 리츠칼튼 골프 클럽에서 끝난 2026 PNC 챔피언십에서 이틀 연속 50대 타수(58-59타)를 몰아치며 합계 27언더파로 와이어 투 와이어 우승을 차지했습니다. 듀발 부자는 2위 헨릭 스텐손·칼 스텐손 부자를 3타 차로 따돌리며 완벽한 호흡을 선보였습니다. 특히 브래디 듀발은 브라이슨 디섐보를 연상시키는 폭발적인 장타력으로 팬들과 중계진의 큰 화제를 모았습니다.",
+      "pm_insights": "가족 대항전 포맷의 PNC 챔피언십은 비시즌 연말 골프 팬들의 시선을 붙잡는 대표적인 엔터테인먼트 이벤트입니다. 차세대 장타 유망주의 등장은 장비·트래킹 데이터 콘텐츠의 바이럴 소재로 직결됩니다.",
+      "english_title": "David and Brady Duval shoot 58-59 to win 2026 PNC Championship wire to wire",
+      "summary_en": "Former World No. 1 David Duval and his 21-year-old son Brady won the 2026 PNC Championship in Orlando on December 20. Team Duval posted back-to-back rounds of 58 and 59 to finish at 27-under par, three shots ahead of Henrik and Karl Stenson. Brady Duval drew wide praise for his huge driving distance.",
+      "pm_insights_en": "Off-season family events like the PNC Championship keep golf engagement high during December. Viral ball-speed and driving-distance clips from young players consistently drive strong social media reach.",
+      "tags": [
+        "PNC 챔피언십",
+        "데이비드 듀발",
+        "골프 투어",
+        "스크램블"
+      ]
+    },
+    {
+      "id": "2026-12-21-ai-01",
+      "category": "AI Agents & LLM",
+      "importance_score": 10,
+      "published_date": "2026-12-20",
+      "source_name": "VentureBeat",
+      "source_url": "https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs",
+      "original_title": "Meta’s Muse Glimmer 1.5 brings offline AI coding agents to a 32GB MacBook Pro and high-end Windows PCs",
+      "korean_title": "메타, 와이파이 없이 32GB 맥북서 100만 토큰 처리하는 로컬 코딩 AI 에이전트 '뮤즈 글리머 1.5' 공개",
+      "summary": "메타(Meta)가 12월 20일 클라우드 연결 없이 개인 노트북에서 완전히 오프라인으로 구동되는 경량 코딩 AI 에이전트 모델 '뮤즈 글리머 1.5(Muse Glimmer 1.5)'를 공개했습니다. 메타는 와이파이를 끈 32GB 메모리 맥북 프로와 고사양 윈도우 PC에서 압축된 모델이 최대 100만 토큰의 작업 메모리를 유지하며 복잡한 터미널 작업과 엔터프라이즈 코딩 과제를 수행하는 장면을 시연했습니다. 보안 규정상 소스코드의 외부 클라우드 전송이 금지된 금융·국방·대기업 개발 조직에 즉각적인 대안을 제시한 발표입니다.",
+      "pm_insights": "100만 토큰급 에이전트 모델이 32GB 개인 노트북까지 내려오면서 '온디바이스 AI'가 단순 챗봇을 넘어 실질적인 엔터프라이즈 개발 도구로 진입했습니다. 클라우드 API 과금과 데이터 유출 우려를 동시에 해소하는 하이브리드(로컬+클라우드) 에이전트 아키텍처가 2027년 핵심 표준이 될 것입니다.",
+      "english_title": "Meta unveils Muse Glimmer 1.5 to run 1M-token coding agents offline on 32GB laptops",
+      "summary_en": "Meta unveiled Muse Glimmer 1.5, a compressed AI model built to run coding agents completely offline. Meta demonstrated the model working on a 32GB MacBook Pro with Wi-Fi turned off while holding up to one million tokens in working memory. The release targets developers and enterprises needing strict local data privacy.",
+      "pm_insights_en": "Running million-token coding agents locally on standard developer laptops removes cloud latency and data-leak barriers. Enterprise software teams should prepare hybrid architectures that route sensitive tasks to local models.",
+      "tags": [
+        "메타",
+        "온디바이스 AI",
+        "코딩 에이전트",
+        "로컬 LLM"
+      ]
+    },
+    {
+      "id": "2026-12-21-ai-02",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-20",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+      "original_title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding for its AI infrastructure buildout",
+      "korean_title": "오픈AI AI 인프라 자금조달에 대주단 '빗장'…상환 기간 5년→3년 단축·더 엄격한 조건 요구",
+      "summary": "실리콘앵글(SiliconANGLE)이 12월 20일 인용한 보도에 따르면, 오픈AI가 수십억 달러 규모의 AI 데이터센터·연산 인프라 구축 자금을 조달하는 과정에서 민간 신용 펀드와 금융 대주단들이 한층 까다로운 대출 조건을 요구하고 있습니다. 대주단들은 GPU 장비의 빠른 감가상각과 치열해진 프런티어 모델 경쟁을 의식해 기존 5년 상환 기간을 3년으로 단축하고, 장비 리스 만료 시점과 연계한 전액 상환 및 엄격한 재무 약정을 요구하는 것으로 전해졌습니다. AI 인프라 투자 붐 속에서 자본 시장의 리스크 관리가 본격화되고 있음을 보여줍니다.",
+      "pm_insights": "프런티어 AI 연구소조차 고금리·고속 감가상각 환경에서 자본 조달 비용 압박을 받기 시작했습니다. 이는 향후 API 가격 정책과 엔터프라이즈 수익화 압박으로 이어질 가능성이 크므로, AI 서비스팀은 토큰 효율 최적화와 단위 경제성(unit economics) 관리에 더욱 집중해야 합니다.",
+      "english_title": "Lenders demand shorter repayment terms from OpenAI for AI infrastructure debt",
+      "summary_en": "Private lenders funding OpenAI's massive AI infrastructure buildout are pushing for stricter terms, according to a December 20 report. Lenders are seeking shorter three-year repayment windows instead of five years and tighter links to hardware lease timelines. The shift reflects growing caution over fast GPU depreciation and high capital costs.",
+      "pm_insights_en": "Tighter infrastructure financing increases pressure on frontier AI labs to boost enterprise margins quickly. Downstream AI product teams should optimize token costs and avoid over-reliance on subsidized API pricing.",
+      "tags": [
+        "오픈AI",
+        "AI 인프라",
+        "자금조달",
+        "데이터센터"
+      ]
+    },
+    {
+      "id": "2026-12-21-ai-03",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-20",
+      "source_name": "CityNews",
+      "source_url": "https://toronto.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "original_title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "korean_title": "미 상원, 엔비디아 AI 칩 밀수 조사 직후 초당적 수출통제 강화 법안 만장일치 통과",
+      "summary": "미국 상원이 연말 휴회를 앞두고 첨단 엔비디아 AI 반도체가 우회 경로를 통해 중국 등 통제 국가로 흘러 들어가는 것을 막기 위한 초당적 수출통제 강화 법안 패키지를 만장일치로 신속 통과시켰습니다. 최근 의회 청문회와 유출 문건을 통해 동아시아 중개망을 이용한 대규모 AI 칩 우회 반입 의혹이 불거지자 의회가 즉각 입법 대응에 나선 것입니다. 법안은 첨단 칩 유통 경로 추적과 제3국 경유 재수출 단속 권한을 대폭 강화하는 내용을 담고 있습니다.",
+      "pm_insights": "AI 반도체 수출 규제가 행정부 명령을 넘어 미국 의회의 초당적 법률로 굳어지면서 글로벌 클라우드·GPU 공급망의 컴플라이언스 장벽이 한층 높아졌습니다. 글로벌 AI 서비스를 운영하는 기업은 리전별 GPU 조달과 데이터 주권 요건을 사전에 점검해야 합니다.",
+      "english_title": "US Senate unanimously passes tighter AI chip export controls after Nvidia probes",
+      "summary_en": "The US Senate unanimously passed a bipartisan package of stricter AI export-control bills before adjourning for the year. Lawmakers acted quickly after hearings and reports exposed ongoing smuggling of advanced Nvidia chips to restricted markets. The legislation tightens tracking and enforcement against third-country chip diversion.",
+      "pm_insights_en": "Bipartisan export laws turn AI chip controls into permanent supply-chain rules. Global tech companies must carefully verify regional cloud hardware compliance and cross-border compute access.",
+      "tags": [
+        "엔비디아",
+        "수출통제",
+        "미 의회",
+        "AI 반도체"
+      ]
+    },
+    {
+      "id": "2026-12-21-macro-01",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 10,
+      "published_date": "2026-12-21",
+      "source_name": "TradingKey",
+      "source_url": "https://www.tradingkey.com/tools/market-update/us-stock-market-this-week-20261221",
+      "original_title": "US Stock Market This Week - 2026-12-21",
+      "korean_title": "뉴욕 증시, S&P 500 7,300 돌파 랠리 뒤 크리스마스 주간 진입…미 PCE 물가·국채 5% 고비 주시",
+      "summary": "뉴욕 증시가 지난주 금요일 S&P 500 7,301.33(+1.46%), 나스닥 24,888.18(+1.92%), 다우 49,574.63(+1.23%) 등 강한 3거래일 연속 랠리로 조정 우려를 털어낸 뒤 크리스마스 단축 거래 주간에 돌입했습니다. 투자자들의 시선은 이번 주 후반 발표되는 미국 개인소비지출(PCE) 물가지수에 쏠려 있습니다. 미 국채 10년물 금리가 4.9~5.0%의 높은 수준을 유지하고 연준·ECB·일본은행 등 주요 중앙은행의 긴축 기조가 이어지는 가운데, PCE 결과가 2027년 통화정책 기대를 가를 핵심 시험대가 될 전망입니다.",
+      "pm_insights": "증시는 AI 성장 기대감으로 사상 최고권 랠리를 이어가고 있지만, 5%에 육박하는 국채 금리와 끈적한 인플레이션이 언제든 밸류에이션 변동성을 키울 수 있는 이중 국면입니다. 2027년 사업 예산을 짤 때 보수적인 금리·자금조달 가정을 유지하는 것이 안전합니다.",
+      "english_title": "Wall Street enters holiday week near record highs with focus on US PCE inflation",
+      "summary_en": "Wall Street entered the Christmas-shortened week after a strong Friday rally pushed the S&P 500 to 7,301.33 and the Nasdaq to 24,888.18. Investors are now watching the upcoming US Personal Consumption Expenditures (PCE) inflation report. With 10-year Treasury yields near 5%, the data will test 2027 rate expectations.",
+      "pm_insights_en": "Equities are rallying on AI optimism, yet 5% Treasury yields keep financial conditions tight. Business leaders should maintain disciplined 2027 capital plans despite bullish stock headlines.",
+      "tags": [
+        "뉴욕증시",
+        "PCE 물가",
+        "미 국채금리",
+        "연준"
+      ]
+    },
+    {
+      "id": "2026-12-21-macro-02",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-12-21",
+      "source_name": "JorgAI",
+      "source_url": "https://jorgai.com/blog/stock-market-week-december-21-2026",
+      "original_title": "Stock Market Week of December 21, 2026: Calendar, History",
+      "korean_title": "12월 21일 나스닥-100 연례 종목 재편 공식 발효…앤트로픽 패스트트랙 편입·GM·힐튼 합류",
+      "summary": "12월 21일(현지시간) 장 개장과 함께 미국 기술주 대표 지수인 나스닥-100(Nasdaq-100)의 연례 정기 종목 재편이 공식 발효됩니다. 이번 재편에서는 지난 11월 대형 상장을 마친 AI 선도 기업 앤트로픽(Anthropic)이 패스트 엔트리(fast-entry) 규정을 통해 초고속으로 지수에 편입되며, 제너럴모터스(GM)·힐튼·킴벌리클라크·메드라인 등도 새롭게 합류합니다. 대규모 패시브 ETF 자금이 지수 구성 변경에 맞춰 재배분되면서 연말 단축 거래 주간의 핵심 수급 재료로 작용하고 있습니다.",
+      "pm_insights": "순수 프런티어 AI 연구소가 상장 직후 나스닥-100 핵심 구성 종목으로 편입된 것은 AI가 이제 테마 섹터를 넘어 글로벌 패시브 자금의 기본 자산군으로 자리 잡았음을 상징합니다. AI 기업의 분기 실적과 가이던스가 전체 증시 지수에 미치는 영향력이 더욱 커졌습니다.",
+      "english_title": "Annual Nasdaq-100 reshuffle takes effect December 21 with Anthropic fast-entry",
+      "summary_en": "The annual Nasdaq-100 Index reconstitution takes effect on Monday, December 21. Fresh off its November public listing, AI leader Anthropic joins the index under fast-entry rules alongside General Motors, Hilton, Kimberly-Clark, and Medline. Passive ETF flows tied to the reshuffle are a key driver for holiday-week trading.",
+      "pm_insights_en": "Anthropic's rapid entry into the Nasdaq-100 makes pure-play frontier AI a core holding for global index investors. Earnings and safety news from AI labs will now move major equity benchmarks even more directly.",
+      "tags": [
+        "나스닥100",
+        "앤트로픽",
+        "지수 재편",
+        "패시브 자금"
+      ]
+    },
+    {
+      "id": "2026-12-21-macro-03",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-12-21",
+      "source_name": "Yonhap News Agency",
+      "source_url": "https://en.yna.co.kr/view/AEN20261221001100320",
+      "original_title": "Seoul shares open sharply higher on tech gains",
+      "korean_title": "코스피, 뉴욕 기술주 랠리 힘입어 1.21% 급등 출발…5,212.94 기록하며 5,200선 돌파",
+      "summary": "12월 21일 한국 코스피(KOSPI) 지수가 직전 거래일 미국 뉴욕 증시의 기술주 강세 흐름을 이어받아 전장 대비 62.46포인트(1.21%) 급등한 5,212.94로 출발하며 단숨에 5,200선을 돌파했습니다. 지난주 외국인 순매도세와 마이크론 가이던스 경계감으로 5,150선 부근에서 숨 고르기를 이어가던 국내 증시가 주초부터 반도체·AI 대형주를 중심으로 강한 매수세를 회복한 것입니다. 연말 산타 랠리 기대감과 미국 PCE 물가 발표를 앞둔 수급 변화가 이번 주 향방을 가를 전망입니다.",
+      "pm_insights": "코스피가 5,200선을 돌파하며 연말 투자 심리가 뚜렷하게 개선되고 있습니다. 국내 기술·소비재 기업들은 연말 거래량 감소 구간에서의 변동성을 주시하면서도, 회복된 시장 심리를 활용해 2027년 초 신제품·IR 일정을 적극 배치할 만한 환경입니다.",
+      "english_title": "South Korea's KOSPI opens 1.21% higher at 5,212.94 on Wall Street tech rally",
+      "summary_en": "South Korean stocks opened sharply higher on Monday, December 21, following strong tech gains on Wall Street. The benchmark KOSPI jumped 62.46 points, or 1.21%, to open at 5,212.94. Semiconductor and large-cap tech stocks led early buying after last week's sideways consolidation.",
+      "pm_insights_en": "The KOSPI's push past 5,200 signals renewed year-end risk appetite in Seoul. Korean tech leaders can leverage stronger investor sentiment heading into early-2027 product launches.",
+      "tags": [
+        "코스피",
+        "한국 증시",
+        "반도체",
+        "연말 랠리"
+      ]
+    },
+    {
+      "id": "2026-12-21-science-01",
+      "category": "Science & Research",
+      "importance_score": 10,
+      "published_date": "2026-12-20",
+      "source_name": "European Space Agency",
+      "source_url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "original_title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "korean_title": "유럽·일본 공동 탐사선 '베피콜롬보' 수성 궤도 안착…사상 최초 2기 분리 동시 관측 개시",
+      "summary": "유럽우주국(ESA)과 일본우주항공연구개발기구(JAXA)가 공동 개발한 수성 탐사선 '베피콜롬보(BepiColombo)'가 고난도의 수성 궤도 진입에 성공하고 사상 최초로 2대의 독립 궤도선(유럽 MPO와 일본 Mio)으로 분리됐습니다. 태양에 가장 가까운 행성인 수성의 극한 열환경과 중력 우물을 뚫고 안착한 두 탐사선은 각각 수성 표면·내부 구조와 자기권·태양풍 상호작용을 입체적으로 동시 측정하게 됩니다. 이번 임무는 태양계 내행성 형성사와 극한 우주 환경 이해에 전례 없는 데이터를 제공할 전망입니다.",
+      "pm_insights": "두 개의 독립 탐사선이 서로 다른 궤도에서 동시에 데이터를 수집하는 '협업형 멀티-오비터' 방식이 우주 과학의 정밀도를 한 차원 끌어올렸습니다. 국제 공동 우주 인프라와 극한 내열·전력 관리 기술의 발전이 향후 심우주 상업 위성 설계에도 직접적인 자산이 됩니다.",
+      "english_title": "ESA-JAXA BepiColombo arrives at Mercury and splits into two independent orbiters",
+      "summary_en": "The joint European-Japanese BepiColombo mission successfully entered orbit around Mercury and separated into two spacecraft. ESA's MPO orbiter and JAXA's Mio orbiter will now study the planet's surface, interior, and magnetic field at the same time. It is the first two-spacecraft mission ever to operate at Mercury.",
+      "pm_insights_en": "Dual-orbiter missions unlock synchronized planetary measurements impossible for a single craft. Advances in extreme heat shielding and autonomous navigation from Mercury will benefit future deep-space spacecraft.",
+      "tags": [
+        "베피콜롬보",
+        "수성 탐사",
+        "ESA",
+        "우주 과학"
+      ]
+    },
+    {
+      "id": "2026-12-21-science-02",
+      "category": "Science & Research",
+      "importance_score": 9,
+      "published_date": "2026-12-20",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
+      "original_title": "Scientists may have found a way to stop Parkinson’s in its tracks",
+      "korean_title": "펜실베이니아대 연구진, 파킨슨병 뇌 확산 막는 면역 단백질 'GPNMB' 표적 규명…항체 차단 입증",
+      "summary": "미국 펜실베이니아대 페렐만 의대 연구진이 국제학술지 뉴런(Neuron)에 발표한 연구에서, 뇌 속 면역세포가 분비하는 특정 단백질(GPNMB)이 파킨슨병 원인 물질의 신경세포 간 확산을 촉진한다는 핵심 메커니즘을 밝혀냈습니다. 연구진이 실험 모델에서 단일클론 항체로 이 GPNMB 단백질을 차단하자 병리 단백질의 추가 전파와 신경 손상이 효과적으로 멈추는 결과가 확인됐습니다. 기존 약물이 증상 완화에 그쳤던 것과 달리 초기 파킨슨병의 진행 자체를 늦추거나 멈출 수 있는 질병조절치료제(DMT) 개발 가능성을 연 성과입니다.",
+      "pm_insights": "알츠하이머에 이어 파킨슨병에서도 신경면역(neuroimmunology) 경로를 겨냥한 단일클론 항체 치료 전략이 본격적인 돌파구를 찾고 있습니다. 고령화 사회의 핵심 미충족 의료 수요인 퇴행성 뇌질환 분야에서 정밀 바이오마커와 조기 진단 기술의 가치가 더욱 높아질 전망입니다.",
+      "english_title": "Researchers identify brain protein target that could halt Parkinson's disease spread",
+      "summary_en": "Scientists at the University of Pennsylvania published a Neuron study showing that a brain immune protein called GPNMB drives the spread of Parkinson's disease between neurons. In laboratory tests, monoclonal antibodies blocked GPNMB and stopped further nerve damage. The discovery points to a potential therapy to slow early Parkinson's progression.",
+      "pm_insights_en": "Targeting brain immune proteins with monoclonal antibodies marks a major shift from symptom relief to disease modification. Early biomarker diagnostics will become critical to pair patients with these emerging therapies.",
+      "tags": [
+        "파킨슨병",
+        "신경과학",
+        "단일클론 항체",
+        "바이오 의학"
+      ]
+    }
+  ]
+}
