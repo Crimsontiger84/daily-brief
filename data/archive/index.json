@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-21T09:36:00+09:00",
-  "total_issues": 31,
+  "updated_at": "2026-12-22T14:16:00+09:00",
+  "total_issues": 32,
   "issues": [
+    {
+      "date": "2026-12-22",
+      "updated_at": "2026-12-22T14:16:00+09:00",
+      "article_count": 12,
+      "top_title": "PGA 투어 2027년 일정 개편 확정…공식 대회 41개→38개 축소·총상금 4억 7,720만 달러로 3% 조정",
+      "top_title_en": "PGA Tour cuts 2027 schedule to 38 official events with $477.2M total purse"
+    },
     {
       "date": "2026-12-21",
       "updated_at": "2026-12-21T09:36:00+09:00",
