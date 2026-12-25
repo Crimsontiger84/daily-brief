@@ -1,0 +1,271 @@
+{
+  "updated_at": "2026-12-26T07:35:00+09:00",
+  "executive_summary": "12월 26일 글로벌 금융시장은 미·중 무역 휴전 6개월 연장(2027년 7월 10일까지)과 반도체·AI 종목 반등에 힘입어 다우지수가 5만 선을 돌파하는 등 산타 랠리 분위기를 이어갔습니다. 반면 한국은 반도체 수출 초호황과 달리 내수 소비심리가 3개월 연속 둔화(CCSI 102.0)되는 양극화가 뚜렷해지고 있습니다. 골프 산업에서는 오는 28일(KST) 매킬로이·켑카·김시우·타이거 우즈·김주형이 총출동하는 TGL 시즌 3 개막전과 함께 PGA 투어의 2027년 대회당 평균 상금 1,256만 달러 인상, LPGA의 '관심 경제' 성장 전략, 골프매니저의 AI·CRM 인수가 주목받았습니다. AI·과학 분야에서는 인기 생산성 앱 Things의 MCP 도입, 팔로알토 네트웍스의 5.5억 달러 AI 보안 스타트업 인수, 빅테크의 양자 내성 암호 공동 성명, 그리고 NASA 소행성 베누 시료의 생명 필수 인산염 발견이 핵심 뉴스로 꼽혔습니다.",
+  "executive_summary_en": "Global markets carried holiday momentum as the Dow crossed 50,000 on rebounding chip stocks and the six-month U.S.-China trade truce extension through July 2027. In South Korea, however, record semiconductor exports contrasted with a third straight drop in consumer sentiment to 102.0. In golf, TGL Season 3 prepares for its December 28 KST opening doubleheader featuring Rory McIlroy, Brooks Koepka, Si Woo Kim, and Tiger Woods, while the PGA Tour raised its 2027 average purse to $12.56 million, the LPGA pushed its attention-economy strategy, and Golfmanager expanded its AI club software. In tech and science, Things added MCP support for ChatGPT and Claude, Palo Alto Networks moved to buy Terra Security for AI defense, Big Tech backed urgent post-quantum encryption, and NASA found life-critical phosphorus compounds in asteroid Bennu samples.",
+  "articles": [
+    {
+      "id": "2026-12-26-golf-01",
+      "category": "Golf & Sports Tech",
+      "importance_score": 10,
+      "published_date": "2026-12-25",
+      "source_name": "ESPN Press Room",
+      "source_url": "https://espnpressroom.com/press-release/tgls-third-season-tees-off-with-marquee-doubleheader-dec-27-on-espn-abc/",
+      "original_title": "TGL's third season tees off with marquee doubleheader Dec. 27 on ESPN & ABC",
+      "korean_title": "TGL 시즌 3, 28일 개막 더블헤더 라인업 확정…매킬로이 vs 켑카·김시우, 타이거 우즈 복귀",
+      "summary": "남자부 스크린 골프 리그 TGL이 한국시간 12월 28일(현지 27일) 플로리다 소파이 센터에서 ESPN·ABC 생중계 개막 더블헤더로 2027 시즌(시즌 3)을 시작합니다. 1경기에서는 보스턴 커먼(로리 매킬로이·키건 브래들리)과 신생 구단 모터 시티(브룩스 켑카·김시우·잭슨 코이븐)가 맞붙고, 2경기에서는 타이거 우즈와 김주형이 나서는 주피터 링크스가 디펜딩 챔피언 LA 골프 클럽과 격돌합니다. 7개 팀 체제로 확대된 시즌 3는 2월 23일까지 14경기 정규리그를 치른 뒤 3월 플레이오프에 돌입합니다.",
+      "pm_insights": "신생 확장 구단 모터 시티 합류와 켑카·김시우·타이거 우즈의 개막일 집중 배치는 TGL이 방송 시청률과 글로벌 팬덤을 동시에 끌어올리려는 프라임타임 편성 전략을 보여줍니다. 한국 스타 2명의 동반 출전은 국내 스크린 골프 미디어·커머스 연계 마케팅에 좋은 기회입니다.",
+      "english_title": "TGL Season 3 Opens With Star-Studded Doubleheader Featuring McIlroy, Koepka, and Woods",
+      "summary_en": "TGL launches its third season on December 27 ET (December 28 KST) at SoFi Center with a doubleheader on ESPN and ABC. Boston Common Golf (Rory McIlroy, Keegan Bradley) faces expansion team Motor City Golf Club (Brooks Koepka, Si Woo Kim, Jackson Koivun) before Tiger Woods and Tom Kim lead Jupiter Links against defending champion Los Angeles. The expanded seven-team league plays 14 regular-season matches through February 23.",
+      "pm_insights_en": "Stacking Motor City's debut and Tiger Woods' return onto Opening Day shows TGL's focus on prime-time broadcast impact. Having both Si Woo Kim and Tom Kim in the openers also creates strong engagement hooks for Korean golf audiences.",
+      "tags": [
+        "TGL",
+        "Season 3",
+        "Rory McIlroy",
+        "Brooks Koepka",
+        "Tiger Woods"
+      ]
+    },
+    {
+      "id": "2026-12-26-golf-02",
+      "category": "Golf & Sports Tech",
+      "importance_score": 9,
+      "published_date": "2026-12-24",
+      "source_name": "Maeil Business Newspaper",
+      "source_url": "https://www.mk.co.kr/en/sports/12240107",
+      "original_title": "PGA Tour Raises Average Purse to 16.8 Billion Won Ahead of 2028 Promotion-Relegation",
+      "korean_title": "PGA 투어, 2027년 대회당 평균 상금 1,256만 달러로 4.7% 인상…2028년 승강제 개편 포석",
+      "summary": "PGA 투어가 2027 시즌 일정을 38개 대회로 압축하는 대신 대회당 평균 상금을 전년 대비 4.7% 오른 1,256만 달러(약 168억 원)로 인상합니다. 총상금 규모는 약 4억 7,720만 달러이며, 특히 총상금 1,000만 달러를 넘는 풀필드 대회가 기존 2개에서 9개로 대폭 확대됩니다. 이는 2028년 도입 예정인 구조적 승강제(Promotion-Relegation) 개편을 앞두고 투어 전반의 경쟁 밀도와 상업적 가치를 끌어올리려는 사전 포석입니다.",
+      "pm_insights": "대회 수를 줄이고 대회당 상금과 스타 집중도를 높이는 '희소성 기반 프리미엄화'가 PGA 투어의 핵심 비즈니스 전략으로 굳어졌습니다. 스폰서십과 중계권 가치 역시 핵심 38개 이벤트 중심으로 재편될 전망입니다.",
+      "english_title": "PGA Tour Lifts 2027 Average Purse 4.7% to $12.56M Ahead of 2028 Overhaul",
+      "summary_en": "The PGA Tour is trimming its 2027 calendar to 38 tournaments while raising the average purse per event by 4.7% to $12.56 million across a $477.2 million total pool. Full-field tournaments offering more than $10 million will expand from two to nine. The changes tighten the schedule and boost event value ahead of the Tour's 2028 promotion-and-relegation system.",
+      "pm_insights_en": "Fewer events with larger purses reflect a scarcity-driven strategy to concentrate star power and sponsor ROI. Media rights and brand partnerships will increasingly cluster around these elevated full-field stops.",
+      "tags": [
+        "PGA Tour",
+        "Golf Business",
+        "Purses",
+        "2027 Schedule",
+        "Sports Economics"
+      ]
+    },
+    {
+      "id": "2026-12-26-golf-03",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-12-23",
+      "source_name": "Front Office Sports",
+      "source_url": "https://frontofficesports.com/article/lpga-craig-kessler-make-its-mark-attention-economy/",
+      "original_title": "How the LPGA Wants to Make Its Mark in the 'Attention Economy'",
+      "korean_title": "LPGA 커미셔너 크레이그 케슬러 “역대 최대 1.32억 달러 상금 발판으로 '관심 경제' 정조준”",
+      "summary": "LPGA 크레이그 케슬러 커미셔너가 2027 시즌 1월 개막을 앞두고 역대 최대 규모인 총상금 1억 3,200만 달러를 기반으로 팬들의 시선을 사로잡는 '관심 경제(Attention Economy)' 전략을 강조했습니다. 케슬러는 단순 중계 시간 확대를 넘어 스타 선수 스토리텔링, 디지털 숏폼 콘텐츠, WTGL 등 신규 포맷과의 시너지를 통해 젊은 시청층과 글로벌 스폰서를 적극 유치하겠다는 구상을 밝혔습니다.",
+      "pm_insights": "여자 골프 비즈니스가 상금 규모 확대를 넘어 디지털 팬 접점과 스토리텔링 중심의 미디어 IP 사업으로 진화하고 있습니다. WTGL의 흥행과 맞물려 2027년 LPGA 투어의 디지털·크리에이터 협업 모델이 주목됩니다.",
+      "english_title": "LPGA Commissioner Craig Kessler Targets the 'Attention Economy' With Record $132M Purse",
+      "summary_en": "Ahead of the January 2027 season opener, LPGA Commissioner Craig Kessler outlined a growth plan centered on capturing fans in the modern attention economy. Backed by a record $132 million cumulative prize pool, the tour is investing in player storytelling, digital video formats, and fresh commercial partnerships to expand younger viewership.",
+      "pm_insights_en": "Women's golf is shifting from a traditional broadcast model to a digital-first IP and storytelling business. Combined with WTGL's breakout debut, LPGA's digital push creates new sponsorship inventory for consumer brands.",
+      "tags": [
+        "LPGA",
+        "Craig Kessler",
+        "Golf Business",
+        "Media Rights",
+        "Attention Economy"
+      ]
+    },
+    {
+      "id": "2026-12-26-golf-04",
+      "category": "Golf & Sports Tech",
+      "importance_score": 8,
+      "published_date": "2026-12-22",
+      "source_name": "Golf Business News",
+      "source_url": "https://golfbusinessnews.com/news/management-topics/golfmanager-rounds-off-2026-by-strengthening-international-presence-and-commitment-to-ai/",
+      "original_title": "Golfmanager rounds off 2026 by strengthening international presence and commitment to AI",
+      "korean_title": "골프장 운영 SaaS '골프매니저', AI 기능 강화·스마트패널 인수로 글로벌 클럽 자동화 확대",
+      "summary": "클라우드 기반 골프장 운영 소프트웨어 기업 골프매니저(Golfmanager)가 데이터 분석·CRM 솔루션 스마트패널(SmartPanel) 인수 및 AI 기반 자동화 기능 통합을 앞세워 2026년 글로벌 시장 입지를 대폭 강화했습니다. 골프장 운영사들이 인건비 상승과 예약 변동성에 대응해 AI 수요 예측, 고객 세분화, 자동 마케팅을 통합 관리하려는 수요가 유럽·미주 전역에서 빠르게 늘고 있습니다.",
+      "pm_insights": "전통적인 티타임 예약 POS를 넘어 AI 기반 CRM·수익 관리(Yield Management)를 결합한 올인원 클럽 SaaS로 시장이 재편되고 있습니다. 수익성 압박을 받는 국내외 골프장 시장에서 데이터 기반 자동화 도구의 도입 속도가 빨라질 전망입니다.",
+      "english_title": "Golfmanager Expands Global Golf Club SaaS Footprint With AI Tools and CRM Acquisition",
+      "summary_en": "Cloud golf management platform Golfmanager closed 2026 by expanding internationally and deepening its AI capabilities, including the integration of data analytics and CRM specialist SmartPanel. Golf courses worldwide are adopting automated software to manage dynamic demand, member retention, and operating costs more efficiently.",
+      "pm_insights_en": "Golf club software is consolidating from basic tee-sheet tools into AI-powered CRM and revenue optimization suites. Operators facing margin pressure will prioritize unified platforms that automate marketing and pricing.",
+      "tags": [
+        "Golfmanager",
+        "Golf Tech",
+        "SaaS",
+        "AI",
+        "Golf Business"
+      ]
+    },
+    {
+      "id": "2026-12-26-ai-01",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-24",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "original_title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "korean_title": "인기 할 일 관리 앱 'Things', MCP 베타 지원…챗GPT·클로드가 직접 일정 생성·정리",
+      "summary": "애플 맥 올해의 앱으로 꼽히는 대표 생산성 도구 'Things'가 모델 컨텍스트 프로토콜(MCP) 공개 베타 지원을 발표했습니다. 이제 사용자는 챗GPT나 클로드 같은 서드파티 AI 어시스턴트와 대화하는 것만으로 Things 내부의 할 일을 직접 생성·조회·분류할 수 있습니다. 보수적인 완성도 중심의 독립 생산성 앱까지 MCP 생태계에 합류하면서 개인용 AI 에이전트 연동 표준화가 한층 가속되고 있습니다.",
+      "pm_insights": "MCP가 개발자 도구를 넘어 일반 소비자용 프리미엄 생산성 앱의 표준 인터페이스로 자리잡고 있습니다. SaaS·생산성 서비스 기획 시 자체 챗봇을 억지로 붙이기보다, 사용자가 선호하는 AI 에이전트가 안전하게 읽고 쓸 수 있는 MCP 엔드포인트 제공이 더 높은 채택률을 끌어낼 수 있습니다.",
+      "english_title": "Productivity App Things Adds MCP Support to Connect With ChatGPT and Claude",
+      "summary_en": "Popular task manager Things launched public beta support for the Model Context Protocol (MCP), allowing AI assistants like ChatGPT and Claude to directly create, query, and organize user tasks. The move brings one of Apple's most respected indie productivity apps into the growing agentic ecosystem.",
+      "pm_insights_en": "MCP is rapidly becoming the standard bridge between consumer apps and AI assistants. Instead of building isolated in-app chatbots, software teams can gain faster adoption by exposing clean MCP tools to users' preferred agents.",
+      "tags": [
+        "MCP",
+        "Things",
+        "AI Agents",
+        "Claude",
+        "ChatGPT"
+      ]
+    },
+    {
+      "id": "2026-12-26-ai-02",
+      "category": "AI Agents & LLM",
+      "importance_score": 9,
+      "published_date": "2026-12-23",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "original_title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "korean_title": "팔로알토 네트웍스, AI 보안 스타트업 '테라 시큐리티' 약 5.5억 달러에 인수",
+      "summary": "글로벌 사이버보안 선도 기업 팔로알토 네트웍스가 AI 기반 위협 시뮬레이션 및 취약점 패치 기술을 보유한 이스라엘 스타트업 테라 시큐리티(Terra Security)를 약 5억 5,000만 달러 규모에 인수하기로 합의했습니다. 공격자들이 생성형 AI와 자율 에이전트를 활용해 취약점 탐색과 침투 속도를 높이는 가운데, 방어 측도 자율 AI 에이전트로 공격을 사전 시뮬레이션하고 실시간 대응하는 체계로 전환하고 있습니다.",
+      "pm_insights": "AI 에이전트 도입이 확산되면서 'AI로 AI 공격을 방어하는' 자율 보안(Agentic Security) 시장의 M&A가 급물살을 타고 있습니다. 엔터프라이즈 AI 서비스를 운영하는 조직은 배포 전 자동화된 레드티밍·취약점 시뮬레이션 파이프라인 도입을 검토해야 합니다.",
+      "english_title": "Palo Alto Networks Moves to Acquire Terra Security for ~$550M to Counter AI Cyber Threats",
+      "summary_en": "Cybersecurity leader Palo Alto Networks announced a deal valued at roughly $550 million to acquire Israeli startup Terra Security. The acquisition adds AI-driven threat simulation and automated vulnerability patching to Palo Alto's defense platform as enterprises confront faster, AI-assisted cyberattacks.",
+      "pm_insights_en": "As attackers use AI to find exploits faster, enterprise defense is consolidating around autonomous red-teaming and automated patching. Teams shipping AI products need continuous automated security testing in their release workflow.",
+      "tags": [
+        "Palo Alto Networks",
+        "Terra Security",
+        "AI Security",
+        "M&A",
+        "Cybersecurity"
+      ]
+    },
+    {
+      "id": "2026-12-26-ai-03",
+      "category": "AI Agents & LLM",
+      "importance_score": 8,
+      "published_date": "2026-12-22",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "original_title": "Joint statement on transition to post-quantum cryptography",
+      "korean_title": "오픈AI·구글·애플·MS·앤트로픽 이례적 공동 성명…“양자 내성 암호(PQC) 즉각 전환 촉구”",
+      "summary": "오픈AI, 구글, 애플, 마이크로소프트, 앤트로픽, 아마존, 클라우드플레어, 오라클 등 글로벌 빅테크 8개사가 미국 국가안보국(NSA)·CISA 경고에 발맞춰 양자 내성 암호(PQC)로의 조속한 전환을 촉구하는 공동 성명을 발표했습니다. 이들 기업은 현행 암호가 당장 무력화된 것은 아니지만 AI와 양자 컴퓨팅 발전이 기존 암호의 안전 수명을 단축시키고 있다며, 전 세계 기업과 정부가 NIST 표준 PQC 알고리즘을 서둘러 도입해야 한다고 강조했습니다.",
+      "pm_insights": "경쟁 관계인 AI·클라우드 빅테크 8개사가 한목소리로 암호 전환을 촉구한 것은 인프라 보안 기준이 곧 바뀐다는 강력한 신호입니다. 클라우드·API 기반 서비스는 2027년 로드맵에 PQC 호환 인증서와 키 교환 표준 전환을 포함해야 합니다.",
+      "english_title": "OpenAI, Google, Apple, Microsoft, and Anthropic Issue Joint Call for Post-Quantum Encryption",
+      "summary_en": "Eight tech giants—including OpenAI, Google, Apple, Microsoft, Anthropic, Amazon, Cloudflare, and Oracle—released a rare joint statement urging organizations worldwide to accelerate migration to post-quantum cryptography (PQC). Backed by U.S. security agency guidance and NIST standards, the coalition warned that advances in AI and quantum computing shorten the safe lifespan of legacy encryption.",
+      "pm_insights_en": "When rival hyperscalers and AI labs align on a security standard, enterprise compliance requirements quickly follow. Engineering teams should audit long-lived encryption keys and plan NIST PQC upgrades for 2027.",
+      "tags": [
+        "Post-Quantum",
+        "OpenAI",
+        "Big Tech",
+        "Encryption",
+        "NIST"
+      ]
+    },
+    {
+      "id": "2026-12-26-macro-01",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-12-24",
+      "source_name": "CBC News",
+      "source_url": "https://www.cbc.ca/news/world/us-china-truce-extended-9.7474448",
+      "original_title": "U.S. and China agree to extend their trade truce for 6 months",
+      "korean_title": "미·중, 부산 합의 무역 휴전 6개월 연장 공식화…관세 완화·희토류 공급 2027년 7월까지 유지",
+      "summary": "미국과 중국이 내년 1월 10일 만료 예정이던 부산 합의 기반 양국 무역 휴전을 2027년 7월 10일까지 6개월 연장하기로 공식 확인했습니다. 이번 합의로 낮아진 상호 관세율과 전기차·방산·첨단 제조에 필수적인 중국산 희토류 수출 통제 완화 조치가 내년 상반기까지 유지됩니다. 다만 첨단 AI 칩과 반도체 장비 수출 통제를 둘러싼 미 의회 입법 갈등은 별개로 이어져 기술 공급망 긴장은 완전히 해소되지 않았습니다.",
+      "pm_insights": "관세 전면전과 희토류 공급 중단 리스크가 내년 7월까지 유예되면서 글로벌 하드웨어·제조 기업들이 숨을 돌릴 시간을 벌었습니다. 그러나 AI 반도체 수출 규제는 여전히 상수이므로 이중 공급망 전략은 계속 유지해야 합니다.",
+      "english_title": "U.S. and China Confirm Six-Month Trade Truce Extension Through July 2027",
+      "summary_en": "The United States and China confirmed a six-month extension of their bilateral trade truce, moving the deadline from January 10 to July 10, 2027. The agreement preserves lower tariff rates and eased export rules on critical rare earth minerals used in tech, EVs, and defense. Still, separate U.S. restrictions on advanced AI chips and semiconductor tools remain a major point of friction.",
+      "pm_insights_en": "The extension buys global hardware and manufacturing firms six months of tariff and rare-earth stability. Even so, unresolved AI chip export controls mean supply-chain diversification remains necessary.",
+      "tags": [
+        "US-China",
+        "Trade Truce",
+        "Tariffs",
+        "Rare Earths",
+        "Supply Chain"
+      ]
+    },
+    {
+      "id": "2026-12-26-macro-02",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 9,
+      "published_date": "2026-12-24",
+      "source_name": "CNBC TV18",
+      "source_url": "https://www.tradingview.com/news/cnbctv:0038b2fe1094b:0/",
+      "original_title": "Wall Street Santa Rally Lifts Dow Past 50,000 as Tech and Asian Markets Rebound",
+      "korean_title": "뉴욕 증시 산타 랠리…다우 5만 선 돌파·엔비디아 반등에 아시아 증시도 동반 강세",
+      "summary": "크리스마스 연휴를 앞두고 미국 증시가 엔비디아 등 반도체·AI 대형주의 반등과 미·중 무역 휴전 연장 호재에 힘입어 산타 랠리를 이어갔습니다. 다우존스 산업평균지수가 5만 선을 웃돌았고 S&P 500 지수도 수 주 만의 최고치를 경신했으며, 미 상무부 3분기 GDP 성장률(4.3%)과 11월 실질 소비지출 증가(+0.3%)가 경기 연착륙 기대를 뒷받침했습니다. 이 흐름을 이어받아 한국 코스피를 비롯한 아시아 주요 증시도 연휴 전 상승 마감했습니다.",
+      "pm_insights": "미국 경기의 견조한 성장세와 AI 인프라 투자 지속이 증시 상단을 열어주고 있지만, 끈적한 물가로 인해 연준의 금리 인하 속도는 신중할 가능성이 큽니다. 고금리 장기화 국면에서 현금흐름과 수익성이 검증된 기술 기업 위주로 자금이 선별 유입될 전망입니다.",
+      "english_title": "Santa Rally Pushes Dow Above 50,000 as Chip Stocks and Asian Markets Climb",
+      "summary_en": "Wall Street extended a year-end Santa rally into the Christmas break, with the Dow crossing 50,000 and the S&P 500 reaching multi-week highs led by rebounding chipmakers like Nvidia. Solid U.S. third-quarter GDP growth of 4.3% and a 0.3% gain in November real consumer spending supported investor confidence, lifting South Korea's KOSPI and broader Asian markets.",
+      "pm_insights_en": "Strong U.S. growth and AI chip demand are supporting equities, but sticky inflation keeps the Federal Reserve cautious on rate cuts. Investors are likely to favor tech businesses with durable cash flow over speculative growth.",
+      "tags": [
+        "Wall Street",
+        "Dow 50000",
+        "Nvidia",
+        "KOSPI",
+        "US Economy"
+      ]
+    },
+    {
+      "id": "2026-12-26-macro-03",
+      "category": "US-Korea Macro Economy",
+      "importance_score": 8,
+      "published_date": "2026-12-24",
+      "source_name": "BusinessKorea",
+      "source_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284676",
+      "original_title": "Consumer Sentiment Falls Despite Semiconductor-Led Economic Growth",
+      "korean_title": "한국, 반도체 수출 초호황에도 소비자심리 3개월 연속 하락…수출·내수 양극화 심화",
+      "summary": "한국의 12월 1~20일 수출이 반도체 출하 폭증(+237.3%)에 힘입어 전년 동기 대비 83.5% 급증하는 등 사상 유례없는 수출 호황을 누리고 있지만, 내수 체감 경기는 정반대 흐름을 보이고 있습니다. 한국은행 12월 소비자심리지수(CCSI)는 102.0으로 3개월 연속 하락해 8개월 만에 최저치를 기록했습니다. AI·반도체 대기업 중심의 수출 성장과 생활비·금리 부담을 겪는 일반 가계 사이의 구조적 양극화가 2027년 한국 경제의 핵심 과제로 떠올랐습니다.",
+      "pm_insights": "거시 수출 지표만 보고 국내 B2C 소비 여력을 낙관하기 어려운 'K자형 양극화'가 심화되고 있습니다. 국내 소비자 대상 서비스·구독 상품은 가격 민감도를 반영한 티어 설계와 확실한 비용 절감·가치 제안이 필수입니다.",
+      "english_title": "South Korea Faces Widening Gap Between Booming Chip Exports and Weak Consumer Sentiment",
+      "summary_en": "South Korea's exports surged 83.5% year-on-year in the first 20 days of December as semiconductor shipments jumped 237.3%, yet household mood keeps weakening. The Bank of Korea's December Consumer Sentiment Index dropped for a third straight month to an eight-month low of 102.0. Economists warn of a deepening split between thriving AI-chip exporters and cost-pressured domestic households.",
+      "pm_insights_en": "Headline export booms mask real spending caution among Korean households. B2C digital products and leisure services should focus on clear value tiers and retention rather than assuming broad consumer spending growth.",
+      "tags": [
+        "Korea Economy",
+        "Semiconductors",
+        "Exports",
+        "Bank of Korea",
+        "Consumer Sentiment"
+      ]
+    },
+    {
+      "id": "2026-12-26-sci-01",
+      "category": "Science & Research",
+      "importance_score": 9,
+      "published_date": "2026-12-22",
+      "source_name": "NASA Science",
+      "source_url": "https://science.nasa.gov/missions/osiris-rex/nasa-asteroid-bennu-sample-yields-phosphorous-critical-for-life/",
+      "original_title": "NASA's Asteroid Bennu Sample Yields Phosphorous Critical for Life",
+      "korean_title": "NASA 오시리스-렉스 소행성 베누 시료서 생명 핵심 물질 '삼인산(Triphosphate)' 발견",
+      "summary": "NASA 오시리스-렉스(OSIRIS-REx) 탐사선이 지구로 가져온 소행성 베누(Bennu) 시료에서 생명체 에너지 대사(ATP)의 핵심 구성 요소인 인(Phosphorus) 화합물과 삼인산(Triphosphate) 결합이 검출됐다는 연구 결과가 네이처 애스트로노미에 발표됐습니다. 이는 원시 지구에 생명의 화학적 재료가 소행성 충돌을 통해 우주에서 광범위하게 공급됐을 가능성을 강력하게 뒷받침하는 성과입니다. 향후 외계 행성과 얼음 위성의 생명체 거주 가능성 탐사 기준에도 중요한 이정표가 될 전망입니다.",
+      "pm_insights": "샘플 리턴(표본 회수) 미션이 원격 관측으로는 불가능한 미세 화학 결합까지 규명하며 우주 과학의 패러다임을 바꾸고 있습니다. 정밀 분석 장비와 소행성·심우주 탐사 기술의 학술적·장기 산업적 가치가 더욱 부각되고 있습니다.",
+      "english_title": "NASA Finds Life-Critical Phosphorus Compounds in Asteroid Bennu Samples",
+      "summary_en": "Scientists analyzing samples returned from asteroid Bennu by NASA's OSIRIS-REx mission discovered phosphorus-containing chemical bonds, including triphosphate molecules central to cellular energy (ATP). Published in Nature Astronomy, the findings strengthen the theory that asteroids delivered key chemical building blocks of life to early Earth and across the solar system.",
+      "pm_insights_en": "Sample-return missions unlock molecular discoveries that remote telescopes cannot match. The result underscores the long-term scientific value of precision laboratory instruments and deep-space collection hardware.",
+      "tags": [
+        "NASA",
+        "OSIRIS-REx",
+        "Asteroid Bennu",
+        "Astrobiology",
+        "Nature Astronomy"
+      ]
+    },
+    {
+      "id": "2026-12-26-sci-02",
+      "category": "Science & Research",
+      "importance_score": 8,
+      "published_date": "2026-12-16",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+      "original_title": "A star hurtling around a black hole could reveal where Einstein's theory breaks down",
+      "korean_title": "우리은하 블랙홀 주위 8.7년 초단주기 공전 별 'S301' 발견…아인슈타인 상대성이론 극한 검증",
+      "summary": "천문학자들이 우리은하 중심의 초대질량 블랙홀 궁수자리 A*(Sagittarius A*) 주위를 불과 8.7년 주기로 초고속 공전하는 극한 항성 'S301'을 발견했습니다. 기존에 알려진 별들보다 블랙홀에 훨씬 가깝고 빠르게 회전하는 S301은 극한의 중력장에서 아인슈타인의 일반 상대성이론이 예측대로 작동하는지, 혹은 양자중력 등 새로운 물리학의 흔적이 나타나는지를 정밀 검증할 수 있는 천체 실험실 역할을 하게 됩니다.",
+      "pm_insights": "초대형 망원경과 정밀 궤도 데이터 처리 알고리즘의 결합이 기초 물리학의 한계를 시험하는 새로운 관측 창을 열었습니다. 극한 천체 관측을 위한 고정밀 센서·이미지 복원 컴퓨팅 기술은 우주·광학 산업 전반으로 파급됩니다.",
+      "english_title": "Newly Discovered Star S301 Orbits Milky Way Black Hole in Just 8.7 Years",
+      "summary_en": "Astronomers have discovered an extreme star named S301 whipping around Sagittarius A*, the supermassive black hole at the center of the Milky Way, on an ultra-short 8.7-year orbit. Because S301 passes so close to the black hole's intense gravity, researchers can use its motion as a natural laboratory to test the limits of Einstein's general relativity.",
+      "pm_insights_en": "Advances in high-resolution optics and orbital data processing are turning galactic centers into precision physics labs. These imaging and signal-analysis techniques continue to spill over into commercial optics and sensing.",
+      "tags": [
+        "Astrophysics",
+        "Black Hole",
+        "General Relativity",
+        "Sagittarius A*",
+        "Astronomy"
+      ]
+    }
+  ]
+}
