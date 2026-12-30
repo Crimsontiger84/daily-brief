@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-30T07:35:00+09:00",
-  "total_issues": 40,
+  "updated_at": "2026-12-31T07:35:00+09:00",
+  "total_issues": 41,
   "issues": [
+    {
+      "date": "2026-12-31",
+      "updated_at": "2026-12-31T07:35:00+09:00",
+      "article_count": 13,
+      "top_title": "TGL 구단 가치 1억 달러 육박…모터 시티 합류 이어 추가 확장 검토",
+      "top_title_en": "TGL Plans More Expansion as Team Values Reach $100 Million"
+    },
     {
       "date": "2026-12-30",
       "updated_at": "2026-12-30T07:35:00+09:00",
