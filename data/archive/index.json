@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-31T07:35:00+09:00",
-  "total_issues": 41,
+  "updated_at": "2027-01-01T07:35:00+09:00",
+  "total_issues": 42,
   "issues": [
+    {
+      "date": "2027-01-01",
+      "updated_at": "2027-01-01T07:35:00+09:00",
+      "article_count": 13,
+      "top_title": "미국 온코스 골프 인구 3,080만 명 사상 최대…2027년 골프 산업이 맞은 3가지 질문",
+      "top_title_en": "U.S. On-Course Golf Hits Record 30.8 Million Players Heading Into 2027"
+    },
     {
       "date": "2026-12-31",
       "updated_at": "2026-12-31T07:35:00+09:00",
