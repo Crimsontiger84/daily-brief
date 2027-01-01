@@ -1,7 +1,14 @@
 {
-  "updated_at": "2027-01-01T07:35:00+09:00",
-  "total_issues": 42,
+  "updated_at": "2027-01-02T07:35:00+09:00",
+  "total_issues": 43,
   "issues": [
+    {
+      "date": "2027-01-02",
+      "updated_at": "2027-01-02T07:35:00+09:00",
+      "article_count": 13,
+      "top_title": "제74회 PGA 쇼 1월 26일 올랜도 개막…1,150개 이상 브랜드·라켓 스포츠까지 확장",
+      "top_title_en": "2027 PGA Show Opens January 26 in Orlando With Over 1,150 Brands"
+    },
     {
       "date": "2027-01-01",
       "updated_at": "2027-01-01T07:35:00+09:00",
